@@ -1,13 +1,12 @@
 # Send queue
 
-Status on 2026-12-23: **0 of 10 sent.** Messages and attachments are ready. Two things block the send.
+Status on 2026-12-23: **0 of 10 sent.** Messages and attachments are ready. One thing blocks the send.
 
 ## What blocks the send
 
 | Blocker | Why | Fix |
 |---|---|---|
 | No access to usgrantsandconsulting@gmail.com | The Gmail connector in the Claude session is signed in to Jerry's personal Gmail and no browser was attached to the cloud session | Reconnect the Gmail connector with usgrantsandconsulting@gmail.com, or run the send from the Claude desktop app or Claude in Chrome while that mailbox is signed in |
-| No mailing address in the footer | US law (CAN-SPAM) requires a valid postal address in commercial email. A PO box or registered virtual address counts | Give one address and it replaces [TODO: business mailing address] in all ten emails |
 
 ## Order
 

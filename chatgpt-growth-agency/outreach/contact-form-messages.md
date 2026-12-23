@@ -42,7 +42,7 @@ Would the right person be open to a 20-minute fit call? Reply to the email below
 Thanks,
 Jerry Vixamar
 AI Business Consultant
-usgrantsandconsulting@gmail.com | [TODO: business mailing address]
+usgrantsandconsulting@gmail.com
 I'm independent and not affiliated with OpenAI, Shopify or HubSpot.
 ```
 
@@ -68,7 +68,7 @@ Would the right person be open to a 20-minute fit call? Reply to the email below
 Thanks,
 Jerry Vixamar
 AI Business Consultant
-usgrantsandconsulting@gmail.com | [TODO: business mailing address]
+usgrantsandconsulting@gmail.com
 I'm independent and not affiliated with OpenAI, Shopify or HubSpot.
 ```
 

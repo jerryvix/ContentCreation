@@ -209,7 +209,7 @@ After touch 3 with no reply: set `close_status` to `no_response` in the CRM and 
 ```
 Jerry Vixamar
 AI Business Consultant
-usgrantsandconsulting@gmail.com | [TODO: business mailing address]
+usgrantsandconsulting@gmail.com
 [TODO: landing page URL]
 
 I'm writing because [Brand] looks like a fit for a service I offer. I'm independent and not affiliated with or endorsed by OpenAI, Shopify or HubSpot.
