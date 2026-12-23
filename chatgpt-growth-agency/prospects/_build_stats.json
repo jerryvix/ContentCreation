@@ -1,0 +1,1168 @@
+{
+ "candidates": 7758,
+ "checked": 7758,
+ "duplicates": 65,
+ "qualified_total": 2499,
+ "final": 2000,
+ "overflow": 499,
+ "rejects": [
+  [
+   "no prices shown on homepage and no financing signal; order value unverifiable",
+   1542
+  ],
+  [
+   "listed prices too low to support paid acquisition (median under $60, no subscription)",
+   1084
+  ],
+  [
+   "fewer than two independent money signals",
+   966
+  ],
+  [
+   "site unreachable, dead domain or error page",
+   431
+  ],
+  [
+   "site blocked automated check (403/429); not bypassed, so unverifiable",
+   254
+  ],
+  [
+   "fewer than two independent willingness-to-spend signals",
+   199
+  ],
+  [
+   "domain redirects to a different site (possible acquisition, rebrand or parked domain)",
+   181
+  ],
+  [
+   "too large, public or conglomerate-owned for a founding pilot (analyst screen)",
+   130
+  ],
+  [
+   "storefront served in GBP to a US visitor; not a US-first store",
+   69
+  ],
+  [
+   "storefront served in EUR to a US visitor; not a US-first store",
+   57
+  ],
+  [
+   "overall score below 50",
+   48
+  ],
+  [
+   "restricted or uncertain ChatGPT Ads category (supplements with health claims)",
+   31
+  ],
+  [
+   "no acquisition-specific spend signal (only retention tooling)",
+   28
+  ],
+  [
+   "restricted or uncertain ChatGPT Ads category (alcohol)",
+   27
+  ],
+  [
+   "storefront served in AUD to a US visitor; not a US-first store",
+   25
+  ],
+  [
+   "live site does not clearly match the named brand (possible wrong or re-used domain)",
+   22
+  ],
+  [
+   "storefront served in CAD to a US visitor; not a US-first store",
+   20
+  ],
+  [
+   "restricted or uncertain ChatGPT Ads category (medical/prescription)",
+   16
+  ],
+  [
+   "store closed, parked, password-protected or challenge page",
+   13
+  ],
+  [
+   "no public contact route found",
+   10
+  ],
+  [
+   "restricted or uncertain ChatGPT Ads category (weapons)",
+   6
+  ],
+  [
+   "restricted or uncertain ChatGPT Ads category (cannabis/CBD)",
+   5
+  ],
+  [
+   "storefront served in SEK to a US visitor; not a US-first store",
+   4
+  ],
+  [
+   "storefront served in CHF to a US visitor; not a US-first store",
+   4
+  ],
+  [
+   "storefront served in HKD to a US visitor; not a US-first store",
+   3
+  ],
+  [
+   "restricted or uncertain ChatGPT Ads category (gambling/financial)",
+   3
+  ],
+  [
+   "storefront served in INR to a US visitor; not a US-first store",
+   2
+  ],
+  [
+   "storefront served in NZD to a US visitor; not a US-first store",
+   2
+  ],
+  [
+   "storefront served in SGD to a US visitor; not a US-first store",
+   2
+  ],
+  [
+   "manual review: Not independent (owned by a parent or holding company per hand vetting): No longer independent: acquired in January 2025 by Rize Home, a Cleveland-based bed and bedding manufacturer/importer (terms undisclosed). Had raised about $25M",
+   1
+  ],
+  [
+   "manual review: PE-owned platform company (Cerberus / 3Z Brands, with Helix and Bear); too large and not founder-decided for a founding pilot.",
+   1
+  ],
+  [
+   "manual review: Not independent: private-equity owned (Sun Capital Partners affiliate since 2019) and primarily a wholesaler through big retailers; no founder/owner who can approve a quick founding pilot.",
+   1
+  ],
+  [
+   "manual review: Not independent: acquired in Aug 2024 by SFERRA (Highlander Partners private-equity portfolio company); decisions likely run through the parent. Brand site also blocked automated reading (HTTP 403), so no audit facts could be verified.",
+   1
+  ],
+  [
+   "manual review: Not independent (owned by a parent or holding company per hand vetting): Acquired Feb 2021 by Win Brands Group, a DTC holding company (also Homesick, Qalo, Love Your Melon). Modern Retail reported in Sept 2024 that Win had been tryin",
+   1
+  ],
+  [
+   "manual review: Not independent (owned by a parent or holding company per hand vetting): Owned since 2017 by RRR Brands LLC (profiles tie it to private-equity firm Bricker Holdings); CEO Ed Bertouch. Modern Retail (May 2026) reports 13 brand stores ",
+   1
+  ],
+  [
+   "storefront served in AED to a US visitor; not a US-first store",
+   1
+  ],
+  [
+   "storefront served in MYR to a US visitor; not a US-first store",
+   1
+  ],
+  [
+   "storefront served in MXN to a US visitor; not a US-first store",
+   1
+  ],
+  [
+   "storefront served in THB to a US visitor; not a US-first store",
+   1
+  ]
+ ],
+ "tiers": {
+  "A": 162,
+  "B": 1714,
+  "C": 124
+ },
+ "batches": [
+  [
+   1,
+   100,
+   {
+    "Furniture & home decor": 100
+   },
+   {
+    "analyst-knowledge + live site check": 92,
+    "dtcetc.com": 2,
+    "1800dtc.com": 3,
+    "thingtesting.com": 3
+   },
+   {
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 10,
+    "manual review exclusion": 4,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 54,
+    "fewer than two independent money signals": 30,
+    "fewer than two independent willingness-to-spend signals": 17,
+    "site unreachable, dead domain or error page": 5,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 14,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 4,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 23,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 3,
+    "store closed, parked, password-protected or challenge page": 2,
+    "overall score below 50": 1
+   },
+   0
+  ],
+  [
+   2,
+   100,
+   {
+    "Furniture & home decor": 13,
+    "Sleep, bedding & bath": 87
+   },
+   {
+    "analyst-knowledge + live site check": 86,
+    "ringly.io": 3,
+    "1800dtc.com": 5,
+    "theroundup.org": 2,
+    "littledata-lp.netlify.app": 1,
+    "goodonyou.eco": 3
+   },
+   {
+    "no prices shown on homepage and no financing signal; order value unverifiable": 32,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 10,
+    "fewer than two independent money signals": 36,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 18,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 9,
+    "store closed, parked, password-protected or challenge page": 1,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "fewer than two independent willingness-to-spend signals": 3,
+    "overall score below 50": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "site unreachable, dead domain or error page": 8,
+    "manual review exclusion": 2,
+    "storefront served in AUD to a US visitor; not a US-first store": 3
+   },
+   0
+  ],
+  [
+   3,
+   100,
+   {
+    "Sleep, bedding & bath": 26,
+    "Kitchen & cookware": 74
+   },
+   {
+    "analyst-knowledge + live site check": 89,
+    "1800dtc.com": 11
+   },
+   {
+    "site unreachable, dead domain or error page": 7,
+    "fewer than two independent money signals": 45,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 56,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 8,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 24,
+    "fewer than two independent willingness-to-spend signals": 11,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 2,
+    "storefront served in EUR to a US visitor; not a US-first store": 2,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 7,
+    "store closed, parked, password-protected or challenge page": 1,
+    "overall score below 50": 2
+   },
+   1
+  ],
+  [
+   4,
+   100,
+   {
+    "Kitchen & cookware": 42,
+    "Outdoor gear": 58
+   },
+   {
+    "analyst-knowledge + live site check": 94,
+    "1800dtc.com": 5,
+    "geekwire.com": 1
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 59,
+    "site unreachable, dead domain or error page": 7,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 11,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 49,
+    "fewer than two independent willingness-to-spend signals": 9,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 6,
+    "fewer than two independent money signals": 19,
+    "no acquisition-specific spend signal (only retention tooling)": 2,
+    "restricted or uncertain ChatGPT Ads category (cannabis/CBD)": 1,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "storefront served in EUR to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 4,
+    "overall score below 50": 3,
+    "storefront served in AUD to a US visitor; not a US-first store": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 1,
+    "store closed, parked, password-protected or challenge page": 1
+   },
+   1
+  ],
+  [
+   5,
+   100,
+   {
+    "Outdoor gear": 90,
+    "Fitness & sports": 10
+   },
+   {
+    "analyst-knowledge + live site check": 91,
+    "1800dtc.com": 3,
+    "asrv.com": 1,
+    "carbon38.com": 1,
+    "flagnorfail.com": 1,
+    "klaviyo.com": 1,
+    "setactive.co": 1,
+    "varley.com": 1
+   },
+   {
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 8,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 25,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "site unreachable, dead domain or error page": 3,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 23,
+    "fewer than two independent money signals": 20,
+    "no public contact route found": 2,
+    "fewer than two independent willingness-to-spend signals": 6,
+    "storefront served in EUR to a US visitor; not a US-first store": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 1,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "storefront served in AUD to a US visitor; not a US-first store": 1
+   },
+   0
+  ],
+  [
+   6,
+   100,
+   {
+    "Fitness & sports": 100
+   },
+   {
+    "analyst-knowledge + live site check": 34,
+    "penguinchillers.com": 1,
+    "webull.com": 1,
+    "sunlighten.com": 1,
+    "therasage.com": 1,
+    "centurymartialarts.com": 1,
+    "goldbjj.com": 1,
+    "kingz.com": 1,
+    "rdxsports.com": 1,
+    "chromeindustries.com": 1,
+    "feedbacksports.com": 1,
+    "aribikes.com": 1,
+    "guardianbikes.com": 1,
+    "ibiscycles.com": 1,
+    "ride.lezyne.com": 1,
+    "redshiftsports.com": 1,
+    "revelbikes.com": 1,
+    "silca.cc": 1,
+    "explorethousand.com": 1,
+    "addmotor.com": 1,
+    "apolloscooters.co": 1,
+    "evelo.com": 1,
+    "fluidfreeride.com": 1,
+    "freeskycycle.com": 1,
+    "jasionbike.com": 1,
+    "kaabousa.com": 1,
+    "woocommerce.com": 1,
+    "1800dtc.com": 6,
+    "naveetech.us": 1,
+    "onewheel.com": 1,
+    "qiolor.com": 1,
+    "ride1up.com": 1,
+    "superhumanbikes.com": 1,
+    "unagiscooters.com": 1,
+    "varlascooter.com": 1,
+    "vtuviaebike.com": 1,
+    "vvolt.com": 1,
+    "xtracycle.com": 1,
+    "badbirdiegolf.com": 1,
+    "foraygolf.com": 1,
+    "frontofficesports.com": 1,
+    "stewartgolf.com": 1,
+    "golfsub70.com": 1,
+    "sundayswagger.com": 1,
+    "superspeedgolf.com": 1,
+    "mds.co": 1,
+    "swannies.co": 1,
+    "takomogolf.com": 1,
+    "vesselgolf.com": 1,
+    "voicecaddie.com": 1,
+    "americanbarbell.com": 1,
+    "shopbala.com": 1,
+    "bellsofsteel.us": 1,
+    "freakathlete.co": 1,
+    "gornation.com": 1,
+    "gymreapers.com": 1,
+    "insider.fitt.co": 1,
+    "iron-neck.com": 1,
+    "powerblock.com": 1,
+    "prxperformance.com": 1,
+    "klaviyo.com": 1,
+    "versagripps.com": 1
+   },
+   {
+    "fewer than two independent money signals": 30,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 24,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 3,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 6,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 10,
+    "fewer than two independent willingness-to-spend signals": 4,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "overall score below 50": 3,
+    "site unreachable, dead domain or error page": 2,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 2
+   },
+   0
+  ],
+  [
+   7,
+   100,
+   {
+    "Fitness & sports": 52,
+    "Beauty & personal care": 48
+   },
+   {
+    "yourreformer.com": 1,
+    "analyst-knowledge + live site check": 64,
+    "diademsports.com": 1,
+    "holbrookpickleball.com": 1,
+    "joola.com": 1,
+    "prokennex.com": 1,
+    "ronbus.com": 1,
+    "tyrolpickleball.com": 1,
+    "vaticpro.com": 1,
+    "bestqool.com": 1,
+    "powerplate.com": 1,
+    "boncharge.com": 1,
+    "gochirp.com": 1,
+    "hoogahealth.com": 1,
+    "mitoredlight.com": 1,
+    "1800dtc.com": 3,
+    "platinumtherapylights.com": 1,
+    "rollrecovery.com": 1,
+    "ceprunning.com": 1,
+    "jolyn.com": 1,
+    "nathansports.com": 1,
+    "roka.com": 1,
+    "saysh.com": 1,
+    "tifosioptics.com": 1,
+    "ultraspire.com": 1,
+    "vktry.com": 1,
+    "zootsports.com": 1,
+    "circular-ring.com": 1,
+    "formswim.com": 1,
+    "choosemuse.com": 1,
+    "huggermugger.com": 1,
+    "jalaclothing.com": 1,
+    "scoriaworld.com": 1,
+    "yogadesignlab.com": 1,
+    "yolohayoga.com": 1
+   },
+   {
+    "fewer than two independent money signals": 37,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 1,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 43,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 23,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 1,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 5,
+    "storefront served in AUD to a US visitor; not a US-first store": 2,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "fewer than two independent willingness-to-spend signals": 4,
+    "overall score below 50": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 1,
+    "site unreachable, dead domain or error page": 5,
+    "storefront served in HKD to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 2,
+    "no acquisition-specific spend signal (only retention tooling)": 1
+   },
+   0
+  ],
+  [
+   8,
+   100,
+   {
+    "Beauty & personal care": 100
+   },
+   {
+    "analyst-knowledge + live site check": 97,
+    "1800dtc.com": 1,
+    "beautyindependent.com": 1,
+    "getrecharge.com": 1
+   },
+   {
+    "storefront served in AED to a US visitor; not a US-first store": 1,
+    "fewer than two independent money signals": 32,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 60,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 21,
+    "storefront served in AUD to a US visitor; not a US-first store": 3,
+    "site unreachable, dead domain or error page": 2,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 1,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 7,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 6,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 6,
+    "storefront served in GBP to a US visitor; not a US-first store": 4,
+    "restricted or uncertain ChatGPT Ads category (medical/prescription)": 1,
+    "storefront served in EUR to a US visitor; not a US-first store": 3
+   },
+   0
+  ],
+  [
+   9,
+   100,
+   {
+    "Beauty & personal care": 15,
+    "Men's apparel & footwear": 85
+   },
+   {
+    "analyst-knowledge + live site check": 56,
+    "primermagazine.com": 18,
+    "themodestman.com": 3,
+    "toddshelton.com": 3,
+    "usalovelist.com": 2,
+    "apetogentleman.com": 1,
+    "stridewise.com": 2,
+    "modernfellows.com": 10,
+    "klaviyo.com": 1,
+    "retaildive.com": 1,
+    "dealroom.co": 1,
+    "1800dtc.com": 2
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 20,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 4,
+    "storefront served in GBP to a US visitor; not a US-first store": 5,
+    "fewer than two independent money signals": 48,
+    "storefront served in EUR to a US visitor; not a US-first store": 1,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 45,
+    "fewer than two independent willingness-to-spend signals": 8,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 4,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 12,
+    "storefront served in INR to a US visitor; not a US-first store": 1,
+    "site unreachable, dead domain or error page": 2,
+    "overall score below 50": 1
+   },
+   0
+  ],
+  [
+   10,
+   100,
+   {
+    "Men's apparel & footwear": 33,
+    "Women's apparel & footwear": 67
+   },
+   {
+    "analyst-knowledge + live site check": 84,
+    "1800dtc.com": 2,
+    "modernfellows.com": 1,
+    "pga.com": 1,
+    "toddshelton.com": 1,
+    "businessoffashion.com": 1,
+    "dealroom.co": 1,
+    "dallasinnovates.com": 1,
+    "siouxfalls.business": 1,
+    "loopreturns.com": 2,
+    "yotpo.com": 1,
+    "rebuyengine.com": 1,
+    "techcrunch.com": 1,
+    "klaviyo.com": 1,
+    "gorgias.com": 1
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 32,
+    "site unreachable, dead domain or error page": 11,
+    "fewer than two independent money signals": 42,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 31,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 12,
+    "storefront served in GBP to a US visitor; not a US-first store": 8,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 5,
+    "fewer than two independent willingness-to-spend signals": 5,
+    "store closed, parked, password-protected or challenge page": 1,
+    "overall score below 50": 1,
+    "storefront served in AUD to a US visitor; not a US-first store": 3,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 4,
+    "storefront served in EUR to a US visitor; not a US-first store": 1,
+    "no public contact route found": 2,
+    "storefront served in MYR to a US visitor; not a US-first store": 1,
+    "storefront served in CAD to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 1,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 1
+   },
+   1
+  ],
+  [
+   11,
+   100,
+   {
+    "Women's apparel & footwear": 50,
+    "Jewelry, watches, bags & eyewear": 50
+   },
+   {
+    "analyst-knowledge + live site check": 82,
+    "attentive.com": 2,
+    "loopreturns.com": 2,
+    "tapcart.com": 2,
+    "thingtesting.com": 8,
+    "1800dtc.com": 2,
+    "klaviyo.com": 2
+   },
+   {
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 10,
+    "fewer than two independent money signals": 21,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 20,
+    "no acquisition-specific spend signal (only retention tooling)": 2,
+    "site unreachable, dead domain or error page": 10,
+    "storefront served in AUD to a US visitor; not a US-first store": 3,
+    "fewer than two independent willingness-to-spend signals": 4,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 8,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 2,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 2,
+    "storefront served in EUR to a US visitor; not a US-first store": 1,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 1,
+    "no public contact route found": 1,
+    "overall score below 50": 1
+   },
+   0
+  ],
+  [
+   12,
+   100,
+   {
+    "Jewelry, watches, bags & eyewear": 100
+   },
+   {
+    "analyst-knowledge + live site check": 93,
+    "1800dtc.com": 7
+   },
+   {
+    "fewer than two independent money signals": 22,
+    "fewer than two independent willingness-to-spend signals": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 4,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 23,
+    "no acquisition-specific spend signal (only retention tooling)": 3,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 4,
+    "overall score below 50": 1,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 10,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 6,
+    "storefront served in CAD to a US visitor; not a US-first store": 2,
+    "storefront served in EUR to a US visitor; not a US-first store": 2,
+    "site unreachable, dead domain or error page": 1
+   },
+   1
+  ],
+  [
+   13,
+   100,
+   {
+    "Jewelry, watches, bags & eyewear": 41,
+    "Baby, kids & family": 59
+   },
+   {
+    "analyst-knowledge + live site check": 86,
+    "1800dtc.com": 4,
+    "thingtesting.com": 4,
+    "modernretail.co": 1,
+    "inc42.com": 1,
+    "mykudos.com": 1,
+    "beautyindependent.com": 1,
+    "slashgear.com": 2
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 59,
+    "fewer than two independent money signals": 39,
+    "site unreachable, dead domain or error page": 9,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 8,
+    "storefront served in HKD to a US visitor; not a US-first store": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 6,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 52,
+    "restricted or uncertain ChatGPT Ads category (medical/prescription)": 9,
+    "fewer than two independent willingness-to-spend signals": 3,
+    "storefront served in EUR to a US visitor; not a US-first store": 1,
+    "storefront served in AUD to a US visitor; not a US-first store": 1,
+    "overall score below 50": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 7,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 1,
+    "storefront served in CAD to a US visitor; not a US-first store": 1,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "storefront served in NZD to a US visitor; not a US-first store": 1
+   },
+   2
+  ],
+  [
+   14,
+   100,
+   {
+    "Baby, kids & family": 40,
+    "Pet": 60
+   },
+   {
+    "analyst-knowledge + live site check": 81,
+    "klaviyo.com": 4,
+    "1800dtc.com": 1,
+    "dealroom.co": 1,
+    "dtcetc.com": 8,
+    "shopify.com": 1,
+    "newmarketpitch.com": 1,
+    "horseandstylemag.com": 1,
+    "sstack.com": 2
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 143,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 96,
+    "storefront served in CAD to a US visitor; not a US-first store": 2,
+    "fewer than two independent money signals": 52,
+    "site unreachable, dead domain or error page": 13,
+    "storefront served in EUR to a US visitor; not a US-first store": 6,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 11,
+    "no acquisition-specific spend signal (only retention tooling)": 2,
+    "fewer than two independent willingness-to-spend signals": 7,
+    "overall score below 50": 3,
+    "storefront served in GBP to a US visitor; not a US-first store": 3,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 6,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 2
+   },
+   0
+  ],
+  [
+   15,
+   100,
+   {
+    "Pet": 7,
+    "Consumer electronics & office": 93
+   },
+   {
+    "analyst-knowledge + live site check": 92,
+    "1800dtc.com": 7,
+    "techcrunch.com": 1
+   },
+   {
+    "site unreachable, dead domain or error page": 8,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 46,
+    "overall score below 50": 4,
+    "store closed, parked, password-protected or challenge page": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 14,
+    "restricted or uncertain ChatGPT Ads category (cannabis/CBD)": 1,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 104,
+    "fewer than two independent money signals": 66,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 1,
+    "storefront served in CAD to a US visitor; not a US-first store": 1,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "storefront served in EUR to a US visitor; not a US-first store": 3,
+    "fewer than two independent willingness-to-spend signals": 7,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 2,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 8,
+    "storefront served in SEK to a US visitor; not a US-first store": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "restricted or uncertain ChatGPT Ads category (weapons)": 1,
+    "storefront served in SGD to a US visitor; not a US-first store": 1
+   },
+   0
+  ],
+  [
+   16,
+   100,
+   {
+    "Consumer electronics & office": 11,
+    "Home improvement & garden": 89
+   },
+   {
+    "analyst-knowledge + live site check": 98,
+    "1800dtc.com": 1,
+    "klaviyo.com": 1
+   },
+   {
+    "no prices shown on homepage and no financing signal; order value unverifiable": 68,
+    "fewer than two independent willingness-to-spend signals": 5,
+    "fewer than two independent money signals": 37,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 33,
+    "site unreachable, dead domain or error page": 7,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 4,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 2,
+    "restricted or uncertain ChatGPT Ads category (weapons)": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 2,
+    "overall score below 50": 1,
+    "storefront served in AUD to a US visitor; not a US-first store": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "no public contact route found": 1
+   },
+   2
+  ],
+  [
+   17,
+   100,
+   {
+    "Home improvement & garden": 12,
+    "Automotive & hobby": 88
+   },
+   {
+    "analyst-knowledge + live site check": 98,
+    "1800dtc.com": 1,
+    "retaildive.com": 1
+   },
+   {
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 14,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 62,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 51,
+    "site unreachable, dead domain or error page": 4,
+    "fewer than two independent money signals": 34,
+    "fewer than two independent willingness-to-spend signals": 7,
+    "no public contact route found": 2,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 1,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 2,
+    "store closed, parked, password-protected or challenge page": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 2,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "storefront served in AUD to a US visitor; not a US-first store": 1,
+    "storefront served in EUR to a US visitor; not a US-first store": 3,
+    "storefront served in CHF to a US visitor; not a US-first store": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "overall score below 50": 1
+   },
+   0
+  ],
+  [
+   18,
+   100,
+   {
+    "Automotive & hobby": 27,
+    "Food, beverage & gifting": 73
+   },
+   {
+    "analyst-knowledge + live site check": 94,
+    "1800dtc.com": 5,
+    "getrecharge.com": 1
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 75,
+    "fewer than two independent willingness-to-spend signals": 13,
+    "fewer than two independent money signals": 24,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 80,
+    "storefront served in GBP to a US visitor; not a US-first store": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 7,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 2,
+    "overall score below 50": 5,
+    "site unreachable, dead domain or error page": 12,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 7,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 3,
+    "storefront served in EUR to a US visitor; not a US-first store": 1
+   },
+   1
+  ],
+  [
+   19,
+   100,
+   {
+    "Food, beverage & gifting": 31,
+    "Jewelry, watches, bags & eyewear": 5,
+    "Men's apparel & footwear": 6,
+    "Consumer electronics & office": 3,
+    "Fitness & sports": 13,
+    "Automotive & hobby": 5,
+    "Women's apparel & footwear": 5,
+    "Pet": 1,
+    "Beauty & personal care": 2,
+    "Baby, kids & family": 1,
+    "Outdoor gear": 1,
+    "Home improvement & garden": 13,
+    "Furniture & home decor": 11,
+    "Sleep, bedding & bath": 3
+   },
+   {
+    "1800dtc.com": 3,
+    "analyst-knowledge + live site check": 64,
+    "getrecharge.com": 1,
+    "shopify.com": 32
+   },
+   {
+    "no prices shown on homepage and no financing signal; order value unverifiable": 113,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 71,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 10,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 2,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 3,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 19,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 19,
+    "overall score below 50": 4,
+    "fewer than two independent money signals": 39,
+    "fewer than two independent willingness-to-spend signals": 16,
+    "restricted or uncertain ChatGPT Ads category (weapons)": 1,
+    "site unreachable, dead domain or error page": 46,
+    "storefront served in CAD to a US visitor; not a US-first store": 4,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "storefront served in AUD to a US visitor; not a US-first store": 2,
+    "storefront served in EUR to a US visitor; not a US-first store": 5,
+    "no acquisition-specific spend signal (only retention tooling)": 1,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 3
+   },
+   5
+  ],
+  [
+   20,
+   100,
+   {
+    "Consumer electronics & office": 3,
+    "Furniture & home decor": 7,
+    "Home improvement & garden": 9,
+    "Sleep, bedding & bath": 11,
+    "Outdoor gear": 43,
+    "Automotive & hobby": 4,
+    "Fitness & sports": 6,
+    "Men's apparel & footwear": 16,
+    "Jewelry, watches, bags & eyewear": 1
+   },
+   {
+    "analyst-knowledge + live site check": 100
+   },
+   {
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 16,
+    "site unreachable, dead domain or error page": 53,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 99,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 26,
+    "fewer than two independent money signals": 50,
+    "fewer than two independent willingness-to-spend signals": 12,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 16,
+    "storefront served in GBP to a US visitor; not a US-first store": 4,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 1,
+    "no acquisition-specific spend signal (only retention tooling)": 3,
+    "storefront served in AUD to a US visitor; not a US-first store": 2,
+    "overall score below 50": 1,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 1
+   },
+   13
+  ],
+  [
+   21,
+   100,
+   {
+    "Men's apparel & footwear": 18,
+    "Women's apparel & footwear": 30,
+    "Baby, kids & family": 6,
+    "Jewelry, watches, bags & eyewear": 46
+   },
+   {
+    "analyst-knowledge + live site check": 100
+   },
+   {
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 17,
+    "storefront served in SEK to a US visitor; not a US-first store": 1,
+    "site unreachable, dead domain or error page": 42,
+    "store closed, parked, password-protected or challenge page": 2,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 47,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 5,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 35,
+    "fewer than two independent money signals": 45,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 1,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 5,
+    "storefront served in CAD to a US visitor; not a US-first store": 5,
+    "fewer than two independent willingness-to-spend signals": 9,
+    "storefront served in EUR to a US visitor; not a US-first store": 7,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 2,
+    "storefront served in GBP to a US visitor; not a US-first store": 5,
+    "overall score below 50": 2,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 1,
+    "restricted or uncertain ChatGPT Ads category (gambling/financial)": 1,
+    "restricted or uncertain ChatGPT Ads category (medical/prescription)": 2
+   },
+   6
+  ],
+  [
+   22,
+   100,
+   {
+    "Jewelry, watches, bags & eyewear": 15,
+    "Beauty & personal care": 38,
+    "Kitchen & cookware": 4,
+    "Automotive & hobby": 18,
+    "Food, beverage & gifting": 2,
+    "Consumer electronics & office": 23
+   },
+   {
+    "analyst-knowledge + live site check": 100
+   },
+   {
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 18,
+    "fewer than two independent willingness-to-spend signals": 22,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 3,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 161,
+    "site unreachable, dead domain or error page": 55,
+    "fewer than two independent money signals": 67,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 73,
+    "store closed, parked, password-protected or challenge page": 2,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 22,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 2,
+    "storefront served in EUR to a US visitor; not a US-first store": 3,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 4,
+    "storefront served in AUD to a US visitor; not a US-first store": 1,
+    "storefront served in SGD to a US visitor; not a US-first store": 1,
+    "storefront served in HKD to a US visitor; not a US-first store": 1,
+    "overall score below 50": 2,
+    "restricted or uncertain ChatGPT Ads category (weapons)": 2
+   },
+   5
+  ],
+  [
+   23,
+   100,
+   {
+    "Automotive & hobby": 45,
+    "Consumer electronics & office": 2,
+    "Fitness & sports": 48,
+    "Baby, kids & family": 4,
+    "Pet": 1
+   },
+   {
+    "analyst-knowledge + live site check": 100
+   },
+   {
+    "no prices shown on homepage and no financing signal; order value unverifiable": 117,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 20,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 23,
+    "fewer than two independent money signals": 54,
+    "site unreachable, dead domain or error page": 41,
+    "fewer than two independent willingness-to-spend signals": 13,
+    "storefront served in EUR to a US visitor; not a US-first store": 3,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 17,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 5,
+    "restricted or uncertain ChatGPT Ads category (weapons)": 1,
+    "overall score below 50": 6,
+    "storefront served in CHF to a US visitor; not a US-first store": 2,
+    "storefront served in MXN to a US visitor; not a US-first store": 1,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 2,
+    "storefront served in GBP to a US visitor; not a US-first store": 2,
+    "no acquisition-specific spend signal (only retention tooling)": 1
+   },
+   9
+  ],
+  [
+   24,
+   100,
+   {
+    "Automotive & hobby": 3,
+    "Home improvement & garden": 15,
+    "Consumer electronics & office": 4,
+    "Women's apparel & footwear": 16,
+    "Food, beverage & gifting": 12,
+    "Baby, kids & family": 1,
+    "Fitness & sports": 8,
+    "Beauty & personal care": 17,
+    "Pet": 1,
+    "Men's apparel & footwear": 10,
+    "Jewelry, watches, bags & eyewear": 10,
+    "Furniture & home decor": 1,
+    "Outdoor gear": 2
+   },
+   {
+    "analyst-knowledge + live site check": 13,
+    "postpilot.com": 7,
+    "superfiliate.com": 2,
+    "aspire.io": 2,
+    "sendlane.com": 2,
+    "ordergroove.com": 1,
+    "stay.ai": 1,
+    "nosto.com": 1,
+    "barrelny.com": 3,
+    "attentive.com": 6,
+    "aftersell.com": 3,
+    "shoplift.ai": 1,
+    "justuno.com": 2,
+    "octaneai.com": 2,
+    "rebuyengine.com": 7,
+    "shopify.com": 9,
+    "loopreturns.com": 4,
+    "gorgias.com": 2,
+    "klaviyo.com": 10,
+    "structured.agency": 1,
+    "postscript.io": 4,
+    "pilothouse.co": 3,
+    "yotpo.com": 3,
+    "tapcart.com": 2,
+    "intelligems.io": 1,
+    "northbeam.io": 3,
+    "commonthreadco.com": 4,
+    "loyaltylion.com": 1
+   },
+   {
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 56,
+    "fewer than two independent money signals": 21,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 12,
+    "no prices shown on homepage and no financing signal; order value unverifiable": 51,
+    "site unreachable, dead domain or error page": 23,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 11,
+    "storefront served in EUR to a US visitor; not a US-first store": 8,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 2,
+    "overall score below 50": 2,
+    "store closed, parked, password-protected or challenge page": 1,
+    "fewer than two independent willingness-to-spend signals": 7,
+    "storefront served in CHF to a US visitor; not a US-first store": 1,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 1,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 2,
+    "storefront served in GBP to a US visitor; not a US-first store": 9,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 2,
+    "storefront served in CAD to a US visitor; not a US-first store": 3,
+    "no public contact route found": 1,
+    "restricted or uncertain ChatGPT Ads category (medical/prescription)": 1
+   },
+   10
+  ],
+  [
+   25,
+   99,
+   {
+    "Home improvement & garden": 4,
+    "Men's apparel & footwear": 6,
+    "Baby, kids & family": 2,
+    "Pet": 4,
+    "Beauty & personal care": 18,
+    "Women's apparel & footwear": 19,
+    "Jewelry, watches, bags & eyewear": 18,
+    "Fitness & sports": 6,
+    "Kitchen & cookware": 1,
+    "Sleep, bedding & bath": 5,
+    "Outdoor gear": 2,
+    "Food, beverage & gifting": 6,
+    "Furniture & home decor": 7,
+    "Consumer electronics & office": 1
+   },
+   {
+    "smile.io": 1,
+    "barrelny.com": 1,
+    "friendbuy.com": 1,
+    "justuno.com": 2,
+    "octaneai.com": 1,
+    "rivo.io": 3,
+    "nosto.com": 3,
+    "underwaterpistol.com": 1,
+    "shopify.com": 4,
+    "dtcetc.com": 55,
+    "usalovelist.com": 27
+   },
+   {
+    "no prices shown on homepage and no financing signal; order value unverifiable": 89,
+    "site blocked automated check (403/429); not bypassed, so unverifiable": 10,
+    "site unreachable, dead domain or error page": 55,
+    "listed prices too low to support paid acquisition (median under $60, no subscription)": 76,
+    "no public contact route found": 1,
+    "domain redirects to a different site (possible acquisition, rebrand or parked domain)": 27,
+    "storefront served in GBP to a US visitor; not a US-first store": 7,
+    "fewer than two independent willingness-to-spend signals": 6,
+    "fewer than two independent money signals": 56,
+    "storefront served in AUD to a US visitor; not a US-first store": 1,
+    "storefront served in EUR to a US visitor; not a US-first store": 5,
+    "too large, public or conglomerate-owned for a founding pilot (analyst screen)": 12,
+    "no acquisition-specific spend signal (only retention tooling)": 2,
+    "live site does not clearly match the named brand (possible wrong or re-used domain)": 3,
+    "storefront served in THB to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (supplements with health claims)": 10,
+    "storefront served in INR to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (cannabis/CBD)": 3,
+    "storefront served in SEK to a US visitor; not a US-first store": 2,
+    "restricted or uncertain ChatGPT Ads category (alcohol)": 3,
+    "storefront served in NZD to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (medical/prescription)": 3,
+    "overall score below 50": 1,
+    "storefront served in CAD to a US visitor; not a US-first store": 1,
+    "restricted or uncertain ChatGPT Ads category (gambling/financial)": 2
+   },
+   8
+  ]
+ ]
+}
