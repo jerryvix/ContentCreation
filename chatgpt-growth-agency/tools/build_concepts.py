@@ -94,7 +94,7 @@ def page(b):
 
 <div class="foot">
 <div><b>{SENDER}</b><br>{TITLE}<br>{EMAIL}</div>
-<div class="disc">Written from public pages only. No {e(b['brand'])} account was accessed. This is an independent concept and has no affiliation with {e(b['brand'])}, OpenAI, Google or Shopify. Answers are illustrations and any policy, price or timing should be confirmed by the {e(b['brand'])} team before use.</div>
+<div class="disc"><i>Written from public pages only. Confirm policies and prices before use.</i></div>
 </div>
 </div></body></html>"""
 

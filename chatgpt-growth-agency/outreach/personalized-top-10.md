@@ -4,9 +4,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 
 **Sender:** Jerry Vixamar, AI Business Consultant, usgrantsandconsulting@gmail.com
 
-**Shape of every email:** a specific opener about the brand, the credibility line, the 1.2 billion weekly ChatGPT users fact (OpenAI, Nov 10 2026), two things that would help (the rebuilt answers page in bold and the measurement offer with the one-pager), then a call offer. No price is mentioned.
+**Attachments on every email:** the brand's rebuild PDF and `AI Discovery Overview.png`, both in `handoff/attachments/`. No links in the body.
 
-**One-pager:** https://gamma.app/docs/kegj2usxvh6w5qn
+**Shape of every email:** a specific opener about the brand, the credibility line, the 1.2 billion weekly ChatGPT users fact (OpenAI, Nov 10 2026), two things that would help (the rebuilt answers page in bold and the measurement offer with the one-pager), then a call offer. No price is mentioned.
 
 | # | Company | To | Rebuild page |
 |---|---|---|---|
@@ -37,9 +37,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Oliver Gal and two things would help.
 >
-> **One: Your FAQ gives two free-shipping rules (all contiguous US orders and orders of $400 or more) so an assistant can repeat either one. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/oliver-gal.pdf**
+> **One: Your FAQ gives two free-shipping rules (all contiguous US orders and orders of $400 or more) so an assistant can repeat either one. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Oliver Gal against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Oliver Gal against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Oliver Gal more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -61,9 +61,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Loftie and two things would help.
 >
-> **One: The same page already answers the six questions people ask before they order and that is the raw material an assistant needs. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/loftie.pdf**
+> **One: The same page already answers the six questions people ask before they order and that is the raw material an assistant needs. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Loftie against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Loftie against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Loftie more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -85,9 +85,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Turmerry and two things would help.
 >
-> **One: Sleep Foundation's review still lists your trial at 120 nights so an assistant can quote the old number. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/turmerry.pdf**
+> **One: Sleep Foundation's review still lists your trial at 120 nights so an assistant can quote the old number. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Turmerry against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Turmerry against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Turmerry more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -109,9 +109,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Baloo Living and two things would help.
 >
-> **One: A buyer left a 1-star review after expecting the queen blanket to drape over the bed and the sizing answer only shows up in your reply. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/baloo-living.pdf**
+> **One: A buyer left a 1-star review after expecting the queen blanket to drape over the bed and the sizing answer only shows up in your reply. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Baloo Living against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Baloo Living against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Baloo Living more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -133,9 +133,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into ChappyWrap and two things would help.
 >
-> **One: Gift shoppers ask whether an order will arrive in time and your answer (personalized items take up to 7 business days and rush shipping doesn't shorten embroidery) lives on individual product pages. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/chappywrap.pdf**
+> **One: Gift shoppers ask whether an order will arrive in time and your answer (personalized items take up to 7 business days and rush shipping doesn't shorten embroidery) lives on individual product pages. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend ChappyWrap against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend ChappyWrap against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring ChappyWrap more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -157,9 +157,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into CordaRoy's and two things would help.
 >
-> **One: Your refund policy asks buyers to check floor space and weight before ordering since they pay return shipping and that is the first thing a shopper asks an assistant. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/cordaroys.pdf**
+> **One: Your refund policy asks buyers to check floor space and weight before ordering since they pay return shipping and that is the first thing a shopper asks an assistant. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend CordaRoy's against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend CordaRoy's against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring CordaRoy's more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -181,9 +181,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Beddy's and two things would help.
 >
-> **One: "Which one is right for me?" is the question an assistant has to answer for a shopper choosing between them. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/beddys.pdf**
+> **One: "Which one is right for me?" is the question an assistant has to answer for a shopper choosing between them. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Beddy's against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Beddy's against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Beddy's more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -205,9 +205,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Nestig and two things would help.
 >
-> **One: Parents ask about crib safety certifications and delivery timing before they reach a product page and those are the answers an assistant has to get right. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/nestig.pdf**
+> **One: Parents ask about crib safety certifications and delivery timing before they reach a product page and those are the answers an assistant has to get right. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Nestig against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Nestig against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Nestig more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -229,9 +229,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Breeo and two things would help.
 >
-> **One: Your FAQ sorts buyers into X Series, Zentro, Y Series and Luxeve and says you can't promise zero smoke, which is what a shopper asking "which smokeless fire pit should I buy?" needs to hear. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/breeo.pdf**
+> **One: Your FAQ sorts buyers into X Series, Zentro, Y Series and Luxeve and says you can't promise zero smoke, which is what a shopper asking "which smokeless fire pit should I buy?" needs to hear. I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend Breeo against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend Breeo against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring Breeo more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >
@@ -253,9 +253,9 @@ Status: written and ready, **not sent**. Built from `outreach/emails.json` by `t
 >
 > 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into QuickZip and two things would help.
 >
-> **One: Your FAQ answers "Will this fit my bed?" with a link while your size chart has the real answer (a Queen fits mattresses 7.5 to 16 inches deep). I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/quickzip.pdf**
+> **One: Your FAQ answers "Will this fit my bed?" with a link while your size chart has the real answer (a Queen fits mattresses 7.5 to 16 inches deep). I rebuilt how those answers should read on one page and attached it.**
 >
-> Two: I can measure how often AI assistants recommend QuickZip against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
+> Two: I can measure how often AI assistants recommend QuickZip against three competitors and fix what they get wrong. A one-page overview is attached too.
 >
 > I'd like to walk you through a few low-risk ways to bring QuickZip more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
 >

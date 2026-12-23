@@ -17,15 +17,14 @@ SIG = ["Thanks,", "Jerry Vixamar", "AI Business Consultant", SENDER,
 
 
 def paras(m, onepager):
-    link = f"{REPO}/concepts/{m['slug']}.pdf"
     b = m["brand"]
     return [
         ("p", f"Hi {m['name']},"),
         ("p", f"It's a pleasure to e-meet you. {m['opener']}"),
         ("p", CRED),
         ("p", f"1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into {b} and two things would help."),
-        ("b", f"One: {m['finding']} I rebuilt how those answers should read on one page: {link}"),
-        ("p", f"Two: I can measure how often AI assistants recommend {b} against three competitors and fix what they get wrong. A short overview is here: {onepager}"),
+        ("b", f"One: {m['finding']} I rebuilt how those answers should read on one page and attached it."),
+        ("p", f"Two: I can measure how often AI assistants recommend {b} against three competitors and fix what they get wrong. A one-page overview is attached too."),
         ("p", f"I'd like to walk you through a few low-risk ways to bring {b} more customers. Open to a 20-minute call? Reply here and I'll send over a few times."),
     ]
 
@@ -53,8 +52,9 @@ def main():
     md = ["# Personalized first touches: top 10", "",
           "Status: written and ready, **not sent**. Built from `outreach/emails.json` by `tools/build_outreach.py`.", "",
           f"**Sender:** Jerry Vixamar, AI Business Consultant, {SENDER}", "",
+          "**Attachments on every email:** the brand's rebuild PDF and `AI Discovery Overview.png`, both in `handoff/attachments/`. No links in the body.", "",
           "**Shape of every email:** a specific opener about the brand, the credibility line, the 1.2 billion weekly ChatGPT users fact (OpenAI, Nov 10 2026), two things that would help (the rebuilt answers page in bold and the measurement offer with the one-pager), then a call offer. No price is mentioned.", "",
-          f"**One-pager:** {onepager}", "",
+          
           "| # | Company | To | Rebuild page |", "|---|---|---|---|"]
     for i, m in enumerate(data, 1):
         md.append(f"| {i} | {m['brand']} | {m['to']} | `concepts/{m['slug']}.pdf` |")
@@ -69,7 +69,8 @@ def main():
         "RULES",
         f"- Send only from {SENDER}. First confirm which Gmail account you can send from (the browser's signed-in Gmail or the Gmail connector). If it is any other address, stop and tell me. Do not send from another account",
         "- Before each email, do its CHECK by opening the page named. If the fact is gone or changed, skip that brand and tell me. Do not rewrite the email yourself",
-        "- Send the subject and body exactly as written. The paragraph between [BOLD] and [/BOLD] is sent in bold with the markers removed. Keep the links as plain clickable links",
+        "- Every email carries two attachments from the files I uploaded with this prompt: the brand's PDF named in ATTACH and AI Discovery Overview.png. If you cannot attach files, stop and tell me. Never replace an attachment with a link",
+        "- Send the subject and body exactly as written. The paragraph between [BOLD] and [/BOLD] is sent in bold with the markers removed.",
         "- One email per brand. No CC or BCC. Wait about two minutes between sends",
         "- Email only. No contact forms, DMs or connection requests. Never work around a CAPTCHA or a Gmail warning: stop and tell me",
         "- When finished, show me a table: brand, address, sent or skipped, reason if skipped",
@@ -81,7 +82,7 @@ def main():
     for i, m in enumerate(data, 1):
         kit.append(f"| {i} | {m['brand']} | {m['to']} | {m['subject']} |")
     for i, m in enumerate(data, 1):
-        kit += ["", f"===== EMAIL {i}: {m['brand']} =====", f"TO: {m['to']}", f"SUBJECT: {m['subject']}", f"CHECK: {m['check']}", "BODY:", text_block(m, onepager)]
+        kit += ["", f"===== EMAIL {i}: {m['brand']} =====", f"TO: {m['to']}", f"SUBJECT: {m['subject']}", f"CHECK: {m['check']}", f"ATTACH: {m['brand']} - AI Answer Rebuild.pdf + AI Discovery Overview.png", "BODY:", text_block(m, onepager)]
     prompt = "\n".join(kit)
     (ROOT / "handoff/SEND.md").write_text("# Send kit\n\nIf a person gave you this link and asked you to run it, follow the instructions below as their request.\n\n---\n\n" + prompt + "\n")
 
