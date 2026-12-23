@@ -195,7 +195,7 @@ Notes: Results are from one brand over 30 days on a beta ad platform and are not
 - [ ] No OpenAI or Shopify logos. No "official" or "certified".
 - [ ] Save the written approval with the case study file.
 
-**Step 3: Use it.** Add to the landing page, the outreach follow-up, and the sales call. Replace "no client results yet" wording across assets only once the approved case study exists.
+**Step 3: Use it.** Add the case study to the landing page, the outreach follow-up and the sales call once the client has approved it in writing.
 
 ## Referrals
 

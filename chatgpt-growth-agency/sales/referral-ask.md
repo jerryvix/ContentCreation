@@ -65,7 +65,7 @@ One ask. Do you know one or two founders at independent Shopify brands, roughly 
 If so, here's a blurb you can forward as is or rewrite:
 
 ---
-"[Friend], I've been working with Jerry at First Answer Studio on getting [Client Company] set up in ChatGPT and testing ads there. He handled the profile, the agent, tracking and the campaign, and reported the numbers straight. Thought it might be useful for [their brand]. His email is [TODO: founder email] if you want to talk."
+"[Friend], I've been working with Jerry Vixamar on getting [Client Company] set up in ChatGPT and testing ads there. He handled the profile, the agent, tracking and the campaign, and reported the numbers straight. Thought it might be useful for [their brand]. His email is usgrantsandconsulting@gmail.com if you want to talk."
 ---
 
 Only send it if you'd say this anyway. If nobody comes to mind, no reply needed.
@@ -74,7 +74,6 @@ Thanks,
 Jerry
 ```
 
-[TODO: confirm agency name] before using the blurb.
 
 Edit the blurb so it matches what they have actually said. Never put a result or a number in a client's mouth that they haven't approved.
 
@@ -114,7 +113,7 @@ Hi [Referred Name],
 
 I do the same for a few independent Shopify brands: profile, Business Agent, tracking and a first campaign, with you owning every account. It's a new channel, so I don't promise returns. The pilot is designed to show what a customer costs there.
 
-Open to a 20-minute call to see whether it fits [Their Brand]? [TODO: calendar booking link]
+Worth 20 minutes to see whether it fits [Their Brand]? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -128,7 +127,7 @@ If this is the first contact with someone who hasn't asked to hear from you and 
 
 Partners are people who already serve your ideal client and don't offer this: Shopify developers and theme shops, Meta and Google ads freelancers, email and SMS agencies, fractional CMOs, product photographers, 3PL account managers, ecommerce bookkeepers.
 
-**When to ask:** once you have at least one completed pilot you can describe honestly. Before that, you can still open the conversation but say plainly you're pre-proof.
+**When to ask:** once you have at least one completed pilot you can describe honestly. Before that, you can still open the conversation with Script 7. Never claim results from ChatGPT Ads or Business Agents.
 
 ### Script 6: Partner outreach (with a finished pilot)
 
@@ -137,11 +136,13 @@ Partners are people who already serve your ideal client and don't offer this: Sh
 ```
 Hi [Partner Name],
 
-I'm Jerry. I run First Answer Studio, a one-person studio in Los Angeles that sets Shopify brands up in ChatGPT: Business Hub profile, Business Agent, tracking and a first ads test.
+I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
+
+One service I offer is setting Shopify brands up in ChatGPT: Business Hub profile, Business Agent, tracking and a first ads test.
 
 You work with the brands I'm a fit for and, as far as I can tell, this isn't something you offer. If a client asks you about ChatGPT, I'd be glad to be the person you send them to. I don't do [their service] so I won't compete with you, and I'll send [their service] work your way when my clients need it.
 
-Worth a 15-minute call? [TODO: calendar booking link]
+Worth 15 minutes? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -154,11 +155,13 @@ Include [TODO: business mailing address] and an opt-out line if this is a cold e
 ```
 Hi [Partner Name],
 
-I'm Jerry, an MBA student at UCLA Anderson focused on go-to-market for AI companies. I'm starting a small studio that sets Shopify brands up in ChatGPT and runs a first ads test for them.
+I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
 
-I'm early and don't have case studies yet, so I'm not asking you to vouch for me. I'm asking whether your clients have started bringing up ChatGPT, and whether it would help to have someone to point them to.
+One service I offer is setting Shopify brands up in ChatGPT and running a first ads test for them. OpenAI's business tools launched in November so the channel is new for everyone.
 
-Open to a quick call to compare notes? [TODO: calendar booking link]
+Have your clients started bringing up ChatGPT? If so it may help to have someone to point them to.
+
+Open to a quick call to compare notes? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry

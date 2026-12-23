@@ -1,0 +1,322 @@
+[
+ {
+  "slug": "oliver-gal",
+  "brand": "Oliver Gal",
+  "category": "statement wall art",
+  "finding_title": "The FAQ gives two free-shipping rules on one page for contiguous US orders",
+  "finding_detail": "The FAQ says all contiguous US orders ship free and further down says free ground shipping applies on orders of $400 or more. An AI assistant reading the page could give a shopper either answer.",
+  "finding_source": "https://olivergal.com/pages/faq",
+  "qa": [
+   {
+    "q": "I'm in California. If I order a gold leaf piece today, when would it arrive?",
+    "a": "Every piece is made to order. Specialty finishes such as gold leaf have a listed production time of 15 business days. Ground transit to the US West Coast is listed at 4 to 5 business days after that. These are estimates, not guarantees. If you need a set date, contact the team before ordering."
+   },
+   {
+    "q": "Can I return it if it doesn't work in my room?",
+    "a": "Yes, in most cases. Return shipping is free within the contiguous US on new, undamaged artwork if you start the return within 30 days of delivery. Some items are excluded. Custom name artwork is final sale and international sales are final (EU consumers have separate statutory rights). Check the product page before you order."
+   },
+   {
+    "q": "Is shipping free?",
+    "a": "The site states that orders in the contiguous US ship free by ground. Freight items, Hawaii and Alaska are excluded. The policy pages also mention a $400 order minimum for free ground shipping. I can't confirm which applies to a smaller order. The cart shows the final shipping cost before you pay."
+   }
+  ],
+  "fixes": [
+   "State one free-shipping rule on the FAQ and the shipping page",
+   "Set one shadowbox production time on the FAQ and the shipping page",
+   "Separate Diamond Dust glitter from specialty glitter in the production times"
+  ],
+  "unverified": [
+   "Which free-shipping rule applies to orders under $400",
+   "Which Sleeping Beauties size maps to which listed price",
+   "Whether any warranty exists beyond the transit damage process"
+  ]
+ },
+ {
+  "slug": "loftie",
+  "brand": "Loftie",
+  "category": "bedside alarm clocks",
+  "finding_title": "The Clock page already lists the six questions shoppers ask before they order",
+  "finding_detail": "A block titled \"Before you buy\" answers them and a table compares the $199.99 Clock with Hatch and a phone alarm across seven rows. That is ready source material for an AI assistant answering shoppers.",
+  "finding_source": "https://byloftie.com/products/loftie",
+  "qa": [
+   {
+    "q": "Does the Loftie Clock need a subscription or Wi-Fi?",
+    "a": "No subscription. Loftie Membership is an optional extra. You need the Loftie app and 2.4 GHz Wi-Fi once for setup. After that an Offline Mode keeps alarms, sounds, the nightlight, sleep timer and blackout mode working. New sounds and software updates need Wi-Fi."
+   },
+   {
+    "q": "I'm buying it as a gift. Can they return it in January?",
+    "a": "Yes. Orders placed on or after November 1, 2026 can be returned or exchanged through January 31, 2027 or 30 days from delivery, whichever is later. It must come back like-new with all parts. The recipient sets it up with their own email. Refurbished Clocks and some small items are final sale."
+   },
+   {
+    "q": "How much is it, and can I use my HSA or FSA?",
+    "a": "The Loftie Clock is $199.99 and ships free. Loftie works with Truemed so qualified customers can pay with HSA or FSA funds. Eligibility and tax savings vary by person. I can't tell you what you would save."
+   }
+  ],
+  "fixes": [
+   "List final-sale items and the 50% refund rule beside the trial badge",
+   "State the full free-shipping rule for orders under $100 on product pages",
+   "Say what Loftie Membership includes and what it costs"
+  ],
+  "unverified": [
+   "Lamp specs and trial terms",
+   "What Loftie Membership includes and costs",
+   "Whether the \"Ends Dec 1\" sale block still shows to shoppers"
+  ]
+ },
+ {
+  "slug": "turmerry",
+  "brand": "Turmerry",
+  "category": "organic latex mattresses",
+  "finding_title": "Sleep Foundation's review of Turmerry's latex mattress still states a 120-night trial",
+  "finding_detail": "The review, updated October 16, 2026, quotes 120 nights. Turmerry's refund policy as last read gives 365 nights for mattress orders on or after November 21, 2026. An AI assistant citing the review gives shoppers the shorter term.",
+  "finding_source": "https://www.sleepfoundation.org/mattress-reviews/turmerry-natural-and-organic-latex-mattress-review",
+  "qa": [
+   {
+    "q": "How long is the trial on the latex hybrid, and what if it's too firm?",
+    "a": "Per the brand's page as last read, mattress orders placed on or after November 21, 2026 get a 365-night trial. If the firmness is off during the trial, Turmerry sends a different comfort layer free and you keep the old one. After the 30-night minimum you can choose 110% store credit or a 100% refund."
+   },
+   {
+    "q": "I read that Turmerry's trial is 120 nights. Which is right?",
+    "a": "Both, depending on the order date. Per the brand's page as last read, orders before November 21, 2026 keep the 120-night trial. Mattress orders on or after that date get 365 nights. Toppers are 120 nights."
+   },
+   {
+    "q": "Does the mattress come assembled?",
+    "a": "No. Per the brand's page as last read, Turmerry's latex mattresses arrive in about 3 to 5 boxes and you put the layers together at home in roughly 20 to 30 minutes. Ground shipping is free in the contiguous US and typical delivery is 4 to 5 business days."
+   }
+  ],
+  "fixes": [
+   "Ask Sleep Foundation to update the 120-night trial to the current terms",
+   "State warranty length and delivery time by model on one page",
+   "Add the self-assembly and box count note to the product page"
+  ],
+  "unverified": [
+   "That the 365-night trial and its start date are current",
+   "Warranty length by model, 25 years versus the 20 years in the review",
+   "Comfort-layer swap rules and how returns by donation work"
+  ]
+ },
+ {
+  "slug": "baloo-living",
+  "brand": "Baloo Living",
+  "category": "cotton weighted blankets",
+  "finding_title": "A 1-star review shows a buyer expected the Full/Queen blanket to drape over the sides",
+  "finding_detail": "The 60 x 80 inch Full/Queen equals the mattress top \"with little overhang\" and Baloo's reply says its comforters drape instead. The answer is on the page yet the buyer missed it. An AI assistant can state it before purchase.",
+  "finding_source": "https://balooliving.com/products/weighted-blanket",
+  "qa": [
+   {
+    "q": "Will the queen weighted blanket cover my whole queen bed?",
+    "a": "It covers the top of the mattress with little overhang and won't drape down the sides. It measures 60 x 80 inches. If you want the look of regular bedding, Baloo's Weighted Comforter ($308) has extra non-weighted fabric that drapes over the sides."
+   },
+   {
+    "q": "Can my partner and I share one?",
+    "a": "The 15 lb and 20 lb Full/Queen blankets are not intended to be shared. Baloo describes the 25 lb King (80 x 87 inches) as good for couples. Its most popular option is the 12 lb Throw."
+   },
+   {
+    "q": "What does a return cost?",
+    "a": "US orders can be returned or exchanged within 30 days of delivery by emailing care@balooliving.com. It's free if you added Checkout+ returns coverage ($3.98) at checkout. Otherwise the return label cost is deducted from your refund. Original shipping charges aren't refunded. For your specific order, the care team has the final word."
+   }
+  ],
+  "fixes": [
+   "Move the mattress-top fit note higher on the Weighted Blanket page",
+   "Use one return cost rule on the product FAQ and the refund policy",
+   "Add guidance by body weight to the weight recommendations"
+  ],
+  "unverified": [
+   "Whether the King comes in 20 lb, 25 lb or both",
+   "Which return wording is current",
+   "The current Checkout+ price"
+  ]
+ },
+ {
+  "slug": "beddys",
+  "brand": "Beddy's",
+  "category": "zipper bedding sets",
+  "finding_title": "The homepage menu lists four zipper bedding tiers from $139+ to $419+",
+  "finding_detail": "Simple is $139+, Original $219+, ZipBase $349+ and Dual Comfort $419+. Choosing between them is a comparison question shoppers put to an AI assistant. The comparison page as last read showed $344.95 and $429.95 for the top two tiers.",
+  "finding_source": "https://beddys.com/",
+  "qa": [
+   {
+    "q": "I need bedding for a top bunk my kid can make alone. What do you suggest?",
+    "a": "Every tier zips closed instead of tucking. Sets come in toddler, twin, twin XL, full, queen and king. The menu has a bunk bed collection. For mattress depth or a specific bunk frame, I would hand you to the Beddy's team for an exact fit answer."
+   },
+   {
+    "q": "Do you make bedding for RVs?",
+    "a": "Yes. The site has RV and Airstream size categories. Per the brand's page as last read, ZipBase is the tier listed with RV sizes. RV mattresses vary a lot. Share your mattress dimensions and the team can confirm which size matches."
+   },
+   {
+    "q": "What is the difference between the Beddy's sets?",
+    "a": "Simple starts at $139 and Original at $219. Per the brand's page as last read, Original combines comforter, sheets and blanket with a minky or 100% cotton liner. ZipBase starts around $349 and adds a zip-off bottom sheet. Dual Comfort starts around $419 and adds zip-out cotton and minky liners. Check prices for your size."
+   }
+  ],
+  "fixes": [
+   "Show one starting price per tier on the menu and the comparison page",
+   "State beside the $350 banner that the threshold is pre-tax and after discounts",
+   "Note beside the free returns banner that original shipping is not refunded"
+  ],
+  "unverified": [
+   "Tier details and prices on the comparison page",
+   "Current shipping and refund terms",
+   "Which tier fits bunk beds and daybeds"
+  ]
+ },
+ {
+  "slug": "nestig",
+  "brand": "Nestig",
+  "category": "convertible nursery cribs",
+  "finding_title": "As last read, the Wave Crib page showed delivery about five weeks out",
+  "finding_detail": "The shipping policy as last read is one sentence with no costs or timelines. A parent spending $849 will ask an AI assistant whether the crib arrives before a due date. The estimate changes and needs a fresh check.",
+  "finding_source": "https://nestig.com/products/the-wave-crib",
+  "qa": [
+   {
+    "q": "How much is the Wave Crib and what comes in the box?",
+    "a": "Per the brand's page as last read, the Wave Crib is $849 in Natural or White and $899 in Walnut. It includes the mini crib with its mattress plus the conversion kits for a full-size crib and a toddler bed. The full-size mattress is sold separately."
+   },
+   {
+    "q": "Do I need to buy a mattress?",
+    "a": "Not for the mini crib stage. Per the brand's page as last read, the mini mattress comes with the crib. When you convert to the full-size crib you will need a full-size crib mattress, which is not included. The Nestig team can confirm the fit before you buy one."
+   },
+   {
+    "q": "What if it does not work in our nursery?",
+    "a": "Per the brand's page as last read, Nestig offers a 60-day risk-free trial on everything except wallpaper and customised items. For a crib, a pickup partner collects it without reboxing. Cribs carry an 18-year warranty and other products carry a 2-year limited warranty."
+   }
+  ],
+  "fixes": [
+   "Add shipping costs and delivery timelines to the shipping policy",
+   "Name the full-size mattress to buy on the Wave Crib page",
+   "Explain what each safety certification covers on the product page"
+  ],
+  "unverified": [
+   "Current Wave Crib prices and what ships in the box",
+   "Live delivery estimate, which changes by stock and finish",
+   "Trial and warranty terms as they read today"
+  ]
+ },
+ {
+  "slug": "chappywrap",
+  "brand": "ChappyWrap",
+  "category": "woven cotton-blend blankets",
+  "finding_title": "Personalized orders take up to 7 business days and rush shipping does not shorten that",
+  "finding_detail": "The Harborview Herringbone page states this inside the personalization panel, where embroidery starts at +$20. A gift shopper on a deadline asks an AI assistant this before buying and may not see the panel first.",
+  "finding_source": "https://chappywrap.com/products/harborview-herringbone-navy-blanket",
+  "qa": [
+   {
+    "q": "I need a gift under $100. What do you suggest?",
+    "a": "The Midi (40x60 in) in Harborview Herringbone Navy is $85. Harborview Herringbone is ChappyWrap's bestselling pattern. The Midi suits toddler beds, travel bags or office chairs. You can add embroidery from $20 and a gift box."
+   },
+   {
+    "q": "Can I put a name on it and how long does that take?",
+    "a": "Yes. Text embroidery is from $20 per item with up to 12 characters per line. Personalized items need up to 7 business days for fulfillment and rush shipping does not shorten that. Personalized items cannot be returned. Double-check the spelling."
+   },
+   {
+    "q": "Is it machine washable? Will it pill?",
+    "a": "Yes. Wash cold on a gentle cycle and tumble dry on low heat. The blanket is a blend of 58% cotton, 35% acrylic and 7% polyester, woven in Europe. ChappyWrap describes it as resistant to shrinking, pilling and fuzz."
+   }
+  ],
+  "fixes": [
+   "Publish one returns answer covering standard, sale and personalized items",
+   "Show the 7 business day embroidery time before shoppers choose personalization",
+   "Add shipping cost and delivery time to the shipping policy page"
+  ],
+  "unverified": [
+   "Shipping cost and delivery time by method",
+   "Current refund terms for personalized items",
+   "Size guide dimensions for each blanket size"
+  ]
+ },
+ {
+  "slug": "cordaroys",
+  "brand": "CordaRoy's",
+  "category": "convertible bean bag chairs",
+  "finding_title": "As last read, the refund policy puts return shipping on the customer",
+  "finding_detail": "Returns must be requested within 30 days and the policy asks buyers to consider floor space and product weight first. A shopper will ask an AI assistant this before ordering a large item. No site page was re-read on 2026-12-23.",
+  "finding_source": "https://cordaroys.com/policies/refund-policy",
+  "qa": [
+   {
+    "q": "How much is a Queen?",
+    "a": "Per the brand's page as last read, the Queen is $399.99 in Chenille and $429.99 in Terry Corduroy. The Full is $329.99 in Chenille and $349.99 in Terry Corduroy. A sale code may be running. Check the site for today's price before you order."
+   },
+   {
+    "q": "If it doesn't fit my room, can I send it back?",
+    "a": "Per the brand's page as last read, you can request a return within 30 days of receiving it. You pay the return shipping on a large and heavy item. Check floor space and weight first. Orders placed in November and December can be returned until January 15."
+   },
+   {
+    "q": "I'm buying it as a gift. When will it ship and will the box spoil the surprise?",
+    "a": "Per the brand's page as last read, each one is filled to order and ships from the Mississippi factory within 3 to 5 business days via FedEx Ground. The packaging shows what is inside. Have it delivered where the recipient won't see it. The foam ships compressed and should be unboxed promptly."
+   }
+  ],
+  "fixes": [
+   "State on product pages that the customer pays return shipping",
+   "Publish what the lifetime guarantee covers and how to claim",
+   "Tell gift buyers on product pages that the packaging shows the contents"
+  ],
+  "unverified": [
+   "Who pays return shipping and the return window today",
+   "Lifetime guarantee terms",
+   "Size guide dimensions and product weight"
+  ]
+ },
+ {
+  "slug": "breeo",
+  "brand": "Breeo",
+  "category": "smokeless fire pits",
+  "finding_title": "The FAQ says Breeo cannot guarantee its fire pits will never produce smoke",
+  "finding_detail": "It says a Breeo produces \"significantly less smoke than a conventional fire pit\" when the fire is built properly. That plain answer is the kind of source an AI assistant can quote when shoppers ask whether the pits are smokeless.",
+  "finding_source": "https://breeo.com/pages/faq",
+  "qa": [
+   {
+    "q": "Which Breeo should I get for a small patio if I want to cook on it?",
+    "a": "Look at the X Series, which Breeo describes as built for hosting and live-fire cooking. The X19 is the size it recommends for small patios. If you have room, the X24 is its bestseller and the all-around size. The X Series was listed from $399 on the homepage on 2026-12-23."
+   },
+   {
+    "q": "I already have a stone fire ring. Can I drop a Breeo into it?",
+    "a": "That is what the Zentro is for. Breeo describes it as a drop-in insert for stone or block surrounds. The stainless Zentro insert was listed from $1,099. For fit against your ring's dimensions, use the \"Shop with an Expert\" chat or call 1-800-413-9848."
+   },
+   {
+    "q": "Stainless or corten steel?",
+    "a": "Breeo says both will last a lifetime. It offers 304 Stainless Steel or Corten Steel. Corten arrives in a blue steel finish and develops a weathered patina over time. The choice comes down to the look you want."
+   }
+  ],
+  "fixes": [
+   "State one shipping cost rule on the homepage and the shipping policy",
+   "Summarize return exceptions by model in one place",
+   "Add warranty terms to the FAQ"
+  ],
+  "unverified": [
+   "Shipping rates shown at checkout",
+   "Return exceptions, restocking fee and holiday window",
+   "Warranty terms"
+  ]
+ },
+ {
+  "slug": "quickzip",
+  "brand": "QuickZip",
+  "category": "zip-on fitted sheets",
+  "finding_title": "The FAQ answers \"Will this fit my bed?\" with a link to the size chart",
+  "finding_detail": "The chart has the exact answer: a Queen fits mattresses 7.5 to 16 inches deep and a King 10.5 to 17.5 inches. An AI assistant reading only the FAQ has no numbers to give a shopper.",
+  "finding_source": "https://quickzip.com/pages/faq-general",
+  "qa": [
+   {
+    "q": "My queen mattress is 14 inches deep. Will QuickZip fit?",
+    "a": "Yes, per the size chart. The Queen fitted sheet fits mattresses from 7.5 to 16 inches deep. If you add a topper, measure the total depth and stay under 16 inches."
+   },
+   {
+    "q": "I have a split king adjustable bed. What do I order?",
+    "a": "Split King is sold as two fitted sheets, each 80x39 inches, for mattresses 6.5 to 15 inches deep. If your bed is one mattress split only at the head, that is a Flex Top King (76x80 inches with a 34 inch top center split). It is a different product."
+   },
+   {
+    "q": "Can I return them if I've already washed and slept on them?",
+    "a": "Yes. The 60-day Happiness Guarantee says you can sleep on it, change it and wash it and still return it for a full refund. Returns are free for US orders. Outside the US you pay return shipping."
+   }
+  ],
+  "fixes": [
+   "Answer \"Will this fit my bed?\" in the FAQ with depth ranges by size",
+   "State that a first order needs a Base because add-on sheets exclude it",
+   "Explain the Split King and Flex Top King difference in the FAQ"
+  ],
+  "unverified": [
+   "Delivery days and the international carrier",
+   "Product prices and what each set includes",
+   "Which products are 100% cotton and which use ComfortCore"
+  ]
+ }
+]

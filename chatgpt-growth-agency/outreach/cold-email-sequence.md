@@ -21,10 +21,13 @@ Can say:
 
 - "I prepared a short audit from your public site"
 - "I drafted a mock Business Agent concept on paper"
-- "I have no client results yet. This is a founding pilot"
+- "I'm an AI business consultant. I help businesses use AI to run leaner and make more money"
+- "OpenAI's business tools launched in November so the channel is new for everyone"
 
 Cannot say:
 
+- Client names, client counts, numbers or testimonials
+- Any result from ChatGPT Ads or Business Agents
 - That he built, claimed, accessed or tested their live OpenAI profile or agent
 - That ChatGPT will recommend them, rank them or send sales
 - That he is a partner of or certified by OpenAI, Shopify or HubSpot
@@ -32,7 +35,9 @@ Cannot say:
 
 ## Fill-ins
 
-- [TODO: founder email] [TODO: calendar booking link] [TODO: landing page URL] [TODO: business mailing address]
+- [TODO: landing page URL] [TODO: business mailing address]
+- Sender email is usgrantsandconsulting@gmail.com
+- Calls get booked by reply. No booking link goes in a cold email
 - [First name], [Brand], [Product] and the first-line brackets are per-prospect and come from `prospects/` and `audits/`
 
 ---
@@ -110,11 +115,11 @@ Hi [First name],
 
 It's a pleasure to e-meet you. [Personalized first line from the bank.]
 
-I'm Jerry, a UCLA Anderson MBA student in Los Angeles starting a small studio that sets up Shopify brands on ChatGPT's new business profiles, Business Agents and ads.
+I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
 
-I prepared a short audit of [Brand] from your public site with a mock Business Agent concept: the questions shoppers ask about [Product] and how an agent could answer them. It's on paper only. I haven't accessed any account of yours.
+I prepared a short audit of [Brand] from your public site with a mock ChatGPT Business Agent concept: the questions shoppers ask about [Product] and how an agent could answer them. It's on paper only. I haven't accessed any account of yours.
 
-Open to a 20-minute fit call to walk through it? [TODO: calendar booking link]
+Worth 20 minutes to walk through it? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -131,13 +136,13 @@ Subject: [Brand] on ChatGPT: short audit
 
 Hi [First name],
 
-[Personalized first line from the bank.]
+It's a pleasure to e-meet you. [Personalized first line from the bank.]
 
-I'm Jerry, a UCLA Anderson MBA student starting a small studio that sets up Shopify brands on ChatGPT's business tools and ads.
+I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
 
-I prepared a short audit of [Brand] from your public site with a mock Business Agent concept. I haven't accessed any account of yours.
+I prepared a short audit of [Brand] from your public site with a mock ChatGPT Business Agent concept. I haven't accessed any account of yours.
 
-Could I walk you through it in 20 minutes? [TODO: calendar booking link]
+Worth 20 minutes? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -158,9 +163,7 @@ One thing from the [Brand] audit: [specific finding, for example "your return po
 
 It's a small fix and it matters more now that OpenAI lets brands publish their own Business Agent. I mapped [number] shopper questions like this for [Brand].
 
-I should say I'm early and have no client results yet, which is why this is a founding pilot.
-
-Worth 20 minutes to go through it? [TODO: calendar booking link]
+Worth 20 minutes to go through it? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -187,7 +190,7 @@ Hi [First name],
 
 Last note from me on this. I know the timing over the holidays is rough.
 
-The [Brand] audit and mock agent concept are yours if you want them, with or without working together. If ChatGPT is on your list for Q1, a 20-minute call is here: [TODO: calendar booking link]
+The [Brand] audit and mock agent concept are yours if you want them, with or without working together. If ChatGPT is on your list for Q1, reply here and I'll send over a few times for a 20-minute call.
 
 If not, no reply needed and I won't email again.
 
@@ -204,18 +207,19 @@ After touch 3 with no reply: set `close_status` to `no_response` in the CRM and 
 ## Compliance footer (paste under every cold email)
 
 ```
-Jerry [TODO: last name], First Answer Studio
-[TODO: business mailing address]
-[TODO: founder email] | [TODO: landing page URL]
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com | [TODO: business mailing address]
+[TODO: landing page URL]
 
-I'm writing because [Brand] looks like a fit for a service I offer. First Answer Studio is independent and not affiliated with or endorsed by OpenAI, Shopify or HubSpot.
+I'm writing because [Brand] looks like a fit for a service I offer. I'm independent and not affiliated with or endorsed by OpenAI, Shopify or HubSpot.
 Don't want emails from me? Reply "no thanks" and I won't contact you again.
 ```
 
 Notes on the footer:
 
 - [TODO: business mailing address] must be a valid physical postal address. A registered PO box or a private mailbox from a commercial mail receiving agency can qualify. Verify before using one
-- [TODO: last name] is an added placeholder so the sender identity is complete
+- The footer names the sender in full so the sender identity is complete
 - Keep the footer in all three touches
 
 ---
@@ -224,7 +228,7 @@ Notes on the footer:
 
 | Reply | What to do | Template |
 |---|---|---|
-| "Send the audit" | Send it the same day with the booking link | A |
+| "Send the audit" | Send it the same day and offer call times by reply | A |
 | "Not now" | Thank them, ask permission to check in next quarter, log the date | B |
 | "What does it cost?" | Answer directly with the real price | C |
 | "Are you with OpenAI?" | Say no plainly | D |
@@ -237,7 +241,7 @@ Hi [First name],
 
 Here it is: [link or attachment]. Everything in it comes from your public site as of [date]. I haven't accessed any account of yours.
 
-The mock agent section is the part worth talking through. 20 minutes here if useful: [TODO: calendar booking link]
+The mock agent section is the part worth talking through. Worth 20 minutes? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -263,7 +267,7 @@ The founding pilot is $2,500 one-time setup plus $1,000 a month, month to month 
 
 I guarantee the deliverables and transparent reporting. I don't guarantee sales or ROAS and nobody honestly can on a channel this new.
 
-20 minutes to see if it fits? [TODO: calendar booking link]
+Worth 20 minutes to see if it fits? Reply here and I'll send over a few times.
 
 Thanks,
 Jerry
@@ -315,5 +319,5 @@ Deliverability basics (so honest emails reach the inbox):
 
 - [ ] Send from a custom domain mailbox with SPF, DKIM and DMARC set up
 - [ ] Keep volume low: 10 to 15 new emails a day, sent one at a time
-- [ ] Plain text, no images, no tracking pixels, one link at most (the booking link)
+- [ ] Plain text, no images, no tracking pixels, one link at most
 - [ ] If more than 1 in 20 emails bounce, pause and re-check the contact sources

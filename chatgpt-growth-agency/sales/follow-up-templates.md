@@ -47,7 +47,7 @@ Hi [Name],
 
 I haven't heard back so I'll assume now isn't the time and stop following up.
 
-The audit I sent is yours to keep. If ChatGPT becomes a priority later you know where to find me: [TODO: founder email]
+The audit I sent is yours to keep. If ChatGPT becomes a priority later you know where to find me: usgrantsandconsulting@gmail.com
 
 Cheers,
 Jerry
@@ -232,7 +232,7 @@ What I need from you before the call:
 - Your primary conversion event (I assume purchase) and your target cost per new customer
 
 Access (I'll send step-by-step instructions for each):
-- Business Hub: add me as a member using [TODO: founder email]
+- Business Hub: add me as a member using usgrantsandconsulting@gmail.com
 - Ads Manager: your Global Admin shares the ad account with my organization with the role you choose. If you don't have an ad account yet, you create it under your company and add your own card. I'll walk you through it on the call
 - Shopify: collaborator access, or you install OpenAI's Shopify app with me on the call
 

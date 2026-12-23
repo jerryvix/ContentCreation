@@ -155,4 +155,4 @@ This proposal is a summary of scope and price. The signed pilot agreement govern
 | Signature | | |
 | Date | | |
 
-Questions: [TODO: founder email] · Book time: [TODO: calendar booking link]
+Questions: usgrantsandconsulting@gmail.com · Book time: [TODO: calendar booking link]

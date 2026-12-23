@@ -43,13 +43,13 @@ Copy and say:
 
 ## 4. Elevator pitch (about 60 seconds)
 
-> I'm Jerry. I'm an MBA at UCLA Anderson focused on go-to-market and pricing for AI companies, and I run a small studio that does one thing: getting independent Shopify brands set up and tested on ChatGPT.
+> I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. My newest service gets independent Shopify brands set up and tested on ChatGPT.
 >
 > Here's the situation. OpenAI launched Businesses in ChatGPT in beta on November 10. Eligible brands can claim a profile, connect a product feed, and publish a Business Agent that answers shopper questions. Ads start at $25 a day in the US. It's early, it's in beta, and OpenAI itself says there are no benchmarks.
 >
 > So I built a pilot. Fourteen days to set up the profile, feed, agent, tracking and first campaign. Thirty days of managed testing. $2,500 setup, $1,000 a month, and you pay OpenAI directly for ads, about $750 minimum for the test. You own the accounts and the data. I can't promise sales and I won't promise ChatGPT will recommend you. What I promise is a clean setup, a tested agent, honest reporting and a clear decision at day 30.
 >
-> I'm taking three founding clients, because that's what one person can do well. I have no client results yet. That's why the price is what it is.
+> I'm taking three founding clients because I do the work myself and three is what one person can do well.
 
 ## 5. Narrative: problem, mechanism, outcome, proof
 
@@ -87,7 +87,7 @@ What the client has at day 30 (all controllable, none of it a performance promis
 
 ### Proof (honest version)
 
-I have no client results. Say that. What I can show instead:
+OpenAI's business tools launched in November so the channel is new for everyone. Never claim results from ChatGPT Ads or Business Agents and never invent client names, numbers or testimonials. What I can show:
 
 | Proof type | What it is | Where it lives |
 |---|---|---|
@@ -96,7 +96,7 @@ I have no client results. Say that. What I can show instead:
 | Verified platform facts | Every platform claim traced to an OpenAI page with an access date | `research/openai-chatgpt-ads-verification.md` |
 | Risk said out loud | Eligibility, benchmarks, Free and Go only, tracking limits, stated first by me | This file and the FAQ |
 | Commercial terms | 50/50 setup split, client-owned accounts, a clause for what happens if OpenAI declines | `offer-and-pricing.md` |
-| Founder background | Los Angeles / UCLA Anderson MBA, focused on AI go-to-market, pricing and monetization | Jerry |
+| Founder background | Jerry Vixamar, AI business consultant. Helps businesses use AI to run leaner and make more money. General terms only, no client names or numbers | Jerry |
 
 Never substitute for missing proof with: invented testimonials, logos, "as seen in", borrowed case studies, OpenAI's Newegg or Loop numbers presented as what to expect, or any implied partnership.
 
@@ -156,7 +156,8 @@ Use these as written. Keep every hedge ("eligible", "may", "beta"). Each traces 
 Approved claims about us (true today):
 
 - "One operator. Three founding clients."
-- "No client results yet. This is a founding offer."
+- "I'm an AI business consultant. I help businesses use AI to run leaner and make more money."
+- "OpenAI's business tools launched in November so the channel is new for everyone."
 - "Fixed setup price. Month-to-month after the pilot."
 - "You own every account. I never ask for a password."
 - "I guarantee the deliverables, launch readiness, honest reporting and a defined test plan."
@@ -204,7 +205,7 @@ Short lines for calls. Longer written answers are in `faq-and-objections.md`.
 | Objection | Response |
 |---|---|
 | "This is too new." | "It is. That's the reason to test small. $25 a day minimum, 30 days, you own everything. If it does nothing you'll know for about the cost of one bad week on Meta." (Adjust the comparison to their real spend.) |
-| "You have no case studies." | "Correct. You'd be the first. That's why it's a founding price, why half the setup is only due when you've approved the work, and why I audited your brand before asking for anything." |
+| "You have no case studies." | "Nobody has them for this channel. OpenAI's business tools launched in November. I've been helping businesses use AI to run leaner and make more money and this is the newest part of that work. You've already seen the audit I wrote for your brand and half the setup is only due when you've approved the work." |
 | "Can you guarantee results?" | "No. Nobody can on this channel and OpenAI says there are no benchmarks. I guarantee the work, the launch and honest numbers." |
 | "$2,500 is a lot for setup." | "Bought separately, a profile setup, an agent build and a channel audit list at about $2,100 to $2,500, without tracking or a campaign. I can change when you pay, or take ads out and do setup-only for $1,500." |
 | "$1,000 a month to manage $750 of ads?" | "For one month, yes. You're paying for the test to be run properly. At day 30 we either scale spend so the fee makes sense, drop to a lighter plan, or stop." |
@@ -214,6 +215,6 @@ Short lines for calls. Longer written answers are in `faq-and-objections.md`.
 | "Send me some info." | "Sure. I'll send the one-pager and the audit I did on your brand. What's the one thing you'd need to see in it to take a 20-minute call?" |
 | "Not now, maybe Q2." | "Fair. Can I send you the audit anyway and check back in March? Nothing to decide today." |
 | "What if we're not eligible?" | "I screen your category before we start. If OpenAI still declines during setup, work stops and you don't pay the second half or the management fee." |
-| "Who are you?" | "Jerry. MBA at UCLA Anderson, focused on go-to-market and pricing for AI companies. One person, three clients, everything in writing." |
+| "Who are you?" | "Jerry Vixamar. I'm an AI business consultant and I help businesses use AI to run leaner and make more money. I do the work myself so I take three clients at a time with everything in writing." |
 
 Rules for every objection: agree with what is true first, never argue with a no, never invent a result to fill a silence, and offer the audit as the next step when in doubt.

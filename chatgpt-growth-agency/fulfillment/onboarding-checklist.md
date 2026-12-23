@@ -39,7 +39,7 @@ Three things before our kickoff call on [date/time]:
 
 Jerry
 First Answer Studio
-[TODO: founder email]
+usgrantsandconsulting@gmail.com
 ```
 
 ---

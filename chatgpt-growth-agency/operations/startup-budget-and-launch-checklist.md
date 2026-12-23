@@ -127,7 +127,7 @@ Identity and placeholders:
 
 - [ ] Confirm the agency name [TODO: confirm agency name]. Do a quick web search and a free USPTO search for conflicts
 - [ ] Register the domain
-- [ ] Create one mailbox on the domain → this becomes [TODO: founder email]
+- [ ] Create one mailbox on the domain → this becomes usgrantsandconsulting@gmail.com
 - [ ] Set up SPF, DKIM and DMARC records using the email provider's setup guide
 - [ ] Send a test email to a personal Gmail address and confirm it lands in the inbox, not spam
 - [ ] Create the booking page with a 20-minute "Fit call" event → [TODO: calendar booking link]
@@ -149,7 +149,7 @@ Profiles:
 
 Outreach files:
 
-- [ ] Find and replace the shared placeholders across `outreach/`: [TODO: founder email], [TODO: calendar booking link], [TODO: landing page URL], [TODO: business mailing address], [TODO: acquaintance's name], [TODO: last name]
+- [ ] Find and replace the shared placeholders across `outreach/`: usgrantsandconsulting@gmail.com, [TODO: calendar booking link], [TODO: landing page URL], [TODO: business mailing address], [TODO: acquaintance's name], [TODO: last name]
 - [ ] Open `operations/crm-tracker.csv` in a spreadsheet and delete the example row
 - [ ] Load the top 10 prospects into the tracker
 - [ ] Re-read each top-10 audit against the live site and fix anything that changed

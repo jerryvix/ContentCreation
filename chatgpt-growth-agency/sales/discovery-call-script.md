@@ -7,7 +7,7 @@ Goal of the call: decide together whether a 30-day ChatGPT test makes sense for 
 Rules for yourself:
 - Talk less than 40% of the time
 - Never quote a result, a ROAS or a benchmark. There are none for small brands
-- Never say or imply you have past client results
+- Never say or imply you have client results from ChatGPT Ads or Business Agents. Never invent client names, numbers or testimonials
 - If a hard disqualifier comes up, say so kindly and end early
 
 ## Before the call (5 minutes)
@@ -32,9 +32,9 @@ Rules for yourself:
 
 ## 1. Opener (0:00 to 1:30)
 
-> "Hi [Name], thanks for making the time. Quick background on me so you know who you're talking to. I'm Jerry. I'm an MBA student at UCLA Anderson focused on go-to-market and pricing for AI companies, and I'm starting a small studio that helps Shopify brands get set up in ChatGPT and test ads there.
+> "Hi [Name], thanks for making the time. Quick background on me so you know who you're talking to. I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. For Shopify brands that means getting set up in ChatGPT and testing ads there.
 >
-> I'll be straight with you up front. This is new. OpenAI opened business profiles and agents in beta in November, and I'm taking three founding clients. I don't have case studies yet. What I have is a defined setup and a 30-day test."
+> Some context up front. OpenAI opened business profiles and agents in beta in November so the channel is new for everyone. I do the work myself and I'm taking three founding clients. What you get is a defined setup and a 30-day test."
 
 ## 2. Agenda
 

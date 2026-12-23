@@ -10,7 +10,7 @@ Use a contact form only when no named person's business email or LinkedIn profil
 - Skip any form or page that says "no solicitations", "no vendor inquiries", "sales pitches will be ignored" or similar
 - Skip forms meant only for customer support, order issues, returns or press unless a "partnerships" or "business inquiry" option exists
 - Choose the most accurate topic in any dropdown ("Business inquiry", "Partnerships", "Other"). Never pick "Order question" or "Customer support" to get seen
-- Use Jerry's real name, [TODO: founder email] and the studio name in the form fields
+- Use Jerry's real name and usgrantsandconsulting@gmail.com in the form fields
 - Say in the first sentence who he is and why he's writing
 - Never pose as a customer. Never claim he built or accessed their live OpenAI profile or agent
 - Fill the form by hand. No scripts, no auto-fill tools, no CAPTCHA workarounds. If a CAPTCHA blocks the form, solve it as a person or skip
@@ -26,48 +26,50 @@ Use a contact form only when no named person's business email or LinkedIn profil
 
 ---
 
-## Variant A: Standard (about 100 words)
+## Variant A: Standard (about 115 words with the sign-off)
 
 ```
 Hi [Brand] team,
 
-My name is Jerry and this is a business inquiry, not a customer question. Could you pass it to whoever leads growth or ecommerce?
+My name is Jerry Vixamar and this is a business inquiry. Could you pass it to whoever leads growth or ecommerce?
 
-I'm a UCLA Anderson MBA student in Los Angeles starting a small studio, First Answer Studio, that sets up Shopify brands on ChatGPT's business profiles, Business Agents and ads.
+I'm an AI business consultant. I help businesses use AI to run leaner and make more money.
 
-I prepared a short audit of [Brand] from your public site with a mock Business Agent concept. It's on paper only and I haven't accessed any account of yours.
+I prepared a short audit of [Brand] from your public site with a mock ChatGPT Business Agent concept. It's on paper only and I haven't accessed any account of yours.
 
-Would the right person be open to a 20-minute fit call? [TODO: calendar booking link]
+Would the right person be open to a 20-minute fit call? Reply to the email below and I'll send over a few times.
 
 Thanks,
-Jerry
-[TODO: founder email]
-First Answer Studio is independent and not affiliated with OpenAI, Shopify or HubSpot.
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com | [TODO: business mailing address]
+I'm independent and not affiliated with OpenAI, Shopify or HubSpot.
 ```
 
 ## Variant B: Short (for forms with a tight character limit, about 55 words)
 
 ```
-Business inquiry for your growth or ecommerce lead: I'm Jerry, a UCLA Anderson MBA student who sets up Shopify brands on ChatGPT's business tools and ads. I prepared a short audit of [Brand] from your public site. Open to a 20-minute call? [TODO: calendar booking link] or [TODO: founder email]. Independent, not affiliated with OpenAI or Shopify.
+Business inquiry for your growth or ecommerce lead: I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. I prepared a short ChatGPT audit of [Brand] from your public site. Open to a 20-minute call? Reply to usgrantsandconsulting@gmail.com. I'm independent and not affiliated with OpenAI or Shopify.
 ```
 
-## Variant C: With one specific finding (about 105 words)
+## Variant C: With one specific finding (about 125 words with the sign-off)
 
 Use when the audit has a finding the team can check in ten seconds.
 
 ```
 Hi [Brand] team,
 
-This is a business inquiry for whoever leads growth or ecommerce. I'm Jerry, a UCLA Anderson MBA student in Los Angeles who sets up Shopify brands on ChatGPT's business profiles, Business Agents and ads.
+This is a business inquiry for whoever leads growth or ecommerce. I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
 
-While preparing a short audit of [Brand] from your public site I noticed [specific finding, for example "the sizing details for [Product] are inside an image so they can't be read as text"]. I mapped a few more like it with a mock Business Agent concept.
+While preparing a short ChatGPT audit of [Brand] from your public site I noticed [specific finding, for example "the sizing details for [Product] are inside an image so they can't be read as text"]. I mapped a few more like it with a mock Business Agent concept.
 
-Would the right person be open to a 20-minute fit call? [TODO: calendar booking link]
+Would the right person be open to a 20-minute fit call? Reply to the email below and I'll send over a few times.
 
 Thanks,
-Jerry
-[TODO: founder email]
-Independent and not affiliated with OpenAI, Shopify or HubSpot.
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com | [TODO: business mailing address]
+I'm independent and not affiliated with OpenAI, Shopify or HubSpot.
 ```
 
 ---

@@ -37,7 +37,7 @@ We have a review call. I bring one page: what we spent, what it produced, what w
 
 ## 8. Why are you qualified if this channel is new?
 
-Fair question. Nobody has years of experience here. The business features launched in November. I have no client results yet and I won't pretend to. What I have: I'm an MBA at UCLA Anderson focused on go-to-market, pricing and monetization for AI companies, I've read OpenAI's documentation and policies line by line, and I've built a written process with a checklist for every step that you can see before you pay. I also did an audit of your brand before asking for a call. You're betting on care and transparency, at a founding price that reflects that I'm new at this too.
+Fair question. I'm an AI business consultant and I help businesses use AI to run leaner and make more money. This channel is new for everyone because OpenAI's business tools only launched in November. I've read OpenAI's documentation and policies line by line and I've built a written process with a checklist for every step that you can see before you pay. I also wrote an audit of your brand before asking for a call. I guarantee the deliverables and I don't guarantee sales.
 
 ## 9. What if our category is not eligible?
 
@@ -53,7 +53,7 @@ Good, keep them. I'm not trying to replace anyone running your Meta or Google. T
 
 ## 12. Just send me some info.
 
-Happy to. I'll send two things: a one-page summary of the pilot with the price on it, and the short audit I did of how your brand shows up in ChatGPT today. The audit is yours to keep whether we talk again or not. So I send the right detail, what's the main thing you'd want answered: the cost, the process, or whether your category is a fit? If it looks useful after you've read it, the next step is a 20-minute call: [TODO: calendar booking link]. If it isn't for you, tell me and I won't follow up again.
+Sure. I'll send two things: a one-page summary of the pilot with the price on it, and the short audit I did of how your brand shows up in ChatGPT today. The audit is yours to keep whether we talk again or not. So I send the right detail, what's the main thing you'd want answered: the cost, the process, or whether your category is a fit? If it looks useful after you've read it, the next step is a 20-minute call. Reply and I'll send over a few times. If it isn't for you, tell me and I won't follow up again.
 
 ---
 

@@ -1,6 +1,8 @@
 # START HERE
 
-Built 2026-12-23. Everything in this folder is a draft for you to review and send by hand. Nothing was sent, bought, registered or created outside this folder.
+Built 2026-12-23, repositioned the same day. Nothing has been sent, bought, registered or created outside this folder. The first ten emails are queued and blocked on two items: see `operations/send-queue.md`.
+
+**Positioning:** Jerry Vixamar, AI Business Consultant, who helps businesses use AI to run leaner and make more money. Messages go out from usgrantsandconsulting@gmail.com.
 
 ## 90-second summary
 
@@ -10,12 +12,12 @@ Built 2026-12-23. Everything in this folder is a draft for you to review and sen
 | Niche and offer | Done | Independent US Shopify brands, $150+ order value sweet spot. $2,500 setup + $1,000/mo, client pays ad spend | `strategy/` |
 | Landing page | Done, tested | One static page, passes render and link checks at phone and desktop widths | `site/index.html`, `site/DEPLOY.md` |
 | Prospect universe | Done | 2,000 qualified rows (162 Tier A, 1,714 Tier B, 124 Tier C) from 7,758 leads checked | `prospects/prospects-2000.csv` |
-| Top 10 | Done | 10 hand-vetted brands, each with an audit, Loom script and first message | `audits/`, `outreach/personalized-top-10.md` |
+| Top 10 | Ready to send | 10 hand-vetted brands, each with an audit, a one-page concept PDF and a first email | `audits/`, `concepts/`, `outreach/personalized-top-10.md` |
 | Outreach system | Done | Warm network, cold email, LinkedIn, Instagram, contact form sequences | `outreach/` |
 | Sales kit | Done | One-pager, call script, scorecard, proposal, term sheet, follow-ups, case study, referral ask | `sales/` |
 | Fulfillment SOPs | Done | 11 SOPs including 30 agent acceptance tests | `fulfillment/` |
 | Operations | Done | CRM tracker, 14-day sprint plan, budget under $300 | `operations/` |
-| Blocking you today | 5 fill-ins | Email, calendar link, page URL, mailing address, agency name | Section 5 below |
+| Blocking the send | 2 items | Access to the usgrantsandconsulting@gmail.com mailbox and a mailing address for the email footer | `operations/send-queue.md` |
 
 ## 1. Recommended niche and why
 
@@ -41,7 +43,7 @@ Guarantee deliverables, launch readiness, reporting and a test plan. Never reven
 | Hour 1 | Fill the five blockers in section 5. Set up a booking link. Read `strategy/positioning-and-messaging.md` and `strategy/faq-and-objections.md` once. |
 | Hour 2 | Deploy the landing page with `site/DEPLOY.md` (Netlify Drop is fastest). Replace the four placeholders first. |
 | Hour 3 | Send the warm-network messages (`outreach/warm-network.md`), starting with your Meta Ads agency acquaintance. |
-| Hour 4 | Open the Oliver Gal and Loftie audits. Reload the cited pages, tick the "before sending" lists, record both Looms. |
+| Hour 4 | Run the one-line check under each of the ten messages and send them in the order in `operations/send-queue.md`. |
 | Hour 5 | Send first touches 1 and 2. Log them in `operations/crm-tracker.csv`. |
 | Hour 6 | Prep and send touches 3 to 6 (Turmerry, Baloo Living, Beddy's, Nestig). Find and confirm each LinkedIn profile yourself. |
 | Hour 7 | Prep and send 7 to 10 (ChappyWrap, CordaRoy's, Breeo, QuickZip). |
@@ -70,8 +72,8 @@ All ten messages are written in `outreach/personalized-top-10.md`. One channel p
 
 | Placeholder | Used in |
 |---|---|
-| `[TODO: founder email]` | Site form, every email, sales docs |
-| `[TODO: calendar booking link]` | Every CTA |
+| Sender email | Set to usgrantsandconsulting@gmail.com in outreach and sales files |
+| `[TODO: calendar booking link]` | Optional. Outreach now asks for a reply, so a link is only needed once calls are being booked |
 | `[TODO: landing page URL]` | Site head tags, outreach |
 | `[TODO: business mailing address]` | Cold email footer (needed for commercial email; a PO box or virtual address works, verify the rule) |
 | `[TODO: confirm agency name]` | Working name is First Answer Studio. Check domain and trademark first (`strategy/positioning-and-messaging.md` has five options) |
@@ -98,13 +100,13 @@ All ten messages are written in `outreach/personalized-top-10.md`. One channel p
 | Research, strategy, offer, messaging | Choose the name, set up email, calendar, domain |
 | Landing page files, tested locally | Deploy it |
 | 2,000 scored prospects, top 10 vetted and audited | Confirm names and facts, record Looms, send |
-| Every outreach draft | Every send, by hand, one at a time |
+| Every outreach draft and concept PDF | The send, from usgrantsandconsulting@gmail.com, one at a time |
 | Sales scripts and templates | Run the calls, get the agreement reviewed |
 | Fulfillment SOPs | Create your OpenAI organization, do the client work |
 
 ## 7. Biggest risks and unknowns
 
-1. **No proof yet.** You have no client results and OpenAI publishes no benchmarks for small brands. The assets answer this with a specific audit per prospect, an honest "founding cohort" position, deliverable-only guarantees and a test with a decision date.
+1. **Proof is general.** The outreach presents you as an AI business consultant and makes no claim about ChatGPT Ads results, client names or numbers, as the channel opened in November and OpenAI publishes no benchmarks for small brands. A prospect who asks for a case study gets the brand-specific concept, the deliverable-only guarantee and a test with a set budget.
 2. **Sponsored Agent access is not universal.** Only eligible ad accounts get it. The offer falls back to a website destination, and the term sheet says what happens if OpenAI declines an account.
 3. **Month-one economics are thin.** $1,000/month on $750 of spend is a heavy fee load. Qualify for $150+ order values and existing paid spend, and sell the pilot as a paid test, not a payback.
 4. **Holiday timing.** The 14-day plan yields about 90 cold first touches, which by the plan's estimates is 1 to 2 proposals. A signed client in 3 to 4 weeks is more realistic than 14 days unless a warm intro lands.

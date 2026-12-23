@@ -4,8 +4,8 @@ Drafts only. Jerry sends each one by hand from his own profile. No automation to
 
 ## Before sending anything
 
-- [ ] Headline says what he does, for example: "Helping Shopify brands get set up on ChatGPT (profile, Business Agent, ads) | UCLA Anderson MBA"
-- [ ] About section states he is early with no client results yet and is independent of OpenAI, Shopify and HubSpot
+- [ ] Headline says what he does, for example: "AI Business Consultant | I help businesses use AI to run leaner and make more money"
+- [ ] About section says he helps businesses use AI to run leaner and make more money and that he is independent of OpenAI, Shopify and HubSpot
 - [ ] Featured section links to [TODO: landing page URL]
 - [ ] Profile photo and real name
 
@@ -27,7 +27,7 @@ Drafts only. Jerry sends each one by hand from his own profile. No automation to
 
 - Say he prepared the audit and mock agent concept from their public site
 - Never say or imply he built, claimed or accessed their live OpenAI profile or agent
-- No results, client names or logos. He has none yet
+- No client names, logos, numbers or testimonials. No claimed results from ChatGPT Ads or Business Agents
 - No fake mutual-interest lines
 
 ---
@@ -36,22 +36,22 @@ Drafts only. Jerry sends each one by hand from his own profile. No automation to
 
 Counts below include spaces with typical fill-ins. Re-check the count after filling brackets.
 
-Option A (about 230 characters):
+Option A (about 215 characters):
 
 ```
-Hi [First name], I'm a UCLA Anderson MBA student starting a small studio that sets up Shopify brands on ChatGPT's business tools. I prepared a short audit of [Brand] from your public site and would like to connect.
+Hi [First name], I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. I prepared a short ChatGPT audit of [Brand] from your public site and would like to connect.
 ```
 
-Option B, with a public detail (about 250 characters):
+Option B, with a public detail (about 240 characters):
 
 ```
-Hi [First name], I saw [Brand]'s [launch / feature / post about X]. I'm a UCLA Anderson MBA student working on how Shopify brands show up in ChatGPT and I put together a short audit of [Brand] from your public site. Open to connecting?
+Hi [First name], I saw [Brand]'s [launch / feature / post about X]. I'm an AI business consultant and I help businesses use AI to make more money. I put together a short ChatGPT audit of [Brand] from your public site. Open to connecting?
 ```
 
-Option C, for referral partners (about 215 characters):
+Option C, for referral partners (about 240 characters):
 
 ```
-Hi [First name], I'm a UCLA Anderson MBA student starting a small studio focused on ChatGPT setup and ads for Shopify brands. Your work with [niche or client type] overlaps with mine and I'd like to connect.
+Hi [First name], I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. Your work with [niche or client type] overlaps with the ChatGPT setup I do for Shopify brands and I'd like to connect.
 ```
 
 ---
@@ -61,11 +61,11 @@ Hi [First name], I'm a UCLA Anderson MBA student starting a small studio focused
 ```
 Thanks for connecting, [First name].
 
-Quick context: I'm starting a small studio that sets up Shopify brands on ChatGPT's business profiles, Business Agents and ads. I'm early and have no client results yet.
+Quick context: I'm an AI business consultant. I help businesses use AI to run leaner and make more money. One service I offer is setting up Shopify brands on ChatGPT's business profiles, Business Agents and ads.
 
 I prepared a short audit of [Brand] from your public site with a mock Business Agent concept: the questions shoppers would likely ask about [Product] and how an agent could answer them. It's on paper only. I haven't accessed any account of yours.
 
-Open to a 20-minute fit call so I can walk you through it? [TODO: calendar booking link]
+Worth 20 minutes so I can walk you through it? Reply here and I'll send over a few times.
 ```
 
 ---
@@ -77,7 +77,7 @@ Use one real finding from that brand's file in `audits/`.
 ```
 Hi [First name], one thing from the [Brand] audit: [specific finding from their public site, for example "your shipping times are only shown at checkout so an agent would have no answer when a shopper asks"].
 
-I mapped [number] shopper questions like that. Worth 20 minutes to go through them? [TODO: calendar booking link]
+I mapped [number] shopper questions like that. Worth 20 minutes to go through them? Reply here and I'll send over a few times.
 ```
 
 ---
@@ -87,7 +87,7 @@ I mapped [number] shopper questions like that. Worth 20 minutes to go through th
 ```
 Hi [First name], last note from me. The [Brand] audit and mock agent concept are yours either way.
 
-If ChatGPT is on your list for Q1, I'd walk you through it in 20 minutes: [TODO: calendar booking link]. If not, no reply needed and I won't message again.
+If ChatGPT is on your list for Q1, reply here and I'll send over a few times for a 20-minute walkthrough. If not, no reply needed and I won't message again.
 ```
 
 ---
@@ -97,13 +97,13 @@ If ChatGPT is on your list for Q1, I'd walk you through it in 20 minutes: [TODO:
 "Send it over":
 
 ```
-Here it is: [link]. Everything comes from your public site as of [date]. The mock agent section is the part worth talking through. 20 minutes here if useful: [TODO: calendar booking link]
+Here it is: [link]. Everything comes from your public site as of [date]. The mock agent section is the part worth talking through. Worth 20 minutes? Reply here and I'll send over a few times.
 ```
 
 "What's the cost?":
 
 ```
-The founding pilot is $2,500 setup plus $1,000 a month, month to month after a 30-day pilot. You pay OpenAI directly for ad spend. I guarantee deliverables and reporting and I don't guarantee sales or ROAS. 20 minutes to see if it fits? [TODO: calendar booking link]
+The founding pilot is $2,500 setup plus $1,000 a month, month to month after a 30-day pilot. You pay OpenAI directly for ad spend. I guarantee deliverables and reporting and I don't guarantee sales or ROAS. Worth 20 minutes to see if it fits? Reply here and I'll send over a few times.
 ```
 
 "Are you an OpenAI partner?":

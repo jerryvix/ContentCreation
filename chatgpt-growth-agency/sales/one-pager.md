@@ -98,17 +98,17 @@ Three founding spots. That is the capacity of one operator and nothing more.
 
 OpenAI says this plainly and so do we: claiming a business does not guarantee more visibility and ads do not influence ChatGPT's own answers. This is a new channel in beta with no public benchmarks for small brands. The pilot exists to find out what it does for you at a small, controlled cost.
 
-This is a founding offer. We have no client results to show yet, which is why the price and the scope are what they are.
+This is a founding offer with three spots. One operator does the work personally and three is the capacity.
 
 ## Next step
 
 Book a 20-minute fit call. If it's not a fit we'll say so on the call.
 
 - Book: [TODO: calendar booking link]
-- Email: [TODO: founder email]
+- Email: usgrantsandconsulting@gmail.com
 - More detail: [TODO: landing page URL]
 
-Jerry, founder. Los Angeles / UCLA Anderson MBA, focused on AI go-to-market, pricing and monetization.
+Jerry Vixamar, AI Business Consultant. I help businesses use AI to run leaner and make more money.
 
 ---
 

@@ -100,7 +100,7 @@ Terms to put in the agreement (defaults I chose, to be confirmed with an attorne
 
 ## 5. Founding-client scarcity (the honest version)
 
-**Three founding spots.** The reason is capacity. I am one operator, each setup is roughly 25 to 35 hours (ESTIMATE) and I am running them alongside an MBA. Three is what I can do well at once. When three are active, the next client waits or pays the standard price later.
+**Three founding spots.** The reason is capacity. I am one operator doing every setup personally and each one is roughly 25 to 35 hours (ESTIMATE). Three is what I can do well at once. When three are active, the next client waits or pays the standard price later.
 
 **What the founding client gets:** the founding price, direct access to me, and a system built around their account.
 
@@ -110,7 +110,7 @@ Terms to put in the agreement (defaults I chose, to be confirmed with an attorne
 2. Candid feedback: two 20-minute feedback calls, one at launch and one at day 30.
 3. If they are happy at day 30: a short testimonial and introductions to two other founders. Their choice, never a condition of service.
 
-Script: "I am taking three founding clients because that is what one person can run properly. The price is lower than it will be later. In exchange I am asking for case-study rights and honest feedback. I have no client results yet and I would rather say that than pretend."
+Script: "I am taking three founding clients because that is what one person can run properly. The price is lower than it will be later. In exchange I am asking for case-study rights and honest feedback."
 
 Rules: never invent a deadline. Never say "two spots left" unless two are left. If all three fill, say so and start a waitlist.
 
