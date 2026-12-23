@@ -52,7 +52,7 @@ def form_text(m):
         hi,
         f"I'm Jerry Vixamar, an AI business consultant. In 2026 I've helped multiple companies grow by more than $200M.",
         f"1.2 billion people use ChatGPT every week and shoppers ask it what to buy. I looked into {b} and found something worth fixing. {m['finding']}",
-        f"I rebuilt how those answers should actually read on one page and emailed it to {m['to']}. Who is the right person to look at it?",
+        f"I rebuilt how those answers should actually read on one page and I'd like to send it to the right person. Who should get it?",
         f"Do you have 20 minutes before New Year's? I'd like you to see this before January planning takes over. You can reach me at {SENDER}.",
         "Thanks,\nJerry Vixamar",
     ])
@@ -79,6 +79,7 @@ def main():
     cf = ["# Contact form messages: top 10", "", "Plain text for each brand's contact form. One submission per brand. Skip any form that says no solicitations or shows a CAPTCHA challenge.", ""]
     for i, m in enumerate(data, 1):
         cf += [f"## {i}. {m['brand']}", "", "```", form_text(m), "```", ""]
+    (ROOT / "outreach/forms.json").write_text(json.dumps({m["slug"]: form_text(m) for m in data}, indent=1, ensure_ascii=False))
     (ROOT / "outreach/contact-form-top-10.md").write_text("\n".join(cf))
 
     kit = [
