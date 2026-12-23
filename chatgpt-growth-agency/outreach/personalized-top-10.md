@@ -37,7 +37,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Ana,
 >
-> It's a pleasure to e-meet you. Two sisters building a made-to-order art brand out of a Miami studio is a story I wanted to read twice.
+> It's a pleasure to e-meet you. I've been reading through Oliver Gal's site, including how you and Lola started it and still make each piece to order in Miami.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
@@ -60,11 +60,11 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Matthew,
 >
-> It's a pleasure to e-meet you. Your Clock page tells shoppers outright that the Loftie Clock is not a sunrise alarm and points them to the Lamp, which is rare honesty on a product page.
+> It's a pleasure to e-meet you. Your Clock page tells shoppers the Loftie Clock is not a sunrise alarm and sends them to the Lamp instead.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> That page also lists "the six things people ask us before they order" and compares the Clock with Hatch. Those are the same questions shoppers now put to ChatGPT.
+> The same page lists "the six things people ask us before they order" and compares the Clock with Hatch. Those are the same questions shoppers now put to ChatGPT.
 >
 > **I used them to mock up a Loftie agent for ChatGPT's new business tools, including the "is it a sunrise alarm?" answer. The one-page concept is attached.**
 >
@@ -83,7 +83,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Rumana,
 >
-> It's a pleasure to e-meet you. Moving your mattress trial to 365 nights is a confident call for a latex brand and it caught my attention.
+> It's a pleasure to e-meet you. I saw Turmerry moved its mattress trial to 365 nights in November.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
@@ -106,11 +106,11 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Elizabeth,
 >
-> It's a pleasure to e-meet you. I read your team's reply to a 1-star review on the Weighted Blanket page and it was clearer than most product pages I see.
+> It's a pleasure to e-meet you. I read your team's reply to the 1-star review on the Weighted Blanket page from the buyer who expected the queen to drape over the bed.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> The buyer expected the queen to drape over the bed and the answer came after the purchase. Shoppers now ask ChatGPT that kind of sizing question before they order.
+> The reply was clear but it came after the purchase. Shoppers now ask ChatGPT that kind of sizing question before they order.
 >
 > **I mocked up how a Baloo agent in ChatGPT's new business tools could answer it before checkout using only your public pages. The one-page concept is attached.**
 >
@@ -130,7 +130,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Christina,
 >
-> It's a pleasure to e-meet you. A blanket line that runs from a 30x40 Mini to a 90x90 Family-Size with embroidery on top is built for gifting and your product pages show it.
+> It's a pleasure to e-meet you. I've been going through ChappyWrap's product pages, from the 30x40 Mini up to the 90x90 Family-Size.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
@@ -153,7 +153,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Byron,
 >
-> It's a pleasure to e-meet you. Running CordaRoy's since 1998 and coming through Shark Tank still making to order is a run few founders get.
+> It's a pleasure to e-meet you. You started CordaRoy's in 1998 and it still fills every order from Mississippi.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
@@ -176,7 +176,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Team,
 >
-> It's a pleasure to e-meet you. Zipper bedding in four tiers from $139 to $419 is one of the clearest product lineups I have read this month.
+> It's a pleasure to e-meet you. I went through Beddy's four zipper-bedding tiers, from Simple at $139 to Dual Comfort at $419.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
@@ -199,7 +199,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Team,
 >
-> It's a pleasure to e-meet you. A crib that starts as a mini and converts as the child grows is a smart answer to small nurseries.
+> It's a pleasure to e-meet you. I've been reading up on the Wave Crib and how it converts from a mini crib to a full-size one.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
@@ -222,11 +222,11 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Team,
 >
-> It's a pleasure to e-meet you. Your FAQ says plainly that you can't guarantee zero smoke, which is not what I expected from a company that builds smokeless fire pits in Lancaster.
+> It's a pleasure to e-meet you. Your FAQ says you can't guarantee a Breeo will never produce smoke.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> It also sorts buyers into X Series, Zentro, Y Series and Luxeve. That is what a shopper asking ChatGPT "which smokeless fire pit should I buy?" needs to hear.
+> Your FAQ also sorts buyers into X Series, Zentro, Y Series and Luxeve. That is what a shopper asking ChatGPT "which smokeless fire pit should I buy?" needs to hear.
 >
 > **I used it to mock up a Breeo agent for ChatGPT's new business tools. The one-page concept is attached.**
 >
@@ -245,7 +245,7 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 
 > Hi Team,
 >
-> It's a pleasure to e-meet you. A fitted sheet that zips off the bed is one of those ideas that makes you wonder why every sheet doesn't work that way.
+> It's a pleasure to e-meet you. I spent some time on QuickZip's site working out which zip sheet fits which mattress.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
