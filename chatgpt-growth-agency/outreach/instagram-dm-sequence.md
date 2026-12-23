@@ -1,6 +1,6 @@
 # Instagram DM Sequence
 
-Drafts only. For founder-led brands where the founder runs or clearly reads the account. Agency working name: First Answer Studio [TODO: confirm agency name].
+Drafts only. For founder-led brands where the founder runs or clearly reads the account. Sender: Jerry Vixamar, AI Business Consultant.
 
 ## These are hand-sent, one at a time
 
@@ -16,55 +16,57 @@ Drafts only. For founder-led brands where the founder runs or clearly reads the 
 - Say who he is in the first message
 - No fake familiarity. Don't say "love your stuff" unless he owns the product and can name it
 - Never pose as a customer or ask a fake product question to start a chat
-- Say the audit and mock agent concept come from their public site. Never claim he built or accessed their live OpenAI profile or agent
-- No client names, numbers or testimonials. No claimed results from ChatGPT Ads or Business Agents
+- Quote a snapshot number only if it is in the dated run log
+- Never promise a mention, a ranking or a sale
+- Never state a price. The ask is a 20-minute phone call
+- No client names, numbers or testimonials for this service
 
 ## Before the first DM
 
-- [ ] Jerry's profile is public with his real name, a photo and a bio line such as "AI Business Consultant | I help businesses use AI to run leaner and make more money"
+- [ ] Jerry's profile is public with his real name, a photo and a bio line such as "AI Business Consultant | I measure how often AI assistants recommend your brand"
 - [ ] Link in bio goes to [TODO: landing page URL]
-- [ ] He has looked at the brand's site and has its audit file in `audits/`
+- [ ] The snapshot for the brand's category is run and logged
 
 Links in a first DM from a stranger often get filtered. Message 1 carries no link. Call times get sorted by reply.
 
 ---
 
-## Message 1: Day 0 (under 60 words, no link)
+## Message 1: Day 0 (under 70 words, no link)
 
 Option A:
 
 ```
-Hi [First name], I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. I put together a short audit of [Brand] from your public site with a mock ChatGPT Business Agent concept. Open to a 20-minute call so I can walk you through it?
+Hi [First name], I'm Jerry Vixamar, an AI business consultant. I asked 10 buying questions about [category] five times each on two AI assistants and logged which brands were named. [Brand] came up in [X] of the 100 answers. Open to a 20-minute call so I can walk you through it?
 ```
 
 Option B, with a public detail:
 
 ```
-Hi [First name], Jerry Vixamar here. I saw your post about [specific public post or launch]. I'm an AI business consultant and I help businesses use AI to run leaner and make more money. I prepared a short ChatGPT audit of [Brand] from your public site. Could I walk you through it on a 20-minute call?
+Hi [First name], Jerry Vixamar here. I saw your post about [specific public post or launch]. I'm an AI business consultant and I measure how often AI assistants recommend a brand against its competitors. I ran [category] and [Brand] is in the results. Could I walk you through it on a 20-minute call?
 ```
 
 Option C, when the account is a shared brand inbox:
 
 ```
-Hi [Brand] team, I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. I prepared a short ChatGPT audit of [Brand] from your public site. Who's the right person for a 20-minute call about it?
+Hi [Brand] team, I'm Jerry Vixamar, an AI business consultant. I measured how often AI assistants name [Brand] when shoppers ask buying questions about [category]. Who's the right person for a 20-minute call about it?
 ```
 
 ## If they reply with interest
 
 ```
-Thanks [First name]. What days work for a 20-minute call this week? I'll send the audit ahead so you can skim it first. Everything in it comes from your public site and I haven't accessed any account of yours.
+Thanks [First name]. What days work for a 20-minute call this week? I'll send the snapshot ahead so you can skim it first. It's a sample of public AI answers and the counts can shift from run to run.
 ```
 
 ## Message 2: Day 4 to 5 (only if no reply)
 
 ```
-Hi [First name], one thing from the [Brand] audit: [specific finding from their public site in one short clause]. I mapped a few shopper questions like that. Worth a 20-minute call?
+Hi [First name], one thing from my look at [Brand]: [specific finding in one short clause, for example "a review site still lists your old trial length"]. An AI assistant can repeat that to a shopper. Worth a 20-minute call?
 ```
 
 ## Message 3: Day 9 to 10 (last one)
 
 ```
-Last note from me, [First name]. The [Brand] audit is yours either way. If a 20-minute call is useful, say the word and I'll send over a few times. If not, no reply needed and I won't message again.
+Last note from me, [First name]. The [category] snapshot is yours either way. If a 20-minute call is useful, say the word and I'll send over a few times. If not, no reply needed and I won't message again.
 ```
 
 ---
@@ -74,13 +76,19 @@ Last note from me, [First name]. The [Brand] audit is yours either way. If a 20-
 "Who are you with?":
 
 ```
-I'm an independent AI business consultant. I help businesses use AI to run leaner and make more money. I'm not affiliated with OpenAI or Shopify and the audit is yours to keep.
+I'm an independent AI business consultant. In 2026 I've helped multiple companies grow by more than $200M. I'm not affiliated with OpenAI, Google or any AI company and the snapshot is yours to keep.
 ```
 
 "How much?":
 
 ```
-The founding pilot is $2,500 setup plus $1,000 a month and you pay OpenAI directly for ads. I guarantee the deliverables and don't guarantee sales. Easier to see if it fits on a 20-minute call. Want me to send over a few times?
+The snapshot is free. The paid work starts with a fixed-scope measurement and the right scope depends on your category so I go through cost on a call. Want me to send over a few times for a 20-minute call?
+```
+
+"Can you get us recommended?":
+
+```
+I can't promise that and nobody honestly can. I measure where you stand against three competitors, show you what the answers get wrong and fix what can be fixed.
 ```
 
 "Email us instead":
@@ -89,10 +97,10 @@ The founding pilot is $2,500 setup plus $1,000 a month and you pay OpenAI direct
 Will do, thanks. What's the best address?
 ```
 
-"Not interested":
+"No for us":
 
 ```
 Understood, thanks for the reply. I won't follow up.
 ```
 
-Log every DM in `operations/crm-tracker.csv` with channel set to `instagram`.
+Log every DM in `operations/crm-tracker.csv` with channel set to `instagram`. Note whether the prospect asked about ads, about organic visibility or about both.

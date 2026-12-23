@@ -1,39 +1,33 @@
 # Personalized first touches: top 10
 
-Status on 2026-12-23: written and ready, **not sent**. See `operations/send-queue.md` for what is blocking the send and the order to send in.
+Status: written and ready, **not sent**. Built from `outreach/emails.json` by `tools/build_outreach.py`.
 
 **Sender:** Jerry Vixamar, AI Business Consultant, usgrantsandconsulting@gmail.com
 
-**How each touch works:**
-- Touch 1 is an email to the address the brand publishes on its own site, with the one-page concept attached as a PDF from `concepts/`
-- Touch 2 is one contact-form message 3 business days later if there is no reply. One form per company, skipped if the form says no solicitations
-- The call to action is a reply, so no booking link is needed
-- The bold sentence in each email is sent bold, so the email goes out as HTML
-- No placeholders are left in the ten emails
+**Shape of every email:** a specific opener about the brand, the credibility line, the 1.2 billion weekly ChatGPT users fact (OpenAI, Nov 10 2026), two things that would help (the rebuilt answers page in bold and the measurement offer with the one-pager), then a call offer. No price is mentioned.
 
-| # | Company | Addressed to | Email (brand-published) | Contact form | Attachment |
-|---|---|---|---|---|---|
-| 1 | Oliver Gal | Ana Sánchez-Gal, co-founder | info@olivergal.com | https://olivergal.com/pages/contact-us | `concepts/oliver-gal.pdf` |
-| 2 | Loftie | Matthew Hassett, Founder & CEO | info@loftie.com | none found, email only | `concepts/loftie.pdf` |
-| 3 | Turmerry | Rumana Bai, Founder & CEO | hello@turmerry.com | https://www.turmerry.com/pages/contact-us | `concepts/turmerry.pdf` |
-| 4 | Baloo Living | Elizabeth Grojean, Founder | care@balooliving.com | https://balooliving.com/pages/contact-us | `concepts/baloo-living.pdf` |
-| 5 | ChappyWrap | Christina Livada, President and CEO | partners@chappywrap.com | https://chappywrap.com/pages/customer-service-contact | `concepts/chappywrap.pdf` |
-| 6 | CordaRoy's | Byron Young, Founder | customerservice@cordaroys.com | https://cordaroys.com/pages/contact | `concepts/cordaroys.pdf` |
-| 7 | Beddy's | the team (marketing lead not confirmed) | hello@beddys.com | https://beddys.com/pages/contact | `concepts/beddys.pdf` |
-| 8 | Nestig | the team (founder roles not confirmed) | support@nestig.com | help-center form linked from nestig.com | `concepts/nestig.pdf` |
-| 9 | Breeo | the team (no decision-maker confirmed) | contact@breeo.com | https://breeo.com/pages/contact-us | `concepts/breeo.pdf` |
-| 10 | QuickZip | the team (CEO not confirmed) | info@quickzip.com | https://quickzip.com/pages/contact | `concepts/quickzip.pdf` |
+**One-pager:** https://gamma.app/docs/kegj2usxvh6w5qn
 
-Addresses come from each brand's own pages as read during research on 2026-12-23. Two are worth a second look before sending: Loftie also publishes support@loftie.com and info@loftie.com is the one its About page lists for general inquiries. QuickZip's homepage showed info@quickzipsheet.com while its FAQ and refund policy give info@quickzip.com.
-
-Names are used only where a source confirms the person. Reported but unconfirmed names (Alli Crook and Betsy Mikesell at Beddy's, Gui Picciotto and Sara Adam Slywka at Nestig, Jonathan Miller at Breeo, Elizabeth Sopher at QuickZip) are left out of the greeting.
+| # | Company | To | Rebuild page |
+|---|---|---|---|
+| 1 | Oliver Gal | info@olivergal.com | `concepts/oliver-gal.pdf` |
+| 2 | Loftie | info@loftie.com | `concepts/loftie.pdf` |
+| 3 | Turmerry | hello@turmerry.com | `concepts/turmerry.pdf` |
+| 4 | Baloo Living | care@balooliving.com | `concepts/baloo-living.pdf` |
+| 5 | ChappyWrap | partners@chappywrap.com | `concepts/chappywrap.pdf` |
+| 6 | CordaRoy's | customerservice@cordaroys.com | `concepts/cordaroys.pdf` |
+| 7 | Beddy's | hello@beddys.com | `concepts/beddys.pdf` |
+| 8 | Nestig | support@nestig.com | `concepts/nestig.pdf` |
+| 9 | Breeo | contact@breeo.com | `concepts/breeo.pdf` |
+| 10 | QuickZip | info@quickzip.com | `concepts/quickzip.pdf` |
 
 ---
 
 ## 1. Oliver Gal
 
-- **Fact used:** the FAQ says ground shipping is free on all contiguous US orders and later says it is free on orders of $400 or more (https://olivergal.com/pages/faq)
-- **Subject:** For Ana: two shipping answers on your FAQ
+- **To:** info@olivergal.com
+- **Subject:** For Ana: two things I found on Oliver Gal's site
+- **Check before sending:** Reload https://olivergal.com/pages/faq and confirm both shipping lines are still there
 
 > Hi Ana,
 >
@@ -41,22 +35,23 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> More shoppers now ask ChatGPT what to buy before they visit a store. Oliver Gal's FAQ says ground shipping is free on all contiguous US orders and later says it is free on orders of $400 or more so an assistant can repeat either one.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Oliver Gal and two things would help.
 >
-> **I mocked up how Oliver Gal could answer shoppers inside ChatGPT's new business tools using only your public pages. The one-page concept is attached with the first fixes I'd make.**
+> **One: Your FAQ gives two free-shipping rules (all contiguous US orders and orders of $400 or more) so an assistant can repeat either one. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/oliver-gal.pdf**
 >
-> Worth 20 minutes? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Oliver Gal against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** reload the FAQ and confirm both shipping lines are still there
+> I'd like to walk you through a few low-risk ways to bring Oliver Gal more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 2. Loftie
 
-- **Fact used:** the Clock page has a block titled "Before you buy. The six things people ask us before they order" and compares the Clock with Hatch and a phone alarm (https://byloftie.com/products/loftie)
-- **Subject:** For Matthew: the six questions on your Clock page
+- **To:** info@loftie.com
+- **Subject:** For Matthew: two things I found on Loftie's site
+- **Check before sending:** Confirm the 'Before you buy' block is still on https://byloftie.com/products/loftie
 
 > Hi Matthew,
 >
@@ -64,22 +59,23 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> The same page lists "the six things people ask us before they order" and compares the Clock with Hatch. Those are the same questions shoppers now put to ChatGPT.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Loftie and two things would help.
 >
-> **I used them to mock up a Loftie agent for ChatGPT's new business tools, including the "is it a sunrise alarm?" answer. The one-page concept is attached.**
+> **One: The same page already answers the six questions people ask before they order and that is the raw material an assistant needs. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/loftie.pdf**
 >
-> Open to 20 minutes on it? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Loftie against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** confirm the "Before you buy" block is still on the Clock page
+> I'd like to walk you through a few low-risk ways to bring Loftie more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 3. Turmerry
 
-- **Facts used:** Sleep Foundation's review states a 120-night trial (read 2026-12-23, https://www.sleepfoundation.org/mattress-reviews/turmerry-natural-and-organic-latex-mattress-review). Turmerry's refund policy gives mattresses 365 nights for orders on or after Nov 21, 2026 (research pass, not re-read, https://www.turmerry.com/policies/refund-policy)
+- **To:** hello@turmerry.com
 - **Subject:** For Rumana: your 365-night trial vs what Sleep Foundation still says
+- **Check before sending:** Open https://www.turmerry.com/policies/refund-policy and confirm 365 nights and the Nov 21 date. Confirm the Sleep Foundation review still says 120. Skip this brand if either changed
 
 > Hi Rumana,
 >
@@ -87,46 +83,47 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> Sleep Foundation's review still says 120 nights so a shopper who asks ChatGPT about your trial can get the old number.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Turmerry and two things would help.
 >
-> **I mocked up how Turmerry could answer that question and two others inside ChatGPT's new business tools using only your public pages. The one-page concept is attached.**
+> **One: Sleep Foundation's review still lists your trial at 120 nights so an assistant can quote the old number. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/turmerry.pdf**
 >
-> Worth 20 minutes? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Turmerry against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** open the refund policy and confirm 365 nights and the Nov 21 date. If either changed, do not send this version
+> I'd like to walk you through a few low-risk ways to bring Turmerry more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 4. Baloo Living
 
-- **Fact used:** a 1-star review on the Weighted Blanket page says the Full/Queen "covers only the top of the bed" and Baloo's public reply explains the sizing (https://balooliving.com/products/weighted-blanket)
-- **Subject:** For Elizabeth: the "covers only the top of the bed" review
+- **To:** care@balooliving.com
+- **Subject:** For Elizabeth: two things I found on Baloo's site
+- **Check before sending:** Confirm the review and reply are still on https://balooliving.com/products/weighted-blanket
 
 > Hi Elizabeth,
 >
-> It's a pleasure to e-meet you. I read your team's reply to the 1-star review on the Weighted Blanket page from the buyer who expected the queen to drape over the bed.
+> It's a pleasure to e-meet you. I've been reading through Baloo's Weighted Blanket page, including the reviews and your team's replies.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> The reply was clear but it came after the purchase. Shoppers now ask ChatGPT that kind of sizing question before they order.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Baloo Living and two things would help.
 >
-> **I mocked up how a Baloo agent in ChatGPT's new business tools could answer it before checkout using only your public pages. The one-page concept is attached.**
+> **One: A buyer left a 1-star review after expecting the queen blanket to drape over the bed and the sizing answer only shows up in your reply. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/baloo-living.pdf**
 >
-> Worth 20 minutes? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Baloo Living against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** confirm the review and reply are still visible
+> I'd like to walk you through a few low-risk ways to bring Baloo Living more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 5. ChappyWrap
 
-- **Facts used:** "Personalized items require up to 7 business days for fulfillment" and "Rush Shipping does not shorten embroidery processing time" (https://chappywrap.com/products/harborview-herringbone-navy-blanket)
-- **Subject:** For Christina: gift-deadline questions and your embroidery timing
-- **Do not mention** the founding story or her mother. Co-founder Beth Haller LaSala died in March 2025
+- **To:** partners@chappywrap.com
+- **Subject:** For Christina: two things I found on ChappyWrap's site
+- **Check before sending:** Reload https://chappywrap.com/products/harborview-herringbone-navy-blanket and confirm both embroidery lines. Never mention the founding story
 
 > Hi Christina,
 >
@@ -134,22 +131,23 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> Gift shoppers ask ChatGPT whether an order will arrive in time. Your product page has the answer: personalized items take up to 7 business days and rush shipping doesn't shorten embroidery.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into ChappyWrap and two things would help.
 >
-> **I mocked up how a ChappyWrap agent in ChatGPT's new business tools could give that answer along with your size guidance. The one-page concept is attached.**
+> **One: Gift shoppers ask whether an order will arrive in time and your answer (personalized items take up to 7 business days and rush shipping doesn't shorten embroidery) lives on individual product pages. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/chappywrap.pdf**
 >
-> Open to 20 minutes on it? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend ChappyWrap against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** reload the product page and confirm both embroidery lines
+> I'd like to walk you through a few low-risk ways to bring ChappyWrap more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 6. CordaRoy's
 
-- **Facts used:** the refund policy asks buyers to consider floor space and product weight before ordering and the customer pays return shipping within 30 days (https://cordaroys.com/policies/refund-policy, research pass, not re-read after the site rate-limited)
-- **Subject:** For Byron: the "will it fit my room" question
+- **To:** customerservice@cordaroys.com
+- **Subject:** For Byron: two things I found on CordaRoy's site
+- **Check before sending:** Open https://cordaroys.com/policies/refund-policy and https://cordaroys.com/policies/shipping-policy and confirm the floor-space wording, who pays return shipping and that orders ship from Mississippi. Skip if changed
 
 > Hi Byron,
 >
@@ -157,22 +155,23 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> Your refund policy asks buyers to think about floor space and weight before they order since they cover return shipping. Shoppers now ask ChatGPT that question first and a clear answer there saves you a return.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into CordaRoy's and two things would help.
 >
-> **I mocked up how a CordaRoy's agent in ChatGPT's new business tools could handle it using only your public pages. The one-page concept is attached.**
+> **One: Your refund policy asks buyers to check floor space and weight before ordering since they pay return shipping and that is the first thing a shopper asks an assistant. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/cordaroys.pdf**
 >
-> Worth 20 minutes? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend CordaRoy's against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** re-open the refund policy and confirm the floor-space wording and who pays return shipping
+> I'd like to walk you through a few low-risk ways to bring CordaRoy's more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 7. Beddy's
 
-- **Fact used:** the homepage menu lists four zipper-bedding tiers with starting prices: Simple $139+, Original $219+, ZipBase $349+, Dual Comfort $419+ (https://beddys.com/, read 2026-12-23)
-- **Subject:** For your marketing lead: which Beddy's tier is right for me?
+- **To:** hello@beddys.com
+- **Subject:** For your marketing lead: two things I found on Beddy's site
+- **Check before sending:** Confirm the four tiers and starting prices on https://beddys.com/
 
 > Hi Team,
 >
@@ -180,22 +179,23 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> "Which one is right for me?" is the kind of question shoppers now ask ChatGPT before they reach your site.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Beddy's and two things would help.
 >
-> **I mocked up how a Beddy's agent in ChatGPT's new business tools could walk a shopper through the four tiers using only your public pages. The one-page concept is attached.**
+> **One: "Which one is right for me?" is the question an assistant has to answer for a shopper choosing between them. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/beddys.pdf**
 >
-> Could whoever leads marketing take 20 minutes on it? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Beddy's against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** confirm the four tiers and starting prices on the homepage menu
+> I'd like to walk you through a few low-risk ways to bring Beddy's more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 8. Nestig
 
-- **Facts used:** none quoted in the message. Wave Crib price, certification and delivery estimate came from an earlier research pass and were not re-read, so the email stays general
-- **Subject:** For your founders: Wave Crib questions parents ask ChatGPT
+- **To:** support@nestig.com
+- **Subject:** For your founders: two things I found on Nestig's site
+- **Check before sending:** Open https://nestig.com/products/the-wave-crib and confirm the prices, certification and delivery lines in the rebuild page. Skip if changed
 
 > Hi Team,
 >
@@ -203,45 +203,47 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> Parents ask ChatGPT about safety certifications and delivery timing before they look at a product page.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Nestig and two things would help.
 >
-> **I mocked up how a Nestig agent in ChatGPT's new business tools could answer those for the Wave Crib using only your public pages. The one-page concept is attached and a few details are marked for your confirmation.**
+> **One: Parents ask about crib safety certifications and delivery timing before they reach a product page and those are the answers an assistant has to get right. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/nestig.pdf**
 >
-> Could one of the founders take 20 minutes on it? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Nestig against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** open the Wave Crib page and confirm the concept's price, certification and delivery lines. Fix `concepts/concepts.json` and rebuild if any changed
+> I'd like to walk you through a few low-risk ways to bring Nestig more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 9. Breeo
 
-- **Facts used:** the FAQ leads with "Which fire pit is the best fit for me?" and says "we can't guarantee that our fire pits will never produce any smoke" (https://breeo.com/pages/faq)
-- **Subject:** For your ecommerce lead: a mock ChatGPT agent built on Breeo's FAQ
+- **To:** contact@breeo.com
+- **Subject:** For your ecommerce lead: two things I found on Breeo's site
+- **Check before sending:** Confirm both FAQ lines are still on https://breeo.com/pages/faq
 
 > Hi Team,
 >
-> It's a pleasure to e-meet you. Your FAQ says you can't guarantee a Breeo will never produce smoke.
+> It's a pleasure to e-meet you. I've been reading through Breeo's site, including the FAQ and how you build your fire pits in Lancaster.
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> Your FAQ also sorts buyers into X Series, Zentro, Y Series and Luxeve. That is what a shopper asking ChatGPT "which smokeless fire pit should I buy?" needs to hear.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Breeo and two things would help.
 >
-> **I used it to mock up a Breeo agent for ChatGPT's new business tools. The one-page concept is attached.**
+> **One: Your FAQ sorts buyers into X Series, Zentro, Y Series and Luxeve and says you can't promise zero smoke, which is what a shopper asking "which smokeless fire pit should I buy?" needs to hear. I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/breeo.pdf**
 >
-> Could whoever owns ecommerce growth take 20 minutes on it? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend Breeo against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** confirm both FAQ lines are still live
+> I'd like to walk you through a few low-risk ways to bring Breeo more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.
 
 ---
 
 ## 10. QuickZip
 
-- **Facts used:** the size chart says a Queen fits mattresses 7.5 to 16 inches deep (https://quickzip.com/products/quickzip-zip-sheets). The FAQ answers "Will this fit my bed?" with "See all size charts here" (https://quickzip.com/pages/faq-general)
-- **Subject:** "Will this fit my bed?" on your FAQ
+- **To:** info@quickzip.com
+- **Subject:** "Will this fit my bed?" and one other thing on QuickZip's site
+- **Check before sending:** Re-check the Queen depth range on https://quickzip.com/products/quickzip-zip-sheets
 
 > Hi Team,
 >
@@ -249,44 +251,12 @@ Names are used only where a source confirms the person. Reported but unconfirmed
 >
 > I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.
 >
-> Your size chart has the answer buyers need (a Queen fits mattresses 7.5 to 16 inches deep) but your FAQ answers "Will this fit my bed?" with a link. A shopper asking ChatGPT gets the link too.
+> 1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into QuickZip and two things would help.
 >
-> **I mocked up how a QuickZip agent in ChatGPT's new business tools could give the fit answer directly. The one-page concept is attached.**
+> **One: Your FAQ answers "Will this fit my bed?" with a link while your size chart has the real answer (a Queen fits mattresses 7.5 to 16 inches deep). I rebuilt how those answers should read on one page: https://github.com/jerryvix/ContentCreation/blob/claude/zen-edison-jnz0e4/chatgpt-growth-agency/concepts/quickzip.pdf**
 >
-> Could the right person take 20 minutes on it? Reply here and I'll send over a few times.
+> Two: I can measure how often AI assistants recommend QuickZip against three competitors and fix what they get wrong. A short overview is here: https://gamma.app/docs/kegj2usxvh6w5qn
 >
-> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI or Shopify. Reply "no thanks" and I won't follow up.
-
-- **Check before sending:** re-check the Queen depth range the day you send
-
----
-
-## Touch 2: contact-form message
-
-Use 3 business days after the email if there is no reply. Forms take no attachment, so the message points back to the email. Skip any form that says no solicitations and never retry past a CAPTCHA with automation.
-
-```
-Hi [Name or Team],
-
-I'm Jerry Vixamar, an AI business consultant. On [date] I emailed [brand email] a one-page concept of how [Brand] could answer shoppers inside ChatGPT's new business tools. It includes [the finding in under 12 words].
-
-Could this reach [name or "whoever leads ecommerce growth"]? I can resend the page to any address you prefer.
-
-Thanks,
-Jerry Vixamar
-AI Business Consultant
-usgrantsandconsulting@gmail.com
-Not affiliated with OpenAI or Shopify.
-```
-
-Per-brand finding line:
-- Oliver Gal: the two free-shipping rules on your FAQ
-- Loftie: answers built from the six questions on your Clock page (no form found, skip)
-- Turmerry: the 120-night trial Sleep Foundation still lists
-- Baloo Living: the queen-size question from a recent review
-- ChappyWrap: embroidery timing for gift deadlines
-- CordaRoy's: the floor-space question from your refund policy
-- Beddy's: a guide to choosing between your four tiers
-- Nestig: Wave Crib safety and delivery answers
-- Breeo: fire pit fit answers built from your FAQ
-- QuickZip: a direct answer to "Will this fit my bed?"
+> I'd like to walk you through a few low-risk ways to bring QuickZip more customers. Open to a 20-minute call? Reply here and I'll send over a few times.
+>
+> Thanks,<br>Jerry Vixamar<br>AI Business Consultant<br>usgrantsandconsulting@gmail.com<br>Not affiliated with OpenAI, Google or Shopify. Reply "no thanks" and I won't follow up.

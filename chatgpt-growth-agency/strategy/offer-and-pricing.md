@@ -1,253 +1,219 @@
 # Offer and Pricing
 
-Agency working name: First Answer Studio [TODO: confirm agency name]
-Last updated: 2026-12-23. Platform facts trace to `research/openai-chatgpt-ads-verification.md`.
+Seller: Jerry Vixamar, AI Business Consultant. Working studio name: First Answer Studio [TODO: confirm agency name]
+Last updated: 2026-12-23. The reasoning behind this offer is in `courtroom/05-ruling.md`, sections 6 and 7. Platform facts about OpenAI trace to `research/openai-chatgpt-ads-verification.md`.
 
-Labels: **VERIFIED** (official or vendor source in the verification doc), **ESTIMATE**, **HYPOTHESIS**, **[TODO]**.
+Labels: **VERIFIED** (the judge opened the page on 2026-12-23 and the fact was on it), **REPORTED** (secondary source), **ESTIMATE** (reasoning with no source behind it), **[TODO]**. "Vendor" means the publisher sells in this market.
 
-**Decision after research: the default offer was kept.** $2,500 setup plus $1,000 a month, three founding spots. The research changed the wording, not the price: the Sponsored Agent is now "where the account is eligible", and the fallback in section 10 exists for brands that are not ready for ads.
+**Decision after the courtroom review: the offer changed.** The old "$2,500 setup plus $1,000 a month" ChatGPT ads pilot is no longer the lead offer. The business now sells a measurement of how often AI assistants recommend a brand, followed by a 90-day sprint that fixes what can be fixed. ChatGPT ads survive only as an add-on (section 10).
 
-Not legal advice. Have a qualified attorney review the service agreement, the case-study release and the terms in sections 4 and 9 before a client signs.
+**Every price in this file is untested.** The market sources show asking prices only. No source shows what a new solo seller closes at.
+
+**Sales rule from Jerry:** outreach and marketing copy never state a price. They always offer a phone call about low-risk ways to bring in more customers. Prices appear only in this file, `sales/proposal-template.md`, `sales/pilot-agreement-term-sheet.md` and internal documents. On a call, say the price out loud when asked.
+
+Not legal advice. Have a qualified attorney review the service agreement and the case-study release before a client signs.
 
 ---
 
-## 1. Offer name
+## 1. Positioning line
 
-**Founding ChatGPT Growth Pilot**
+Use verbatim wherever a positioning statement appears:
 
-One line: a 14-day setup and a 30-day paid test of ChatGPT as a customer channel for independent Shopify brands, with everything owned by the client.
+> I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed.
 
-## 2. Deliverables
+It sells a measurement and a work list. It leaves out industry acronyms on purpose: buzzword-heavy pitches are buyers' top red flag (36%) and 81% of buyers still call this work SEO (VERIFIED on the trade page, vendor survey of 343 marketers, https://ppc.land/marketers-still-call-it-seo-as-81-reject-geo-pitch-fractl-finds/).
 
-### Setup (one-time, $2,500)
+## 2. The ladder
+
+| Step | Price | What is delivered | Hours | What the price rests on |
+|---|---|---|---|---|
+| Free category snapshot | $0 | The prospect's own line from a category run: 10 buying questions, 5 runs each, 2 assistants. Used as the opener | About 2 per category (ESTIMATE) | n/a |
+| Entry: AI Visibility Baseline | $950 founding price. Range $750 to $1,500. Half at signing. Credited to the sprint if the sprint is signed within 30 days | 30 to 40 buying questions, 5 runs each, 3 assistants, 3 named competitors. The sources the answers cite. Wrong or stale facts about the brand. Crawler access and Business Hub check. Ten fixes marked "tested", "plausible" or "skip, no evidence". Delivered in 10 working days | 12 to 16 (ESTIMATE) | Asking prices of $440 to $2,500 (VERIFIED as asking prices, vendor, https://www.gtm8020.com/blog/geo-audit-cost). The credit copies one seller's practice on the same page |
+| Core: 90-day Visibility Sprint | $1,500 a month for three months. Range $1,500 to $2,950. Month-to-month, 14 days notice | Each month: corrections to the brand's own pages, Business Hub profile and feed fixes, requests to third-party sites to correct stale facts, two expert-comment or review placements pitched, one comparison or FAQ page briefed. Re-measure on the same question set at day 45 and day 90 | 15 to 20 a month (ESTIMATE) | 57% of companies funding this work spend under $2,000 a month (VERIFIED, 600 marketers, August 2025, https://clutch.co/resources/geo-vs-seo-ppc-survey-report). Starter-tier agency median of $2,950 (VERIFIED as published, vendor, https://firstpagesage.com/services/geo-aeo/) |
+| Retainer after day 90 | Full: $1,500 a month. Light: $500 a month | Full continues the sprint work. Light is a monthly re-measure, a change log and one fix | Full 15 to 20. Light 4 to 6 (ESTIMATE) | The light price copies the light plan in the earlier version of this file |
+| Add-on: ChatGPT ads test | $1,000 setup plus $1,000 a month | See section 10 | 25 to 35 setup, 4 to 6 a month (ESTIMATE) | Offered only to a current client in an allowed category who will fund $3,000 or more a month in media |
+
+One line for a call: "It starts with a free snapshot of your category. If that is useful, the paid baseline is $950 and takes ten working days. If the baseline finds things worth fixing, the sprint is $1,500 a month for three months and you can stop any month."
+
+## 3. Deliverables in detail
+
+### Free category snapshot
+
+- 10 buying questions for the category, written the way a shopper would ask them
+- 5 runs of each question on 2 assistants so 100 answers per category
+- A count of how many answers named each brand
+- The prospect receives its own line and the names of the brands that appeared most
+- One snapshot covers every brand in the category so the 2 hours are spent once
+
+### AI Visibility Baseline ($950)
 
 | # | Deliverable | What the client receives |
 |---|---|---|
-| 1 | ChatGPT visibility and competitor audit | Written audit: how the brand and 3 to 5 competitors show up for category prompts, with screenshots and dates |
-| 2 | Business Hub claim and profile optimization | Claimed profile with description, category, policies and details reviewed. The client completes verification. I guide and draft |
-| 3 | Product-feed review and cleanup recommendations | A prioritized list of feed fixes (titles, attributes, price and availability accuracy, the Brand field, which Shopify does not copy from Vendor) |
-| 4 | Business Agent build | Knowledge base, brand voice, guardrails and escalation rules, written and loaded in Agent builder |
-| 5 | 30-question agent acceptance test | A scored test sheet. The agent does not go live until it passes and the client signs off |
-| 6 | OpenAI Pixel and conversion-event setup or QA | Pixel connected through the Shopify app, events checked, one test purchase verified |
-| 7 | First ChatGPT Ads campaign | Campaign structure, ad copy, context hints and destination. Sponsored Agent where the account is eligible, otherwise a website destination |
-| 8 | Reporting template | One-page weekly and monthly report format, agreed before launch |
-| 9 | Launch QA checklist | Completed and signed checklist before anything goes live |
+| 1 | Question set | 30 to 40 buying questions for the category, agreed with the client before any run |
+| 2 | Appearance rate | How often the brand is named per assistant across 5 runs of each question on 3 assistants, with the run count shown |
+| 3 | Competitor comparison | The same measure for 3 competitors the client names |
+| 4 | Source list | The pages the assistants cite or link when they answer, ranked by how often each appears |
+| 5 | Fact-error list | Every wrong or stale statement about the brand, with the answer it appeared in and the page it likely came from |
+| 6 | Access check | Whether AI crawlers can reach the site and whether the brand's Business Hub profile is claimed and accurate |
+| 7 | Fix list | Ten fixes, each marked "tested", "plausible" or "skip, no evidence" |
+| 8 | Readout call | 30 minutes to walk through the findings |
 
-### Monthly management ($1,000 a month)
+The step-by-step procedure is in `fulfillment/visibility-baseline-sop.md`.
 
-- Weekly campaign and agent optimization
-- New ad and context-hint tests each month
-- Agent conversation-quality review using only data the client is authorized to share. OpenAI shows aggregate patterns, not transcripts (VERIFIED)
-- Feed and profile updates
-- Monthly report and next-test plan
-- Case-study and referral review at the end of the pilot
+### 90-day Visibility Sprint ($1,500 a month)
 
-### What I guarantee
+Each month:
 
-- Every deliverable above, completed and handed over
-- Launch readiness checked against a written QA list
-- Transparent reporting with real numbers, including bad ones
-- A defined test plan and a clear decision at day 30
+- Corrections to the brand's own pages where facts conflict or are missing
+- Business Hub profile and product feed fixes
+- Requests to third-party sites to correct stale facts about the brand
+- Two expert-comment or review placements pitched
+- One comparison or FAQ page briefed for the client's team to publish
+- A dated change log of every fix made and every correction requested
 
-### What I never guarantee
+Measurement:
 
-Revenue, ROAS, sales volume, organic recommendations, rankings, mentions, placement in ChatGPT answers, or approval by OpenAI of any profile, agent, ad or Sponsored Agent.
+- Re-measure on the same question set at day 45 and day 90
+- Four measures tracked against starting values: appearance rate, Business Hub mentions and clicks plus Bing AI citations, AI-referred sessions and orders in the client's own analytics, branded search volume
 
-## 3. Timeline: 14-day setup plus 30-day pilot
+### Retainer after day 90
 
-The 14 days are a target. OpenAI's review times and the client's identity verification are outside my control (VERIFIED: the client must complete Persona themselves).
+- **Full ($1,500 a month):** the sprint work continues
+- **Light ($500 a month):** a monthly re-measure, a change log and one fix
 
-| Day | Work | Owner |
-|---|---|---|
-| 0 | Agreement signed. First 50% of setup paid. Kickoff call. Client sends access invitations | Both |
-| 1 | Client: install OpenAI's free Shopify app, add me in Business Hub (Admins, Add member, my ChatGPT email), share the ad account to my Tenant ID from Admin Console. Start identity verification. **Switch "Publish automatically" off** | Client, guided |
-| 1 to 3 | Visibility and competitor audit. Check Ads Manager for "Business agent" in the sidebar (Sponsored Agent eligibility) | Jerry |
-| 2 to 5 | Profile claim, verification, profile optimization | Both |
-| 3 to 6 | Feed review and cleanup recommendations. Client applies fixes in Shopify | Both |
-| 5 to 9 | Agent knowledge base, voice, guardrails, escalation rules | Jerry |
-| 8 to 10 | 30-question acceptance test, fixes, retest | Jerry |
-| 7 to 10 | Pixel connection, event QA, test purchase | Jerry |
-| 9 to 12 | Campaign build: structure, copy, context hints, destination, budget | Jerry |
-| 13 | Launch QA checklist. Client review call | Both |
-| 14 | Client approves in writing. **Launch-ready.** Remaining 50% of setup and month 1 management invoiced | Both |
-| Launch | Campaign goes live once payment is received and OpenAI's ad review clears | Jerry |
-| Pilot days 1 to 30 | Weekly optimization and a short weekly update | Jerry |
-| Pilot day 30 | Review call: results, learnings, continue / change / stop | Both |
-| After | Month-to-month | Both |
+## 4. Proof the client sees
 
-## 4. Pricing and payment terms
-
-| Item | Amount | When | Paid to |
-|---|---|---|---|
-| Setup, first half | $1,250 | At signing, before work starts | First Answer Studio |
-| Setup, second half | $1,250 | At launch-ready (client has approved profile, agent, tracking and first campaign) | First Answer Studio |
-| Management, month 1 | $1,000 | At launch-ready, covers the 30-day pilot | First Answer Studio |
-| Management, later months | $1,000 | Monthly in advance, month-to-month | First Answer Studio |
-| Ad spend | Recommended minimum test budget $750 a month | Billed by OpenAI to the client's card | OpenAI |
-
-Total client outlay through the end of the pilot at the recommended minimum: **$4,250** ($3,500 in fees plus $750 in ad spend).
-
-Terms to put in the agreement (defaults I chose, to be confirmed with an attorney):
-
-- Client owns the ad account, business profile, data and payment method. I work through official invitations and roles. I never ask for a password and never front ad spend.
-- The business profile is only ever linked to the client's own ad account (VERIFIED: linking permanently assigns the profile to that ad account's organization).
-- Ad budget: US minimum is $25 a day per campaign. It is a weekly average. One day can bill up to 2x the daily budget and a week never more than 7x (VERIFIED). The client sets and approves the budget.
-- After the pilot, either side can cancel with 14 days written notice. No long-term contract.
-- **If OpenAI declines the profile, agent or ad account during setup:** work stops, the second half of setup and the management fee are not charged, and the client keeps the audit, feed recommendations and agent documents. The first half is not refunded because that work was delivered.
-- **If the ad account is not eligible for Sponsored Agents:** the campaign launches to a website destination. This is in scope and is not a failure to deliver.
-- Invoices due on receipt. Work pauses if an invoice is more than 7 days late.
-- Payment method: [TODO: confirm how Jerry will invoice and accept payment]
-
-## 5. Founding-client scarcity (the honest version)
-
-**Three founding spots.** The reason is capacity. I am one operator doing every setup personally and each one is roughly 25 to 35 hours (ESTIMATE). Three is what I can do well at once. When three are active, the next client waits or pays the standard price later.
-
-**What the founding client gets:** the founding price, direct access to me, and a system built around their account.
-
-**What I get in return, stated up front:**
-
-1. Case-study rights: permission to publish the process and the results, good or bad, with the client's approval of the final text. If they will not be named, an anonymized version with category and numbers.
-2. Candid feedback: two 20-minute feedback calls, one at launch and one at day 30.
-3. If they are happy at day 30: a short testimonial and introductions to two other founders. Their choice, never a condition of service.
-
-Script: "I am taking three founding clients because that is what one person can run properly. The price is lower than it will be later. In exchange I am asking for case-study rights and honest feedback."
-
-Rules: never invent a deadline. Never say "two spots left" unless two are left. If all three fill, say so and start a waitlist.
-
-## 6. Pricing rationale against verified competitor ranges
-
-Competitor list prices read on vendor pages on 2026-12-23 (VERIFIED as list prices, not as evidence anyone is buying):
-
-| Piece | Market range | Examples |
-|---|---|---|
-| Profile setup | $100 to $499 one-time | Alan Swenson $100, List My Shop $150, Mastering P.o.P $499 |
-| Catalogue plus agent | about $500 | List My Shop $250 + $250 |
-| Agent build | about $1,000 one-time | Narsil Creative $1,000 |
-| Channel audit | $1,000 | Binary Future |
-| Ads management | $800 to $1,500 a month at the low end | Binary Future from $800, WebFX from $975, Paid AI Search $1,000, LeadGulls $1,500 |
-| Ads management, higher tiers | $1,500 to $10,000 a month | Verticality, Paid AI Search PLUS and PRO, Top Growth Marketing |
-
-### Why $2,500 setup is defensible
-
-Sum of the comparable pieces bought separately (ESTIMATE from the list prices above):
-
-| Piece | Comparable price |
+| When | What the client sees |
 |---|---|
-| Profile setup | $100 to $499 |
-| Agent build with profile and products | about $1,000 |
-| Channel audit | $1,000 |
-| Subtotal for three of nine deliverables | $2,100 to $2,499 |
+| Day 10 | The baseline: appearance rate per assistant with the run count shown, three competitors beside it, cited sources, factual errors, the fix list |
+| Day 30 of the sprint | A dated change log of every fix made and every correction requested. Starting values for the four measures |
+| Day 60 (re-measure at day 45) | The same question set run again. Movement by assistant and by question with run counts. A plain statement of which changes could be noise |
+| Day 90 | Second re-measure and all four measures against the starting values. A written view on what moved, what did not and whether the work is worth continuing. Published as a case study with the client's approval, good or bad |
 
-That subtotal does not include the feed review, the 30-question acceptance test, pixel and conversion QA, the first campaign build, the reporting template or the launch QA. $2,500 for all nine is at or below the cost of assembling the parts from separate vendors, with one person accountable for how they fit together.
+Why the baseline is measurable (VERIFIED on the trade page, co-author sells tracking, https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/566242): how often a brand appears across many runs is steadier than its position in any one answer. The chance of getting the same list twice was under 1 in 100. The study does not say how many runs are enough so every number goes out with its run count.
 
-The real argument is integration, not arithmetic. The agent is the ad destination. The feed drives product ads and agent answers. The pixel decides whether the test produces a usable answer. Five vendors each doing one piece leaves the founder as the project manager.
-
-### Why $1,000 a month is defensible
-
-It sits inside the verified low-end band ($800 to $1,500) and below the many agencies at $1,500 and up. It also covers more than ads: agent quality review plus feed and profile upkeep, which ads-only retainers do not list.
-
-### Where the pricing is vulnerable
-
-Be ready for each of these. They are real.
-
-1. **Fee-to-spend ratio.** $1,000 a month to manage $750 of spend is a 133% fee load. It only makes sense as a one-month test. At steady state the client needs to scale spend to about $3,000 to $5,000 a month for the fee to look normal, or drop to a lighter plan. Say this yourself at the day-30 review before they do.
-2. **Unbundlers.** A price-sensitive founder can buy a $100 claim and a $250 agent. Answer: those are fine if all you want is a claimed profile. They do not include testing, tracking, a campaign or anyone accountable for the result of the test.
-3. **DIY.** OpenAI's tools are free and built for self-serve. A capable in-house marketer can do this. Answer: yes, and the cost is their time, plus the traps (auto-publish, the ownership link, the 2x day).
-4. **No proof.** Agencies with case studies charge the same or less for management. Answer: the founding price, the 50/50 split, the eligibility clause and the audit done before they pay.
-5. **Platform does more itself.** If OpenAI improves the Shopify app, setup value shrinks. HYPOTHESIS: management and testing value grows as setup value falls. Watch for it.
-6. **Month-one ROI.** At a $120 AOV the pilot will not pay back in 30 days (see the worked example in `icp-and-niche.md`). Sell it as a bounded test that leaves assets behind. Never as a profit month.
-
-## 7. Upsells after the pilot
-
-Offer only at or after the day-30 review, and only what the data supports. Prices below are my proposed starting points (ESTIMATE, to validate with the first client).
-
-| Upsell | Trigger | Proposed price |
-|---|---|---|
-| **Growth management tier** | Client raises spend above $3,000 a month | $1,500 a month up to $5,000 spend. Above that, $2,000 a month or 15% of spend, whichever is higher |
-| **Additional campaign** | New product line, sale, seasonal push | $500 one-time per campaign build |
-| **Additional agent or major agent rebuild** | Second brand, new store, large catalog change | $1,000 one-time |
-| **Feed optimization retainer** | Large or fast-changing catalog, feed issues found in audit | $500 a month |
-| **Creative testing pack** | Campaign is delivering and creative is the limit | $750 a month for 4 to 6 new image and copy variants |
-| **Quarterly strategy review** | Client keeps ads in-house and wants oversight only | $1,500 a quarter |
-| **Light plan** (downsell) | Client wants to keep going at under $1,500 spend | $500 a month: monthly check, report, profile and feed upkeep. No weekly optimization |
-
-The light plan matters. A client who steps down stays a reference. A client who churns because $1,000 a month did not fit $750 of spend does not.
-
-## 8. Discount rules
-
-Concede in this order. Do not skip ahead.
-
-**Step 1. Payment timing before price.**
-- Split setup into three payments: $1,000 at signing, $750 at day 7, $750 at launch-ready.
-- Or bill month 1 management 15 days after launch instead of at launch.
-- Never start work with $0 paid.
-
-**Step 2. Scope before price.**
-- Remove ads: move to the setup-only fallback (section 10) at $1,500.
-- Remove the competitor audit depth (brand only, no competitors): $2,250 setup.
-- Light plan after month one instead of full management.
-- Every price drop removes something. Say what.
-
-**Step 3. Case-study-for-discount trade, with a floor.**
-- Up to $500 off setup, to $2,000, only in exchange for an upgraded case-study package signed up front: named brand, real numbers, logo use, a recorded 15-minute interview at day 30, and two founder introductions if they are satisfied.
-- One trade per client. Management stays at $1,000.
-
-**Floors. Never go below these.**
-
-| Offer | Floor |
-|---|---|
-| Full pilot setup | $2,000 |
-| Monthly management during the pilot | $1,000 |
-| Fees for setup plus month one | $3,000 |
-| Setup-only fallback | $1,200 |
-
-**Never:**
-
-- Performance-only pricing for the first client. If a prospect insists on a performance element, the full setup fee is still paid, and the performance part can only replace some of the management fee with a fixed bonus for a result we can both read in Ads Manager. No revenue share. Attribution on this channel is too new to settle an invoice on.
-- Free work "to prove it". The public audit is the free proof.
-- Fronting ad spend, or paying for ad spend out of my fee.
-- A discount without something in return.
-- A discount offered before the prospect asks.
-
-Line to use: "I can't move the price without moving something else. I can change when you pay, or take something out. Which helps more?"
-
-## 9. Not included
+## 5. What is not promised
 
 Put this list in the proposal and the agreement.
 
-- Ad spend. Paid by the client directly to OpenAI.
-- Identity verification. The client completes Persona themselves. I cannot do it for them (VERIFIED).
-- Any guarantee of approval by OpenAI, of revenue, ROAS, or of organic recommendations.
-- Implementing feed fixes inside Shopify beyond recommendations (available as the feed retainer).
-- Image, video or photo production. Ads use the client's existing product images. I write copy and specify formats.
-- Website, landing-page or checkout development and conversion-rate work.
-- Conversions API server-side builds beyond what OpenAI's Shopify app provides.
-- Meta, Google, TikTok, email, SMS or affiliate management.
-- SEO or "AI search optimization" for organic ChatGPT answers. I do not sell that and OpenAI says claiming a profile does not guarantee visibility (VERIFIED).
-- Customer support. The agent's escalation rules route people to the client's own support.
-- Reading customer chats. OpenAI does not share transcripts (VERIFIED).
-- Legal, tax or regulatory advice, and compliance review of product claims.
-- HubSpot setup (secondary niche only, quoted separately).
-- Stores outside the US or off Shopify.
-- Rush delivery under 14 days.
+- Any mention, recommendation, citation, ranking or position in any assistant
+- Any traffic, revenue or return
+- That a given fix caused a given change. A survey of the research found no technique with a stable, long-term, cross-platform causal effect (VERIFIED, single-author preprint, https://www.alphaxiv.org/abs/2607.14035.md)
+- Schema markup or llms.txt as visibility levers. Both tested null (REPORTED, vendor studies not re-opened)
+- Fake reviews, undisclosed paid posts or self-ranking "best of" pages. The first is banned by an FTC rule (REPORTED)
+- Approval by OpenAI of any profile, feed or ad
 
-## 10. Fallback option: Setup-only
+What is promised: every deliverable in section 3, on the dates in section 4, with real numbers including the bad ones.
 
-**Setup-only: $1,500. Profile + feed + agent, no ads.**
+Outcome framing for sales conversations: the goal is more customers and more revenue. The work is aimed at that goal and no part of it is guaranteed to produce it.
 
-Includes: visibility audit (brand only), Business Hub claim and profile optimization, product-feed review and recommendations, Business Agent build with the 30-question acceptance test, and a handover document. One payment of $750 at signing and $750 at agent sign-off. No management fee. Target 10 days.
+## 6. Payment terms
 
-Does not include: pixel work, campaign build, ad management, reporting.
+| Item | Amount | When |
+|---|---|---|
+| Baseline, first half | $475 | At signing, before work starts |
+| Baseline, second half | $475 | On delivery of the baseline at day 10 |
+| Sprint, month 1 | $1,500, less the $950 baseline credit if the sprint is signed within 30 days of baseline delivery | In advance |
+| Sprint, months 2 and 3 | $1,500 each | Monthly in advance |
+| Retainer, full or light | $1,500 or $500 | Monthly in advance |
 
-**When to use it:**
+- Total for a client who buys the baseline and then the full sprint inside the credit window: $4,500
+- The sprint is month-to-month. Either side can stop with 14 days written notice
+- No client money is held and no ad spend is involved in the baseline or the sprint
+- Invoices are due on receipt. Work pauses if an invoice is more than 7 days late
+- The client owns its site, profile, accounts and data. Access is through official invitations and roles. No passwords
+- Payment method: [TODO: confirm how Jerry will invoice and accept payment]
 
-- The prospect is a fit but cannot commit $750 a month in ad spend right now.
-- Typical order value is $75 to $100 and the unit economics for ads look weak.
-- Current paid spend is under about $5,000 a month.
-- The category is a soft flag for ads (for example supplements with no claims) but a profile and agent look fine.
-- The prospect says "we want to be set up properly but we are not ready to advertise".
-- They objected to price and Step 1 of the discount rules did not solve it.
+The 30-day credit window is counted from baseline delivery. That is my reading of the ruling's "credited to the sprint if signed within 30 days" and Jerry can change it.
 
-**When not to use it:** as an opening offer. Lead with the full pilot. The setup-only client produces a weaker case study (no ad data), so take at most one of the three founding spots this way. Tell the client plainly that a profile and agent alone do not guarantee more visibility in ChatGPT.
+## 7. Capacity and what this business is
 
-**Path back up:** at 30 days, offer the ads add-on (pixel QA, first campaign, month one management) for $1,000 setup plus $1,000 a month. Total paid equals the full pilot.
+- One person carries three or four sprint clients so revenue tops out near $4,500 to $6,000 a month until the price rises or the measuring is automated (ESTIMATE)
+- A tracking seat covers one project: $95 for one, $495 for five (VERIFIED, https://peec.ai/pricing). Tool cost must be covered by client fees from the second client on
+- Runs are done by hand until a client pays. At most $285 in tracking tools over the first 90 days (ESTIMATE)
+- This is a small services business at first and nothing in the ruling claims more
+
+Scarcity, stated honestly: "I do the measuring and the fixes myself so I carry three sprint clients at a time." Never say a spot count that is not true. Never invent a deadline.
+
+What the first clients are asked for in return for the founding price:
+
+1. Case-study rights with their approval of the final text, good or bad
+2. Two 20-minute feedback calls, at baseline delivery and at day 90
+3. If they are satisfied at day 90: a short testimonial and introductions to two other founders. Their choice and never a condition of service
+
+## 8. Where the pricing is vulnerable
+
+Each of these is real. Be ready for them.
+
+1. **Free checkers exist.** Ahrefs offers a free AI visibility check with no signup, no brand limit, the top five results per section and no competitor view. Semrush offers three checks a day with a score and one competitor (VERIFIED, https://ahrefs.com/free-ai-visibility and https://www.semrush.com/free-tools/ai-search-visibility-checker/). Neither does repeated runs on buying questions against three named competitors and neither produces a fix list. That gap is the whole entry product. If a free tool closes it, the entry product is gone (see the kill criteria in `courtroom/05-ruling.md` section 7)
+2. **Cheap freelancers.** 61% of Fiverr search freelancers say a typical project costs $150 to $300 (VERIFIED, vendor survey, https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/)
+3. **Small budgets.** Of companies funding this work, 25% spend under $500 a month and 32% spend $500 to $2,000 (VERIFIED, Clutch, URL in section 2). $1,500 sits at the top of what most pay
+4. **No case studies.** Verifiable case studies are buyers' top trust signal (34%) and "no case studies" is the second red flag (21%) (VERIFIED on the trade page, vendor survey, URL in section 1). The answer is the free snapshot, the fixed price and the day-90 case study that gets published either way
+5. **No proven lever.** Measurement is solid. Cause is unproven. Say this before the prospect does
+6. **The retainer may not pay for itself in traffic.** AI assistants send 0.60% of site visits against 26.57% for search (VERIFIED, https://ahrefs.com/benchmarks/ai-vs-search). A store with 50,000 monthly visits gets about 115 to 200 organic ChatGPT visits (ESTIMATE). Sell the sprint on accuracy and a measured trend, never on a traffic number
+
+## 9. Discount rules
+
+Concede in this order.
+
+**Step 1. Payment timing before price.** The baseline is already split in half. For the sprint, bill month 1 at day 15 if cash timing is the objection. Never start work with $0 paid.
+
+**Step 2. Scope before price.**
+
+- Baseline with 2 assistants and 20 questions: $750
+- Light retainer in place of the sprint for a client who only wants the monthly measure
+- Every price drop removes something. Say what
+
+**Step 3. Case study for discount, with a floor.** Up to $200 off the baseline in exchange for a named case study with real numbers signed up front. One trade per client.
+
+**Floors**
+
+| Offer | Floor |
+|---|---|
+| Baseline | $750 |
+| Sprint | $1,500 a month |
+| Light retainer | $500 a month |
+
+**Never:**
+
+- Performance-only pricing. No one can show a fix caused a mention so there is nothing fair to settle an invoice on
+- Free paid-tier work to prove it. The free snapshot is the free proof
+- A discount offered before the prospect asks
+- A price in an outreach message, on the landing page or on the one-pager
+
+Line to use: "I can't move the price without moving something else. I can change when you pay or take something out. Which helps more?"
+
+## 10. Add-on: ChatGPT ads test
+
+Kept from the earlier offer in short form. It is a conditional upsell and is no part of what gets tested in the first 90 days.
+
+- **Who:** a current baseline or sprint client in a category OpenAI's ad policy allows who will fund $3,000 or more a month in media. Agencies selling ChatGPT ads advise $5,000 to $10,000 a month (VERIFIED for the floors, https://aiadsagencies.com/chatgpt-ads-cost/)
+- **Price:** $1,000 setup plus $1,000 a month. The client pays OpenAI directly from its own card. I never front, hold or mark up ad spend
+- **Delivered:** pixel check, first campaign, weekly updates and a written decision at day 30
+- **Why it is only an add-on:** a paid ChatGPT visit earned $0.89 against $2.45 for a paid Google search visit across 102 advertisers (VERIFIED, preprint, https://ecommerceresearch.org/chatgpt-ads). 73 of 87 advertisers running both channels recorded no paid ChatGPT sale (REPORTED, https://ppc.land/chatgpt-ad-visits-earn-shops-0-89-against-2-45-for-google-search-ads/). Ads show to Free and Go plan users only and the client must pass OpenAI's identity check (VERIFIED, verification doc sections 3 and 9)
+- **Do not fall back to the old $4,250 pilot** if the baseline fails to sell. The evidence against it at $750 of spend does not change
+- Procedures for the add-on stay in `fulfillment/` (onboarding, feed QA, campaign launch, tracking, weekly optimization)
+
+## 11. Not included
+
+- Ad spend of any kind
+- Writing or publishing full articles. The sprint briefs one comparison or FAQ page a month and the client's team publishes it
+- Website redesign, development or conversion-rate work
+- Implementing feed fixes inside the store platform beyond the listed profile and feed corrections
+- Paid tracking tools billed to the client. If the client wants a dashboard seat it is quoted separately at cost
+- Management of Google, Meta, TikTok, email, SMS or affiliate channels
+- Reviews, posts or placements that are paid for and undisclosed
+- Legal, tax or regulatory advice and compliance review of product claims
+- Identity verification with OpenAI. The client completes it
+
+## 12. Kill criteria (summary)
+
+Full table in `courtroom/05-ruling.md` section 7.
+
+| Checkpoint | If this is true | Then |
+|---|---|---|
+| Day 14 | Under 1% replies on the first 200 contacts | Rewrite the opener. Keep the segment |
+| Day 30 | Fewer than 2 calls from 400 contacts plus the warm network | Switch once, for two weeks, to whichever of the B2B cell or the agency cell replied more |
+| Day 45 | No one has paid for a baseline | Stop selling the baseline direct. Sell it white-label to small SEO, web and Shopify agencies for 30 days |
+| Day 90 | Fewer than two baselines paid ($1,900) or no baseline client will start a sprint | Stop this as the core business |
+| Any time | A free tool starts offering repeated runs on buying questions with named competitors and a fix list | The entry product is gone. Go to the pivot |

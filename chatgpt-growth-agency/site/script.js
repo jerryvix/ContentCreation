@@ -1,7 +1,7 @@
 /* First Answer Studio: minimal progressive enhancement.
    The page works without this file. It adds:
    1. Mobile nav toggle
-   2. Friendlier mailto handling for the audit form */
+   2. Friendlier mailto handling for the snapshot form */
 (function () {
   'use strict';
 
@@ -31,7 +31,7 @@
     });
   }
 
-  /* 2. Audit form: build a clean mailto message.
+  /* 2. Snapshot form: build a clean mailto message.
      Only runs while the form action is a mailto: link. If you switch the
      action to a form backend URL (see the comment in index.html), the form
      posts normally and this block does nothing. */
@@ -47,12 +47,12 @@
         var el = form.elements[name];
         return el ? String(el.value).trim() : '';
       };
-      var subject = 'Founding pilot audit request: ' + v('store_url');
+      var subject = 'Free snapshot request: ' + v('store_url');
       var body = [
         'Name: ' + v('name'),
         'Work email: ' + v('email'),
         'Store URL: ' + v('store_url'),
-        'Monthly ad spend: ' + v('monthly_ad_spend'),
+        'Competitors: ' + (v('competitors') || '(none given)'),
         '',
         'Message:',
         v('message') || '(none)'
@@ -65,7 +65,7 @@
       var status = document.getElementById('form-status');
       if (status) {
         status.textContent = 'Your email app should now be open with the request ready to send. ' +
-          'If nothing opened, email ' + to + ' with your store URL.';
+          'If nothing opened, email ' + to + ' with your website address.';
       }
     });
   }

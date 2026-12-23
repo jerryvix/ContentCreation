@@ -53,7 +53,7 @@ def e(s):
 def page(b):
     qa = "".join(
         f'<div class="q">{e(x["q"])}</div>'
-        f'<div class="a"><span class="who">{e(b["brand"])} agent (mock)</span>{e(x["a"])}</div>'
+        f'<div class="a"><span class="who">Rebuilt answer</span>{e(x["a"])}</div>'
         for x in b["qa"]
     )
     fixes = "".join(f"<li>{e(x)}</li>" for x in b["fixes"])
@@ -67,12 +67,12 @@ def page(b):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>ChatGPT concept for {e(b['brand'])} | by {SENDER}</title>
+<title>AI answer rebuild for {e(b['brand'])} | by {SENDER}</title>
 <style>{CSS}</style></head>
 <body><div class="page">
 <span class="tag">Unofficial concept, prepared by {SENDER}</span>
-<h1>How {e(b['brand'])} could answer shoppers inside ChatGPT</h1>
-<p class="sub">A mock of a ChatGPT Business Agent for {e(b['category'])}, written from {e(b['brand'])}'s public pages. It is a concept on paper and nothing has been built in or submitted to OpenAI.</p>
+<h1>How AI assistants should answer shoppers about {e(b['brand'])}</h1>
+<p class="sub">A one-page rebuild of {e(b['brand'])}'s key answers for {e(b['category'])}, written from its public pages. Shoppers now ask ChatGPT, Gemini and other assistants what to buy and those assistants repeat what they find. I have not yet measured what they say about {e(b['brand'])} today.</p>
 
 <h2>What I found on your pages</h2>
 <div class="finding">
@@ -81,9 +81,9 @@ def page(b):
 <div class="src">Seen at {e(b['finding_source'])}</div>
 </div>
 
-<h2>How the agent could answer</h2>
+<h2>How the answers should read</h2>
 <div class="chat">
-<div class="chathead"><b>Shopper asking about {e(b['brand'])}</b><span>Mock conversation</span></div>
+<div class="chathead"><b>Shopper asking about {e(b['brand'])}</b><span>Rebuilt from your pages</span></div>
 {qa}
 </div>
 
@@ -94,7 +94,7 @@ def page(b):
 
 <div class="foot">
 <div><b>{SENDER}</b><br>{TITLE}<br>{EMAIL}</div>
-<div class="disc">Written from public pages only. No {e(b['brand'])} account was accessed. This is an independent concept and has no affiliation with {e(b['brand'])}, OpenAI or Shopify. Answers are illustrations and any policy, price or timing should be confirmed by the {e(b['brand'])} team before use.</div>
+<div class="disc">Written from public pages only. No {e(b['brand'])} account was accessed. This is an independent concept and has no affiliation with {e(b['brand'])}, OpenAI, Google or Shopify. Answers are illustrations and any policy, price or timing should be confirmed by the {e(b['brand'])} team before use.</div>
 </div>
 </div></body></html>"""
 

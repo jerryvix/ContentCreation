@@ -6,13 +6,14 @@ Referrals are the cheapest second and third client. Ask at the right moment, mak
 
 | Moment | Ask? | Why |
 |---|---|---|
-| **Pilot review call (day 30)**, if the client says the pilot was worth it | **Yes, primary moment** | They have the full picture and have said out loud they're satisfied |
-| **Right after a specific win** during the pilot (launch went smoothly, a good week, they compliment the work unprompted) | **Yes, a light version** | Goodwill is highest right after they say something positive |
+| **Day-90 review call**, if the client says the sprint was worth it | **Yes, primary moment** | They have the full picture and have said out loud they're satisfied |
+| **Baseline readout call**, if they say the baseline was worth it | **Yes, a light version** | They have a finished deliverable in hand |
+| **Right after a specific win** during the sprint (a third-party site corrects a stale fact, they compliment the work unprompted) | **Yes, a light version** | Goodwill is highest right after they say something positive |
 | When they approve the case study | Yes | They are already vouching for the work in writing |
-| At renewal into month-to-month | Yes, if you haven't yet | Renewal is itself a vote of confidence |
-| During setup, before launch | No | Nothing to refer yet |
+| When they continue past day 90 | Yes, if you haven't yet | Continuing is itself a vote of confidence |
+| Before the baseline is delivered | No | Nothing to refer yet |
 | After a bad week, a missed date or an open complaint | No | Fix the problem first |
-| When the pilot result was poor | No referral ask. Ask for feedback instead | Asking here costs trust |
+| When the day-90 result was flat | No referral ask. Ask for feedback instead | Asking here costs trust |
 
 Rule: ask once per moment. If they say no or go quiet, drop it and don't raise it again for at least 60 days.
 
@@ -25,19 +26,19 @@ Rule: ask once per moment. If they say no or go quiet, drop it and don't raise i
 
 **Who to ask for.** Be specific. A vague ask ("anyone who might need this") gets a vague answer.
 
-> Founders or growth leads at independent US Shopify brands, order value around $75 or more, already spending on Meta or Google.
+> Founders or marketing leads at independent US consumer brands with ten or more staff, selling products people research before they buy.
 
 Useful prompts: other brands in their founder group, brands they share a 3PL, agency or photographer with, brands they've done a collab or giveaway with, their friends from an accelerator or trade show.
 
 ---
 
-## Script 1: Client referral, live at the pilot review
+## Script 1: Client referral, live at the day-90 review
 
 Use after they've given their verdict and it's positive.
 
 > "I'm glad it was worth it. Can I ask you for something?
 >
-> I'm taking a small number of founding clients and the best ones will come from people like you. Do you know one or two other Shopify founders, around your size, who'd want to run the same kind of test?
+> I carry a few clients at a time and the best ones will come from people like you. Do you know one or two other founders, around your size, who'd want to know how often AI assistants recommend them?
 >
 > I'm not asking you to sell it. If someone comes to mind I'll send you two sentences you can forward and they can ignore it if it's not for them."
 
@@ -58,26 +59,28 @@ Then move on. Do not ask twice on the same call.
 ```
 Hi [Name],
 
-Thanks again for the review call. I'm glad the pilot gave you a clear answer on [what they said it gave them].
+Thanks again for the review call. I'm glad the work gave you a clear answer on [what they said it gave them].
 
-One ask. Do you know one or two founders at independent Shopify brands, roughly your size, who'd want to test ChatGPT the same way?
+One ask. Do you know one or two founders at independent brands, roughly your size, who'd want the same measurement?
 
 If so, here's a blurb you can forward as is or rewrite:
 
 ---
-"[Friend], I've been working with Jerry Vixamar on getting [Client Company] set up in ChatGPT and testing ads there. He handled the profile, the agent, tracking and the campaign, and reported the numbers straight. Thought it might be useful for [their brand]. His email is usgrantsandconsulting@gmail.com if you want to talk."
+"[Friend], I've been working with Jerry Vixamar. He measured how often AI assistants recommend [Client Company] against our competitors, showed us what they get wrong and fixed what could be fixed. He reported the numbers straight. Thought it might be useful for [their brand]. His email is usgrantsandconsulting@gmail.com if you want to talk."
 ---
 
 Only send it if you'd say this anyway. If nobody comes to mind, no reply needed.
 
 Thanks,
-Jerry
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com
 ```
 
 
-Edit the blurb so it matches what they have actually said. Never put a result or a number in a client's mouth that they haven't approved.
+Edit the blurb so it matches what they have said. Never put a result or a number in a client's mouth that they haven't approved.
 
-## Script 3: Light ask after a win, mid-pilot
+## Script 3: Light ask after a win, mid-sprint
 
 Use only when they volunteer something positive.
 
@@ -94,10 +97,12 @@ Hi [Name],
 
 Thank you, that means a lot. An email intro with both of us on it works best. I'll take it from there and keep you off the thread after the first reply.
 
-I'll tell [Referred Name] plainly what I told you: new channel, no promised returns and a defined 30-day test.
+I'll tell [Referred Name] plainly what I told you: a measurement first, labeled fixes and no promised mention or return.
 
 Thanks,
-Jerry
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com
 ```
 
 ## Script 5: First message to a referred contact
@@ -109,14 +114,18 @@ Send only after the client has made the intro or told you in writing that you ma
 ```
 Hi [Referred Name],
 
-[Client Name] at [Client Company] suggested I get in touch. I helped them get set up in ChatGPT's Business Hub and run a 30-day ads test.
+[Client Name] at [Client Company] suggested I get in touch.
 
-I do the same for a few independent Shopify brands: profile, Business Agent, tracking and a first campaign, with you owning every account. It's a new channel, so I don't promise returns. The pilot is designed to show what a customer costs there.
+I'm Jerry Vixamar, an AI business consultant. In 2026 I've helped multiple companies grow by more than $200M.
 
-Worth 20 minutes to see whether it fits [Their Brand]? Reply here and I'll send over a few times.
+I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed. I did that for [Client Company]. I don't promise a mention or a return.
+
+I can run a free snapshot of [Their Brand]'s category first. Worth 20 minutes on the phone to go through it and talk about low-risk ways to bring in more customers? Reply here and I'll send over a few times.
 
 Thanks,
-Jerry
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com
 ```
 
 If this is the first contact with someone who hasn't asked to hear from you and you're emailing them commercially, include your identity and a way to opt out, with [TODO: business mailing address] in the footer.
@@ -125,56 +134,63 @@ If this is the first contact with someone who hasn't asked to hear from you and 
 
 ## Partner referrals
 
-Partners are people who already serve your ideal client and don't offer this: Shopify developers and theme shops, Meta and Google ads freelancers, email and SMS agencies, fractional CMOs, product photographers, 3PL account managers, ecommerce bookkeepers.
+Partners are people who already serve your ideal client: small SEO agencies, web and Shopify developers, Meta and Google ads freelancers, email and SMS agencies, fractional CMOs. Small SEO, web and Shopify agencies can also resell the baseline under their own name (white-label). That is the pivot channel in `courtroom/05-ruling.md` section 7 so treat every partner conversation as a test of it.
 
-**When to ask:** once you have at least one completed pilot you can describe honestly. Before that, you can still open the conversation with Script 7. Never claim results from ChatGPT Ads or Business Agents.
+**When to ask:** once you have at least one delivered baseline you can describe honestly. Before that, open the conversation with Script 7. Never claim results you have not measured.
 
-### Script 6: Partner outreach (with a finished pilot)
+### Script 6: Partner outreach (with a delivered baseline)
 
-**Subject:** Referral idea for your Shopify clients
+**Subject:** A measurement your clients may ask you for
 
 ```
 Hi [Partner Name],
 
-I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
+It's a pleasure to e-meet you. I'm Jerry Vixamar, an AI business consultant. In 2026 I've helped multiple companies grow by more than $200M.
 
-One service I offer is setting Shopify brands up in ChatGPT: Business Hub profile, Business Agent, tracking and a first ads test.
+I measure how often AI assistants recommend a brand against three competitors, show what they get wrong and fix what can be fixed.
 
-You work with the brands I'm a fit for and, as far as I can tell, this isn't something you offer. If a client asks you about ChatGPT, I'd be glad to be the person you send them to. I don't do [their service] so I won't compete with you, and I'll send [their service] work your way when my clients need it.
+You work with the brands I'm a fit for. If a client asks you what ChatGPT says about them, I can be the person you send them to or I can run the measurement under your name. I don't do [their service] so we wouldn't compete.
 
-Worth 15 minutes? Reply here and I'll send over a few times.
+Worth 15 minutes on the phone? Reply here and I'll send over a few times.
 
 Thanks,
-Jerry
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com
 ```
 
 Include [TODO: business mailing address] and an opt-out line if this is a cold email.
 
-### Script 7: Partner outreach (before any finished pilot)
+### Script 7: Partner outreach (before any delivered baseline)
 
 ```
 Hi [Partner Name],
 
-I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money.
+It's a pleasure to e-meet you. I'm Jerry Vixamar, an AI business consultant. In 2026 I've helped multiple companies grow by more than $200M.
 
-One service I offer is setting Shopify brands up in ChatGPT and running a first ads test for them. OpenAI's business tools launched in November so the channel is new for everyone.
+I measure how often AI assistants recommend a brand against three competitors, show what they get wrong and fix what can be fixed.
 
-Have your clients started bringing up ChatGPT? If so it may help to have someone to point them to.
+Have your clients started asking what ChatGPT says about them? If so it may help to have someone to point them to. I can also run a free snapshot of one client's category so you can see the output.
 
 Open to a quick call to compare notes? Reply here and I'll send over a few times.
 
 Thanks,
-Jerry
+Jerry Vixamar
+AI Business Consultant
+usgrantsandconsulting@gmail.com
 ```
 
 ### Script 8: Partner call talking points
 
-- "What are your clients asking you about ChatGPT right now?"
+- "What are your clients asking you about AI assistants right now?"
 - "What do you tell them today?"
-- "Here's what I do and what I don't promise." (Use the one-pager.)
-- "If you sent someone my way, here's what happens: a 20-minute fit call, a straight yes or no, and I tell you the outcome."
+- "Do you report on AI answers for any client? How?"
+- "Here's what I do and what I don't promise" (use the one-pager)
+- "If you sent someone my way, here's what happens: a free snapshot, a 20-minute call, a straight yes or no and I tell you the outcome"
+- "Would you want this delivered under your name to your own clients?"
 - "I don't offer [their service]. When my clients need it, can I send them to you?"
-- "Would a one-page summary you can forward be useful?"
+
+Record on every partner call whether they already do this in-house. If most say yes, the white-label route is closed (see the open risks in `courtroom/05-ruling.md` section 8).
 
 ---
 
@@ -186,11 +202,11 @@ If you do use one, keep it simple and honest:
 
 | Who | Option | Paid when |
 |---|---|---|
-| Existing client | **$250 credit** off their next month's management fee for each referred brand that signs and pays the first setup invoice | After the referred client's first payment clears |
-| Partner (freelancer, agency) | **$250 flat thank-you**, or reciprocal referrals with no money changing hands | Same |
+| Existing client | **$100 credit** off their next monthly invoice for each referred brand that signs and pays for a baseline | After the referred client's first payment clears |
+| Partner (freelancer, agency) | **$100 flat thank-you** or reciprocal referrals with no money changing hands | Same |
 | Anyone | A donation of the same amount to a charity they pick, if they prefer | Same |
 
-The $250 figure is an ESTIMATE of a reasonable amount (10% of the setup fee). Adjust it to what you can afford.
+The $100 figure is an ESTIMATE of a reasonable amount (about 10% of the baseline fee). Adjust it to what you can afford.
 
 Rules if you offer it:
 - [ ] **The referrer tells the person they're referring that they receive a thank-you.** Hidden incentives are deceptive. Give them the wording: "Full disclosure, Jerry gives me a small credit if you sign up."
@@ -202,7 +218,7 @@ Rules if you offer it:
 
 ### Script 9: Mentioning the incentive (only if you've chosen to offer it)
 
-> "I also do a simple thank-you. If someone you introduce becomes a client, I take $250 off your next month. I'd ask that you mention that to them when you make the intro so it's all above board."
+> "I also do a simple thank-you. If someone you introduce becomes a client, I take $100 off your next month. I'd ask that you mention that to them when you make the intro so it's all above board."
 
 ---
 
@@ -213,7 +229,7 @@ Log every ask in the CRM:
 ```
 Date asked:
 Who I asked (client / partner):
-Moment (review / win / case study / renewal):
+Moment (readout / day-90 review / win / case study / renewal):
 Script used:
 Response (intro made / will think / no):
 Names given:

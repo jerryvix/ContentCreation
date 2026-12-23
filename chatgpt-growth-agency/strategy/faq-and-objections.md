@@ -1,66 +1,75 @@
 # FAQ and Objections
 
-Written in Jerry's voice, first person, for use on calls, in email replies and on the landing page. Each answer is 60 to 120 words.
+Written in Jerry's voice, first person, for use on calls and in email replies. Each answer is 60 to 120 words.
 
-Agency working name: First Answer Studio [TODO: confirm agency name]
-Platform facts trace to `research/openai-chatgpt-ads-verification.md`, read 2026-12-23. Re-check OpenAI's pages before quoting a fact that could have changed. Not legal advice.
+Seller: Jerry Vixamar, AI Business Consultant. Studio working name: First Answer Studio [TODO: confirm agency name]
+Facts trace to `courtroom/05-ruling.md`, checked 2026-12-23. Re-check a source before quoting a number that could have changed. Not legal advice.
+
+Answers 9 and 10 contain prices. Use them on a call or in a proposal. In outreach and on the landing page, offer the phone call and leave the price out.
 
 ---
 
-## 1. Why ChatGPT instead of Meta or Google?
+## 1. Why should we care what AI assistants say?
 
-Not instead of. Alongside. Meta and Google are proven and you should keep what works there. ChatGPT is a small, separate test. OpenAI says it has 1.2 billion weekly users and that shopping activity on it is growing, and since November a brand can claim its profile, publish an agent and run labeled ads there. The minimum is $25 a day in the US, so the test is cheap. I can't tell you it will beat your Meta numbers. Nobody can, because there are no benchmarks for brands your size yet. What I can do is get you your own numbers in 30 days.
+Because your customers are asking them. 1.2 billion people use ChatGPT each week by OpenAI's own count. Pew found that Google users click a result in 8% of visits when an AI summary shows against 15% without one. So a shopper who used to click through to three sites may now read one answer and decide. If that answer leaves you out or gets your return policy wrong you never see the visit you lost. I'd keep every channel that works for you today. This is a measurement of one more place your customers are making decisions.
 
-## 2. Why not set this up ourselves?
+## 2. Ahrefs and Semrush check this free. Why pay you?
 
-You can. OpenAI's tools are free and built for self-serve, and if you have a marketer with two free weeks, that's a fine route. What I add is speed and fewer mistakes. The setup runs across Business Hub, the Shopify app, Ads Manager and Admin Console. There are traps: an agent can publish itself three days after it's marked ready, linking a profile to the wrong ad account is permanent, and a daily budget can bill double on one day. I also test the agent against 30 real customer questions before it speaks for your brand. You're paying for that care and for your time back.
+Run them first. They're free and I'd tell anyone to. Ahrefs gives a quick read with no signup and no competitor view. Semrush gives a score with one competitor and three checks a day. Neither asks the buying questions your customers ask, many times over, against three competitors you choose. Neither tells you which facts about you are wrong or hands you a fix list. That gap is what I sell. If a free scan answers your question you don't need me. I also watch those tools closely, since the day one of them does all of this my baseline has no reason to exist.
 
-## 3. How much ad spend is required?
+## 3. Can you guarantee we show up?
 
-I recommend at least $750 a month for the test. You pay that straight to OpenAI from your own card. I never touch it. The US minimum is $25 a day per campaign, with no upfront commitment. One thing to know: OpenAI treats the daily budget as a weekly average, so a single day can bill up to twice your daily amount, though a week never goes over seven times it. At $25 a day that means at most $175 in a week. If the first weeks show promise, we talk about raising it. If they don't, you've kept the test small.
+No. I can't guarantee a mention, a recommendation, a ranking or a position in any assistant and I'd be careful with anyone who does. The assistants decide their own answers and those answers change from one run to the next. I also can't prove that one fix caused one change. A survey of the research found no technique with a lasting, cross-platform causal effect. What I guarantee is the work: the measurement with run counts, the list of errors, ten fixes marked by the evidence behind each and two honest re-measures. If nothing moves by day 90 I'll write that down and tell you to stop.
 
-## 4. What results should we expect?
+## 4. So does any of this work?
 
-I don't know yet, and I'd be making it up if I gave you a number. The ads product is in beta and OpenAI says there are no performance benchmarks. The results it has published come from very large advertisers and aren't a guide for a brand your size. What you should expect from me: a clean setup, a tested agent, working tracking, a live campaign and a weekly report with real numbers, good or bad. Before launch we agree what CPA would make you keep spending. At day 30 we compare the data to that and decide together: continue, change or stop.
+Part of it is proven and part is a bet. Measuring works. How often a brand appears across many runs is steadier than where it sits in one answer so a rate with a run count is a fair number to track. Fixing wrong facts is worth doing on its own: a review site quoting your old trial length costs you sales whether or not an AI repeats it. What is unproven is that any technique reliably raises how often you're recommended. That's why every fix carries a label: tested, plausible or skip. Schema markup and llms.txt go in the skip pile because the tests I've seen reported found no effect.
 
-## 5. Does claiming a profile improve organic recommendations?
+## 5. What do we get and when?
 
-No promise there, and OpenAI is direct about it. Their help page says claiming a business doesn't guarantee increased visibility or give you control over ChatGPT's independent recommendations. Connecting a product feed doesn't guarantee your products get recommended. Ads don't influence the answers either. What claiming does give you: accurate business details, pricing and availability that ChatGPT may use when it answers, an agent you control, and aggregated insights on mentions and clicks. I think being accurate and present is worth doing. I won't sell it as a way to get recommended, and I'd be careful with anyone who does.
+Day 10: the baseline. How often you appear on three assistants with the run count shown, three competitors beside you, the sources the answers cite, the facts they get wrong and ten fixes. If you go on to the sprint, day 30 brings a dated log of every fix made and every correction requested. Around day 60 you get the re-measure from day 45 on the same questions with a note on which changes could be noise. Day 90 brings the second re-measure and a written view on what moved and whether to continue. With your approval that becomes a case study, good or bad.
 
-## 6. Who owns the account and data?
+## 6. Will this bring in more customers?
 
-You do. All of it. The ad account, the business profile, the product feed, the pixel data and the payment method sit under your business. I get in the way OpenAI intends: you add my email as a member on your Business Hub profile, and your admin shares the ad account with my organization and picks my role. You can remove me in a minute. I never ask for a password and I never put your ad spend on my card. One step only you can do is identity verification. If we stop working together, you keep everything I built, including the agent, the campaign and the documents.
+That's the goal and I can't promise it. Here's the honest size of things. AI assistants send about 0.6% of site visits on the Ahrefs benchmark against roughly 27% for search. It's small and growing. Adobe reported that AI visits to US retail sites converted 90% better than other visits in September 2026 and that same measure was 9% worse a year earlier so it can swing. I'd treat the sprint as a way to make sure the answers about you are accurate and to see whether your share of them rises. We track AI-referred sessions and orders in your own analytics so you can judge it on your numbers.
 
-## 7. What happens after 30 days?
+## 7. Who owns the accounts and data?
 
-We have a review call. I bring one page: what we spent, what it produced, what we learned, and my honest recommendation to continue, change or stop. If you continue, it's month-to-month at $1,000 with 14 days notice to cancel. No long contract. If the spend is still small, I'll suggest a lighter plan, because paying $1,000 to manage $750 of ads only makes sense for the test month. If you stop, you keep the profile, agent, tracking and campaign, and I hand over notes so you or another agency can run it. I'll also ask if I can write up the case study.
+You do. Your site, your Business Hub profile, your product feed and your analytics stay under your business. I work through the invitations and roles each platform provides and you can remove me in a minute. I never ask for a password. Corrections to your own pages go to your team as marked-up edits or I make them with the access you grant. Requests to third-party sites go out in your brand's name only with your approval of the wording. If we stop working together you keep the baseline, the run logs, the change log and every document.
 
-## 8. Why are you qualified if this channel is new?
+## 8. Why are you qualified?
 
-Fair question. I'm an AI business consultant and I help businesses use AI to run leaner and make more money. This channel is new for everyone because OpenAI's business tools only launched in November. I've read OpenAI's documentation and policies line by line and I've built a written process with a checklist for every step that you can see before you pay. I also wrote an audit of your brand before asking for a call. I guarantee the deliverables and I don't guarantee sales.
+Fair question. I'm an AI business consultant and in 2026 I've helped multiple companies grow by more than $200M. This specific service is new and I have no case study for it yet. What I can show you is the method in full before you pay: the question set, the run log, how I count and how I label each fix. I've also run your category already, which is where your snapshot came from. The baseline is a fixed price with half due at the start and your day-90 result gets written up whether it flatters me or not.
 
-## 9. What if our category is not eligible?
+## 9. What does it cost?
 
-I check before we start. OpenAI's ad policy disallows some categories outright, like alcohol, vape, THC, adult products and gambling, and restricts others, like supplements that make health claims. If you're in one of those, I'll tell you on the first call and we won't proceed. The harder part is that OpenAI reviews Business Agents case by case and publishes no list of eligible categories, so I can't guarantee approval for anyone. If OpenAI declines your profile, agent or ad account during setup, work stops and you don't pay the second half of the setup fee or any management fee. You keep the audit and everything written so far.
+The snapshot is free. The AI Visibility Baseline is $950, half at signing and half on delivery and it takes ten working days. If you start the 90-day sprint within 30 days of delivery the $950 is credited against it. The sprint is $1,500 a month for three months and it's month-to-month so you can stop with 14 days notice. After day 90 you can continue at $1,500 or drop to a light plan at $500 a month, which is a monthly re-measure, a change log and one fix. There's no ad spend in any of that and I hold none of your money.
 
-## 10. $2,500 plus $1,000 a month feels expensive.
+## 10. $1,500 a month feels like a lot for something unproven.
 
-I get it, so here's how I got there. A profile setup, an agent build and a channel audit bought from separate vendors list at roughly $2,100 to $2,500 combined, with no tracking, no campaign and nobody tying them together. Ads management alone starts around $800 to $1,500 a month elsewhere. So I'm in the normal range, for a bundle. I can't cut the price without cutting something, but I can help two ways. I can spread the setup over three payments. Or we drop the ads and do setup-only, meaning profile, feed and agent, for $1,500. Which is closer to what you need?
+It's a fair worry. Most companies paying for this work spend under $2,000 a month and published starter retainers at agencies run near $2,950 so I'm at the low end of what's asked. Two things lower the risk. You buy the baseline first for $950 and decide on the sprint only after you've seen what's wrong. The sprint itself is month-to-month. If the day-45 re-measure shows nothing and the fixes are done, stopping is the right call and I'll say so. If the full sprint is too much, the light plan keeps the measurement going at $500 a month.
 
-## 11. We already have an agency.
+## 11. We already have an SEO agency.
 
-Good, keep them. I'm not trying to replace anyone running your Meta or Google. Two questions worth asking them: have they built and tested a Business Agent, and have they connected the OpenAI Pixel on a Shopify store? If yes to both, you probably don't need me. If not, I can do the setup and the 30-day test, then hand them a working account with notes, or keep running this one channel beside them. Since you own the ad account, sharing access with both of us takes a few minutes. I'm happy to get on a call with them so nothing overlaps.
+Good, keep them. Much of what helps here is work a good SEO team already does. Ask them one thing: your appearance rate on 30 buying questions across three assistants, with the run count, against three competitors. If they have it you don't need me. If they don't, I can run the baseline and hand them the fix list or work beside them on the corrections that sit outside their scope, like stale facts on third-party sites. I'd also get on a call with them so nothing overlaps.
 
-## 12. Just send me some info.
+## 12. What about ads in ChatGPT?
 
-Sure. I'll send two things: a one-page summary of the pilot with the price on it, and the short audit I did of how your brand shows up in ChatGPT today. The audit is yours to keep whether we talk again or not. So I send the right detail, what's the main thing you'd want answered: the cost, the process, or whether your category is a fit? If it looks useful after you've read it, the next step is a 20-minute call. Reply and I'll send over a few times. If it isn't for you, tell me and I won't follow up again.
+I run a ChatGPT ads test as an add-on for existing clients who can fund at least $3,000 a month in media. I don't lead with it and here's why. The best dataset I've found shows a paid ChatGPT visit earning $0.89 against $2.45 for a paid Google search visit and most advertisers running both recorded no paid ChatGPT sale. Agencies that sell these ads advise $5,000 a month or more. Ads also reach Free and Go plan users only. So I'd measure first. If the baseline shows you're missing from answers where a paid placement could help, we can talk about a test with a real budget.
+
+## 13. Just send me some info.
+
+Sure. I'll send two things: your line from the category snapshot and a one-page summary of how the work runs. The snapshot is yours to keep whether we talk again or not. So I send the right detail, what's the main thing you'd want answered: how the measuring works, what gets fixed or whether your category is a fit? If it looks useful after you've read it, the next step is a 20-minute call. Reply and I'll send over a few times. If it isn't for you, tell me and I won't follow up again.
 
 ---
 
 ## Usage notes for Jerry
 
-- Answer 12 assumes an audit exists for that prospect. If one does not, change "the short audit I did" to "a short audit I can put together" and deliver it within two days.
-- Answer 7's 14-day notice and Answer 9's stop-work terms must match the signed agreement. See `offer-and-pricing.md` section 4.
-- Answer 3: recalculate the weekly figure if the client's daily budget is not $25.
-- Answer 1: the 1.2 billion figure and the shopping growth claim are OpenAI's own statements. Attribute them to OpenAI every time.
-- If a prospect asks about the $500 ad credit: "OpenAI's ads page has advertised a $500 credit for new advertisers who spend $500. Check their page for current terms and dates. I don't plan the test around it."
+- Answer 13 assumes a snapshot exists for that prospect's category. If it does not, say "a snapshot I can put together" and deliver it within two days
+- Answers 9 and 10 must match `offer-and-pricing.md` and the signed agreement
+- Answer 1: attribute the 1.2 billion figure to OpenAI and the click figures to Pew every time. Sources: https://openai.com/index/introducing-businesses-chatgpt/ and https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+- Answer 2: re-check both free tools before each sales week. Sources: https://ahrefs.com/free-ai-visibility and https://www.semrush.com/free-tools/ai-search-visibility-checker/
+- Answer 3: the research survey is a single-author preprint, https://www.alphaxiv.org/abs/2607.14035.md
+- Answer 6: sources are https://ahrefs.com/benchmarks/ai-vs-search and the Adobe figures as reported at https://www.retailtouchpoints.com/news/adobe-ai-traffic-driving-higher-revenue-per-visit-for-retailers-this-holiday-season/621887/
+- Answer 12: the $0.89 and $2.45 figures come from a preprint covering 102 advertisers, https://ecommerceresearch.org/chatgpt-ads. The "no paid sale" count is 73 of 87 and is REPORTED from a trade write-up
+- On every call, note whether the prospect asked about ads, about organic visibility or about both

@@ -1,115 +1,98 @@
-# Founding ChatGPT Growth Pilot
+# How often do AI assistants recommend your brand?
 
-**First Answer Studio** [TODO: confirm agency name]
-Independent setup and management for Shopify brands that want to test ChatGPT as a customer channel.
+**Jerry Vixamar, AI Business Consultant**
+First Answer Studio [TODO: confirm agency name]
 
-*Not affiliated with, endorsed by or certified by OpenAI, Shopify or HubSpot.*
+> I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed.
+
+*Independent. Not affiliated with, endorsed by or certified by OpenAI, Google or any AI company.*
 
 ---
 
-## What it is
+## Why this matters now
 
-A done-with-you setup plus a 30-day paid test. We get your brand claimed in ChatGPT's Business Hub, build and test your Business Agent, wire up conversion tracking and launch your first ChatGPT Ads campaign. Then we run it for 30 days and report what happened in plain numbers.
+- 1.2 billion people use ChatGPT each week (OpenAI, November 10 2026, https://openai.com/index/introducing-businesses-chatgpt/)
+- Google users click a result in 8% of visits when an AI summary shows against 15% without one (Pew Research Center, July 2025, https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
+- Brands that paid for Google ads to be found now also need to be the answer inside AI assistants
 
-You own everything: the ad account, the business profile, the data and the payment method. We work through official invitations and roles. We never ask for a password.
+The aim is more customers and more revenue. The first step is knowing where you stand.
 
 ## Who it's for
 
-- Independent US brands on Shopify
-- Typical order value of $75 or more
-- Room to test at least $750 a month in ad spend
-- An existing catalog with reviews
-- Already paying for growth (Meta or Google ads, affiliates, email or SMS)
+- Independent US brands with a team of ten or more
 - Products people research and ask questions about before buying
-- A founder or growth lead who can say yes
+- At least three competitors a shopper would compare you with
+- Already paying to measure your marketing
+- A founder or marketing lead who can say yes
 
-Not a fit right now: local-only businesses, marketplaces, low-order-value products, and categories OpenAI's ad policy disallows or restricts (alcohol, tobacco and vape, THC, adult, gambling, political, supplements with health claims).
+Not a fit right now: local-only businesses, marketplace-only sellers, impulse products and anyone who needs a guaranteed mention, ranking or return.
 
-## The 7-step system
+## How it works
 
 | # | Step | What you get |
 |---|---|---|
-| 1 | Audit | ChatGPT visibility and competitor audit for your category |
-| 2 | Claim | Business Hub claim and profile optimization |
-| 3 | Catalog | Product-feed review with cleanup recommendations |
-| 4 | Agent | Business Agent knowledge base, brand voice, guardrails and escalation rules, checked against a 30-question acceptance test |
-| 5 | Tracking | OpenAI Pixel and conversion-event setup or QA |
-| 6 | Launch | First ChatGPT Ads campaign: structure, ad copy, context hints and destination, plus a launch QA checklist |
-| 7 | Optimize and report | Weekly optimization, new tests, monthly report and next-test plan |
+| 1 | Free snapshot | Your line from a run of your category: 10 buying questions, 5 runs each, 2 assistants |
+| 2 | AI Visibility Baseline | 30 to 40 buying questions, 5 runs each, 3 assistants, 3 competitors you name. Delivered in 10 working days |
+| 3 | 90-day Visibility Sprint | The fixes, made month by month, with a re-measure at day 45 and day 90 |
+| 4 | After day 90 | Continue, drop to a light monthly measurement or stop |
 
-Step 6 note: the ad destination is a Sponsored Agent where your ad account is eligible. OpenAI limits Sponsored Agents to eligible ad accounts, so if yours is not, the campaign points to your website.
+## What the baseline contains
 
-## What's included
+- How often your brand is named on each assistant, with the run count shown
+- The same measure for three competitors
+- The sources the answers cite
+- Every wrong or stale fact about your brand
+- A check that AI crawlers can reach your site and that your business profile is accurate
+- Ten fixes marked "tested", "plausible" or "skip, no evidence"
 
-**Setup (one-time):**
-- ChatGPT visibility and competitor audit
-- Business Hub claim and profile optimization
-- Product-feed review and cleanup recommendations
-- Business Agent knowledge base, brand voice, guardrails and escalation rules
-- 30-question agent acceptance test
-- OpenAI Pixel and conversion-event setup or QA
-- First campaign structure, ad copy, context hints and destination
-- Reporting template
-- Launch QA checklist
+## What the sprint contains
 
-**Monthly management:**
-- Weekly campaign and agent optimization
-- New ad and context-hint tests
-- Agent quality review using the aggregate data OpenAI provides (OpenAI does not share chat transcripts)
-- Feed and profile updates
-- Monthly report and next-test plan
-- Case-study and referral review at the end of the pilot
+Each month:
 
-## Timeline
+- Corrections to your own pages where facts conflict or are missing
+- Business profile and product feed fixes
+- Requests to third-party sites to correct stale facts
+- Two expert-comment or review placements pitched
+- One comparison or FAQ page briefed
+- A dated change log of every fix and every request
 
-| When | What happens |
+## What you see and when
+
+| When | What you see |
 |---|---|
-| Day 0 | Kickoff, access invitations sent by you, 50% of setup paid |
-| Days 1 to 14 | Setup (target, depends on OpenAI review times and your identity verification) |
-| Launch-ready | You approve the agent and campaign, remaining 50% of setup paid |
-| Days 1 to 30 after launch | Paid pilot with weekly updates |
-| Day 30 | Pilot review: results, learnings and a continue, change or stop decision |
-| After | Month-to-month |
+| Day 10 | The baseline with three competitors beside you, cited sources, factual errors and the fix list |
+| Sprint day 30 | The change log and starting values for the measures we track |
+| Sprint day 60 | The day-45 re-measure on the same questions, with a note on which changes could be noise |
+| Sprint day 90 | The second re-measure and a written view on what moved and whether to continue |
 
-## Price
+## What I promise
 
-| Item | Amount | Paid to |
-|---|---|---|
-| Setup | $2,500 one-time (50% to start, 50% at launch-ready) | First Answer Studio |
-| Management | $1,000 a month | First Answer Studio |
-| Ad spend | Recommended minimum test budget of $750 a month | OpenAI, directly from your card |
+- Every deliverable above, completed and handed over
+- Run counts beside every number
+- A label on every fix that says how much evidence is behind it
+- Your real numbers, including the bad ones
 
-The US minimum is $25 a day per campaign. OpenAI treats that as a weekly average so a single day can bill up to twice the daily budget.
+## What I don't promise
 
-Three founding spots. That is the capacity of one operator and nothing more.
+- Any mention, recommendation, citation, ranking or position in any assistant
+- Any traffic, revenue or return
+- That a given fix caused a given change
+- Schema markup or llms.txt as ways to get recommended
+- Fake reviews, undisclosed paid posts or self-ranking "best of" pages
+- Approval by OpenAI of any profile, feed or ad
 
-## What we promise
-
-- Every deliverable listed above, completed and handed over
-- Launch readiness: profile, agent, tracking and campaign checked against a written QA list before anything goes live
-- Transparent reporting with your real numbers, including the bad ones
-- A defined test plan with a clear decision at day 30
-
-## What we don't promise
-
-- Revenue, ROAS or a number of sales
-- That ChatGPT will recommend, rank or mention your brand in its answers
-- Approval by OpenAI for a profile, an agent or a Sponsored Agent (OpenAI reviews each case)
-
-OpenAI says this plainly and so do we: claiming a business does not guarantee more visibility and ads do not influence ChatGPT's own answers. This is a new channel in beta with no public benchmarks for small brands. The pilot exists to find out what it does for you at a small, controlled cost.
-
-This is a founding offer with three spots. One operator does the work personally and three is the capacity.
+You own your site, profile, accounts and data. I work through official invitations and roles. I never ask for a password.
 
 ## Next step
 
-Book a 20-minute fit call. If it's not a fit we'll say so on the call.
+A 20-minute phone call to go through your snapshot and talk about low-risk ways to bring in more customers. If it's not a fit I'll say so on the call.
 
 - Book: [TODO: calendar booking link]
 - Email: usgrantsandconsulting@gmail.com
 - More detail: [TODO: landing page URL]
 
-Jerry Vixamar, AI Business Consultant. I help businesses use AI to run leaner and make more money.
+Jerry Vixamar, AI Business Consultant. In 2026 I've helped multiple companies grow by more than $200M.
 
 ---
 
-*Platform facts above come from OpenAI's public pages as read on 2026-12-23 and can change. Sources are listed in `research/openai-chatgpt-ads-verification.md`.*
+*Figures above come from the linked sources as read on 2026-12-23 and can change. This page carries no price on purpose. Scope and cost are covered on the call.*

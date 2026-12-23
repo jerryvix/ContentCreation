@@ -6,7 +6,7 @@ Four files make up the site. No build step, no dependencies, no external fonts o
 |---|---|
 | `index.html` | The whole page |
 | `styles.css` | Styling (system fonts only) |
-| `script.js` | Mobile menu toggle and the audit form's email handoff. The page works without it. |
+| `script.js` | Mobile menu toggle and the snapshot form's email handoff. The page works without it. |
 | `og-image.png` | 1200 x 630 preview image for link shares (Slack, LinkedIn, iMessage, X) |
 
 `DEPLOY.md` is this file. It does not need to be public, but nothing in it is sensitive.
@@ -22,9 +22,9 @@ Every placeholder is in `index.html`. Nothing to change in `styles.css` or `scri
 | Placeholder | Replace with | Where it appears | Count |
 |---|---|---|---|
 | `[TODO: founder email]` | Your sending address, for example `jerry@yourdomain.com` | Form `action`, form `data-mailto`, "Or email ... directly" link (href and text), "email me" link in the founder section, footer link (href and text) | 7 |
-| `[TODO: calendar booking link]` | Full booking URL including `https://` (Calendly, Cal.com, Google Calendar appointment page) | "Book a 20-minute fit call" button in Pricing, same button in the audit section, "Book a call" in the footer | 3 |
+| `[TODO: calendar booking link]` | Full booking URL including `https://` (Calendly, Cal.com, Google Calendar appointment page) | "Book a 20-minute call" button in the hero, in How to start and in the snapshot section, "Book a call" in the footer | 4 |
 | `[TODO: landing page URL]` | The final public URL, with `https://` and **no trailing slash**, for example `https://firstanswerstudio.com` | `canonical`, `og:url`, `og:image`, `twitter:image` in the `<head>` | 4 |
-| `First Answer Studio` ([TODO: confirm agency name]) | Keep it, or replace with your final name | Title, meta tags, header, pricing cards, FAQ, footer | 12 |
+| `First Answer Studio` ([TODO: confirm agency name]) | Keep it, or replace with your final name | Title, meta tags, header, footer | 12 |
 
 The comment block at the top of `index.html` also lists these placeholders (one more mention of each). The commands below replace those too, which is harmless.
 
@@ -73,7 +73,7 @@ Find and replace `First Answer Studio` across `index.html`. Then also:
 
 1. Double-click `index.html` to open it in a browser.
 2. Click every nav link and both "Book a 20-minute fit call" buttons. They should open your booking page.
-3. Fill in the form and press "Request my audit". Your email app should open with a pre-filled message addressed to you. Send it to yourself once.
+3. Fill in the form and press "Request my snapshot". Your email app should open with a pre-filled message addressed to you. Send it to yourself once.
 4. Narrow the browser window to phone width and check the Menu button opens and closes.
 
 ---
@@ -117,17 +117,17 @@ This project already lives in a Git repository, but the page sits in a subfolder
 
 - [ ] If the final URL differs from what you put in Step 1, update the four `[TODO: landing page URL]` spots and redeploy.
 - [ ] Open the live URL on your phone. Tap the menu, a FAQ item, the booking button and the form.
-- [ ] Send yourself one real audit request through the form.
+- [ ] Send yourself one real snapshot request through the form.
 - [ ] Paste the URL into a Slack or iMessage draft to confirm the preview card (title, description, image) shows. LinkedIn's Post Inspector can refresh a cached preview.
 - [ ] Put the URL wherever `[TODO: landing page URL]` appears in the rest of the project (one-pager, outreach templates, email signature).
 - [ ] Re-read the page's platform facts against OpenAI's public pages before any big send. They were read on December 23, 2026 and the products are in beta. The date is stated in two places on the page (the "What OpenAI actually launched" intro and the footer). Update both if you re-verify.
-- [ ] Re-check the $500 ad credit line in the Pricing section on or after December 31, 2026. OpenAI's banner says the offer ends that day. If it is gone, delete that one `<li>` in `.price-notes`. The same sentence does not appear anywhere else on the page.
+- [ ] Re-open the three source links in the "Why now" section (OpenAI, Pew, Ahrefs) and confirm each figure still matches the page.
 
 ---
 
 ## About the form (read once)
 
-**Default: `mailto:`.** Pressing "Request my audit" opens the visitor's own email app with a message addressed to you and their answers filled in. It needs no server or account and cannot break. The trade-offs: the visitor must press send in their email app, and it does nothing for someone on a device with no email app configured. The page tells them this and shows your address as a fallback.
+**Default: `mailto:`.** Pressing "Request my snapshot" opens the visitor's own email app with a message addressed to you and their answers filled in. It needs no server or account and cannot break. The trade-offs: the visitor must press send in their email app, and it does nothing for someone on a device with no email app configured. The page tells them this and shows your address as a fallback.
 
 **Upgrade when you have traffic:** switch to a form backend (Formspree, Basin, Getform or Netlify Forms) so submissions arrive without the extra step. The exact replacement `<form>` tag is in the comment above the form in `index.html`. `script.js` detects the change by itself and steps aside. Free tiers and limits vary by provider, so check their current pricing pages. Creating that account is your step.
 

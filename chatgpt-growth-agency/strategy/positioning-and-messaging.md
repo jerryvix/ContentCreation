@@ -1,220 +1,217 @@
 # Positioning and Messaging
 
-Last updated: 2026-12-23. Platform facts trace to `research/openai-chatgpt-ads-verification.md` (sections 12 and 13 are the source for the approved and prohibited claims below).
+Last updated: 2026-12-23. The reasoning is in `courtroom/05-ruling.md`. Prices live in `offer-and-pricing.md` and are never stated in outreach or marketing copy.
 
-Labels: **VERIFIED**, **ESTIMATE**, **HYPOTHESIS**, **[TODO]**.
+Labels: **VERIFIED**, **REPORTED**, **ESTIMATE**, **[TODO]**. Same meanings as in the ruling.
 
 ---
 
-## 1. Agency name options
+## 1. Who is selling
 
-| # | Name | Why it works | Watch out for |
-|---|---|---|---|
-| 1 | **First Answer Studio** (working pick) | Says what the customer experiences: the first answer about your brand should be a good one. "Studio" signals small and hands-on | Could be read as promising to be the first answer. Never use it that way in copy |
-| 2 | Below the Answer | Literal and honest: ads appear below ChatGPT's response (VERIFIED). Memorable | Ties the name to one ad placement that could change |
-| 3 | Answer Shelf | Retail metaphor for a new kind of shelf space | Less obvious. Needs a tagline |
-| 4 | Catalog & Context | Names the two things the work runs on: product feed and context hints | Sounds technical |
-| 5 | Second Channel Studio | Speaks to the buyer's real motive: a channel besides Meta | Not specific to ChatGPT. Easier to extend later |
+**Jerry Vixamar, AI Business Consultant.** Messages go out from usgrantsandconsulting@gmail.com.
 
-**Working pick: First Answer Studio.** [TODO: confirm agency name]
+Credibility line, used wherever Jerry introduces himself: "In 2026 I've helped multiple companies grow by more than $200M." This is Jerry's own claim. Use it as written and add no client names or detail to it.
 
-Before using any name publicly:
+Studio working name: First Answer Studio [TODO: confirm agency name]. The name now sits close to the service and the old caution matters more: never pair it with a line that implies a brand will be the first or top answer. If that risk feels too high, trade under Jerry's own name.
 
-- [ ] [TODO: check domain availability for the chosen name]. Do not buy until the name is confirmed.
-- [ ] [TODO: search the USPTO trademark database and do a plain web search for existing businesses with the same or a similar name in marketing services]
-- [ ] Do not put "ChatGPT", "GPT" or "OpenAI" in the agency name, domain, logo or social handles. OpenAI's ad policy bars using its name or logo to imply endorsement or certification (VERIFIED). Naming the platform in a description of the service is fine. Naming the business after it is not.
-- [ ] Not legal advice. Have a qualified attorney review before relying on a name commercially.
+Before using any studio name publicly:
 
-Tagline rule: never pair the name with a line that implies ranking. Safe: "ChatGPT setup and ads for independent Shopify brands." Unsafe: anything about being the first or top answer.
+- [ ] [TODO: check domain availability for the chosen name]
+- [ ] [TODO: search the USPTO trademark database and the web for businesses with the same or a similar name in marketing services]
+- [ ] Keep "ChatGPT", "GPT", "OpenAI", "Gemini" and other platform names out of the business name, domain, logo and social handles
+- [ ] Not legal advice. Have a qualified attorney review before relying on a name commercially
 
-## 2. One-sentence positioning
+## 2. Positioning line
 
-> First Answer Studio sets up independent US Shopify brands in ChatGPT (profile, product feed, Business Agent, tracking and first ad campaign) in 14 days, then runs a 30-day paid test so the brand gets its own numbers on a channel nobody has benchmarks for yet.
+Use verbatim wherever a positioning statement appears:
+
+> I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed.
 
 Short version for a bio or email signature:
 
-> ChatGPT setup and ads for independent Shopify brands. Client-owned accounts. No guarantees I can't keep.
+> Jerry Vixamar, AI Business Consultant. I measure how often AI assistants recommend your brand and fix what can be fixed.
 
-## 3. 30-second explanation
+Words to keep out of prospect-facing copy: GEO, AEO, "AI SEO", "generative engine". Buzzword-heavy pitches are buyers' top red flag (36%) and 81% of buyers call this work SEO (VERIFIED on the trade page, vendor survey of 343 marketers, https://ppc.land/marketers-still-call-it-seo-as-81-reject-geo-pitch-fractl-finds/). Say "AI assistants", "ChatGPT" or "AI answers".
+
+## 3. The story to tell
+
+Three beats. Each fact carries its source.
+
+1. **People now ask AI assistants what to buy.** 1.2 billion people use ChatGPT each week (OpenAI, November 10 2026, https://openai.com/index/introducing-businesses-chatgpt/)
+2. **Fewer of them click through from Google.** Google users click a result in 8% of visits when an AI summary shows against 15% without one (Pew Research Center, July 2025, https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
+3. **So the job has changed.** Brands that paid for Google ads to be found now also need to be the answer inside AI assistants. The first step is to measure where the brand stands today
+
+Attribute both numbers every time. The first is OpenAI's own figure. The second covers Google's AI summaries and says nothing about ChatGPT.
+
+Outcome framing: the goal is more customers and more revenue. Never attach a guarantee to it. No guaranteed mention, ranking, traffic, sale or return.
+
+## 4. 30-second explanation
 
 Copy and say:
 
-> OpenAI opened ChatGPT to businesses in November. A brand can now claim its profile, connect its catalog, publish an agent that answers customer questions, and run labeled ads. Most Shopify brands haven't touched it because it's four different tools and nobody knows what works yet. I do the whole setup in about two weeks, test the agent before it speaks for your brand, and run a small ad test for 30 days. You own every account. At the end you have real numbers and a clear call on whether to keep going.
+> More shoppers ask an AI assistant what to buy before they ever search. 1.2 billion people use ChatGPT each week by OpenAI's count. Most brands have no idea what those assistants say about them. I measure it. I ask the buying questions your customers ask, many times over, on three assistants. You see how often you come up against three competitors, which sources the answers lean on and what they get wrong about you. Then I fix what can be fixed and measure again.
 
-## 4. Elevator pitch (about 60 seconds)
+## 5. Elevator pitch (about 60 seconds)
 
-> I'm Jerry Vixamar, an AI business consultant. I help businesses use AI to run leaner and make more money. My newest service gets independent Shopify brands set up and tested on ChatGPT.
+> I'm Jerry Vixamar, an AI business consultant. In 2026 I've helped multiple companies grow by more than $200M.
 >
-> Here's the situation. OpenAI launched Businesses in ChatGPT in beta on November 10. Eligible brands can claim a profile, connect a product feed, and publish a Business Agent that answers shopper questions. Ads start at $25 a day in the US. It's early, it's in beta, and OpenAI itself says there are no benchmarks.
+> Here's what I do for consumer brands. I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed.
 >
-> So I built a pilot. Fourteen days to set up the profile, feed, agent, tracking and first campaign. Thirty days of managed testing. $2,500 setup, $1,000 a month, and you pay OpenAI directly for ads, about $750 minimum for the test. You own the accounts and the data. I can't promise sales and I won't promise ChatGPT will recommend you. What I promise is a clean setup, a tested agent, honest reporting and a clear decision at day 30.
+> The reason is simple. 1.2 billion people use ChatGPT each week, by OpenAI's own number. Pew found that Google users click a result in 8% of visits when an AI summary shows against 15% without one. Brands that paid for Google ads to be found now also need to be the answer inside AI assistants.
 >
-> I'm taking three founding clients because I do the work myself and three is what one person can do well.
+> It starts with a free snapshot of your category. If that's useful there is a paid baseline that takes ten working days and then a 90-day sprint where I make the fixes and re-measure twice. I can't promise an assistant will mention you and I won't. What I promise is a measurement you can trust, a list of fixes marked by how much evidence is behind each one and an honest read at day 90.
 
-## 5. Narrative: problem, mechanism, outcome, proof
+On a call, give the prices when asked. In writing to a prospect, offer the call.
+
+## 6. Narrative: problem, mechanism, outcome, proof
 
 ### Problem
 
-- Shoppers ask ChatGPT what to buy. OpenAI cites 1.2 billion weekly users and says US product-search activity rose 52% in the 2025 holiday season (VERIFIED, OpenAI's own data).
-- Since November, a brand can manage how it is represented there. Most independent brands have not (HYPOTHESIS, checked brand by brand in the audit).
-- The setup is spread across Business Hub, the Shopify app, Ads Manager and Admin Console, with traps a first-timer will not know about: an agent that can auto-publish three days after it is "ready", an identity check only the owner can do, a profile link that is permanent, and a daily budget that can bill double on a single day (all VERIFIED).
-- Nobody has benchmarks for small brands. Founders cannot tell if this is worth their time, so they do nothing.
+- Shoppers ask assistants what to buy and the brand has no view of the answers
+- Answers change from run to run. One check tells a founder almost nothing. The chance of getting the same list of brands twice was under 1 in 100 in one study (VERIFIED on the trade page, co-author sells tracking, https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/566242)
+- Assistants repeat stale facts from third-party pages. The Turmerry audit found a review site showing a 120-night trial against the brand's own 365 (`audits/turmerry.md`)
+- Brands' own pages disagree with each other. The Oliver Gal FAQ gives two free-shipping rules (`audits/oliver-gal.md`)
+- Free checkers give a single score. They do not run buying questions many times against named competitors and they do not produce a fix list (VERIFIED, https://ahrefs.com/free-ai-visibility and https://www.semrush.com/free-tools/ai-search-visibility-checker/)
 
 ### Mechanism
 
-One system, seven steps, one accountable person:
-
-1. **Audit** how the brand and its competitors show up today.
-2. **Claim** and optimize the Business Hub profile.
-3. **Catalog:** review the product feed and list fixes.
-4. **Agent:** write the knowledge base, voice, guardrails and escalation rules, then pass a 30-question acceptance test before it goes live.
-5. **Tracking:** connect and QA the OpenAI Pixel and conversion events.
-6. **Launch** the first campaign with ad copy and context hints, pointing to a Sponsored Agent where the account is eligible and to the website where it is not.
-7. **Optimize and report** weekly for 30 days.
-
-Why it is a system and not a task list: the agent is the ad destination, the feed powers both product ads and agent answers, and tracking decides whether the test teaches you anything. Do one badly and the others cannot be read.
+1. **Measure.** 30 to 40 buying questions, 5 runs each, 3 assistants, 3 named competitors
+2. **Trace.** Log the sources the answers cite and every wrong or stale fact about the brand
+3. **Rank the fixes.** Ten fixes marked "tested", "plausible" or "skip, no evidence"
+4. **Fix.** Correct the brand's own pages, profile and feed. Ask third-party sites to correct stale facts. Pitch expert comments and reviews. Brief one comparison or FAQ page a month
+5. **Re-measure.** Same question set at day 45 and day 90, with a plain statement of which changes could be noise
 
 ### Outcome
 
-What the client has at day 30 (all controllable, none of it a performance promise):
+What the client has at day 90 (all deliverables, none of it a performance promise):
 
-- A claimed, accurate profile they own
-- A reviewed feed with a fix list
-- A published agent that passed a written test
-- Working conversion tracking
-- A live campaign with 30 days of their own data: impressions, clicks, CTR, CPC, conversions, CPA
-- A one-page decision: continue, change or stop, and why
+- A baseline and two re-measures on the same question set
+- A dated change log of every fix made and every correction requested
+- Four measures against their starting values: appearance rate, Business Hub mentions and clicks plus Bing AI citations, AI-referred sessions and orders in the client's own analytics, branded search volume
+- A written view on what moved, what did not and whether the work is worth continuing
 
 ### Proof (honest version)
 
-OpenAI's business tools launched in November so the channel is new for everyone. Never claim results from ChatGPT Ads or Business Agents and never invent client names, numbers or testimonials. What I can show:
+There are no client results yet. Never invent client names, numbers or testimonials. What can be shown today:
 
 | Proof type | What it is | Where it lives |
 |---|---|---|
-| Transparent process | Every checklist, the acceptance test and the report template shown before they pay | `fulfillment/` and `sales/` |
-| Public audit | A specific audit of the prospect's own brand, done before the call, using public information only | `audits/` |
-| Verified platform facts | Every platform claim traced to an OpenAI page with an access date | `research/openai-chatgpt-ads-verification.md` |
-| Risk said out loud | Eligibility, benchmarks, Free and Go only, tracking limits, stated first by me | This file and the FAQ |
-| Commercial terms | 50/50 setup split, client-owned accounts, a clause for what happens if OpenAI declines | `offer-and-pricing.md` |
-| Founder background | Jerry Vixamar, AI business consultant. Helps businesses use AI to run leaner and make more money. General terms only, no client names or numbers | Jerry |
+| The free snapshot | The prospect's own line from a category run, with the run count | Built per category before outreach |
+| Public audit | Conflicting or stale facts found on the prospect's public pages | `audits/` |
+| Method shown in full | The question set, run log and fix labels are visible before anyone pays | `fulfillment/visibility-baseline-sop.md` |
+| Sourced story | Every number in the pitch has a named source | Section 3 of this file |
+| Limits said first | No proven causal lever, free checkers exist, AI traffic is still small | `faq-and-objections.md` |
+| Commercial terms | Half at signing, baseline credited to the sprint, month-to-month | `offer-and-pricing.md` |
+| Founder background | Jerry's credibility line in section 1 | Jerry |
+| Day-90 case study | Published with the client's approval, good or bad | After the first sprint |
 
-Never substitute for missing proof with: invented testimonials, logos, "as seen in", borrowed case studies, OpenAI's Newegg or Loop numbers presented as what to expect, or any implied partnership.
+Optional line, only if true and approved: "I've had advice from someone who ran a Meta ads agency in that channel's early years." Use only with permission from [TODO: acquaintance's name].
 
-Optional line, only if true and approved: "I've had advice from someone who ran a Meta ads agency in that channel's early years." Use only with permission from [TODO: acquaintance's name], and never present their results as mine.
+## 7. Proof points with sources
 
-## 6. Differentiation
+Use these in conversation and in longer written material. Keep the attribution.
 
-### Versus generic AI agencies
+| Point | Status | Source |
+|---|---|---|
+| 1.2 billion people use ChatGPT each week | OpenAI's own figure | https://openai.com/index/introducing-businesses-chatgpt/ |
+| Google users click a result in 8% of visits with an AI summary against 15% without. 900 US adults, 68,879 searches | VERIFIED | Pew URL in section 3 |
+| AI assistants send 0.60% of visits across 126,535 sites, up 0.14 points in one month. Search sends 26.57% | VERIFIED | https://ahrefs.com/benchmarks/ai-vs-search |
+| AI visits to US retail sites converted 90% better than other visits in September 2026. They converted 9% worse in August 2025 | VERIFIED on the trade page (Adobe data) | https://www.retailtouchpoints.com/news/adobe-ai-traffic-driving-higher-revenue-per-visit-for-retailers-this-holiday-season/621887/ |
+| 66% of 494 agency people say clients ask for AI search work | VERIFIED | https://agencyanalytics.com/blog/agency-benchmarks-2026-ai-search |
+| How often a brand appears across many runs is steadier than its position in one answer | VERIFIED on the trade page | SparkToro write-up, URL in section 6 |
+| No reviewed technique has a stable, long-term, cross-platform causal effect on discoverability. Content already retrieved can change whether it is cited, in controlled settings | VERIFIED, single-author preprint | https://www.alphaxiv.org/abs/2607.14035.md |
 
-| Generic AI agency | First Answer Studio |
+Say the small numbers too. AI traffic is 0.60% of visits today. The Adobe figure flipped inside 13 months and can flip back.
+
+## 8. Differentiation
+
+### Against free checkers (Ahrefs, Semrush)
+
+| Free checker | The baseline |
 |---|---|
-| "AI visibility", "AI SEO", "get recommended by AI" | I do not sell organic recommendations. OpenAI says claiming a profile does not guarantee visibility and ads do not influence answers. I repeat that in writing |
-| Many platforms, many industries | One platform, one niche: ChatGPT for US Shopify brands |
-| Opaque retainers, long contracts | Fixed setup price, 30-day pilot, month-to-month after |
-| Agency-held accounts | Client owns the ad account, profile, data and card. Official invitations and roles only. No passwords |
-| Big promises, vague reporting | No performance promises. Weekly numbers from Ads Manager, Shopify and GA4 side by side |
-| Slide decks | Working assets: a tested agent, a live campaign, a QA checklist |
+| One scan, one score | 30 to 40 buying questions, 5 runs each, on 3 assistants |
+| Ahrefs shows no competitor view. Semrush shows one competitor | Three competitors the client names |
+| No list of what is wrong | Every wrong or stale fact, with the page it likely came from |
+| No next step | Ten fixes marked by the evidence behind each |
 
-### Versus $100 to $499 profile-setup services
+Line to use: "Run the free check first. It costs nothing and I'll tell you that. I'm for the brand that wants the buying questions run many times against named competitors and a fix list at the end."
 
-Those services are real and fairly priced for what they do (VERIFIED list prices: $100, $150, $499). Do not knock them. Draw the line clearly:
+### Against agencies selling AI visibility retainers
 
-| Profile-setup service | Founding ChatGPT Growth Pilot |
+| Typical pitch | This offer |
 |---|---|
-| Claims the profile, sometimes fills in details | Claim is step 2 of 7 |
-| Agent, feed and ads usually excluded or sold separately | Feed review, agent build, tracking and first campaign included |
-| No testing of what the agent says | 30-question acceptance test and client sign-off before publish |
-| No measurement | Pixel and conversion QA with a test purchase |
-| Done at handover | 30 days of managed testing and a day-30 decision |
-| Outcome: you are claimed | Outcome: you know whether the channel is worth more money |
+| Acronyms and a promise to "get recommended" | A measurement, a work list and no promise of a mention |
+| A long retainer from day one | A fixed-price baseline first, then month-to-month |
+| Schema markup and llms.txt sold as levers | Both marked "skip, no evidence" (REPORTED as tested null) |
+| Reporting on positions | Reporting on appearance rate with run counts and a note on what could be noise |
 
-Line to use: "If all you want is the profile claimed, a $100 to $500 service is the right buy and I'll tell you that. I'm for brands that want to find out if ChatGPT can be a customer channel."
+### Against doing nothing
 
-### Versus ads-only agencies ($800 to $1,500+ a month)
+The free snapshot is the argument. It shows the prospect's own line next to brands it competes with.
 
-They manage campaigns. Most do not list the agent or the profile. On a platform where the agent can be the ad destination, I treat the agent, feed and campaign as one build.
+## 9. Approved claims
 
-## 7. Approved claims
+- The two story stats in section 3, with attribution
+- "I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed."
+- "Answers change from run to run so I run every question five times and show the count."
+- "I mark every fix as tested, plausible or skip."
+- "I can't promise a mention. Nobody honestly can."
+- "You own your site, your profile and your data. I work through invited roles and never ask for a password."
+- "I'm independent and not affiliated with, endorsed by or certified by OpenAI, Google, Shopify or any AI company."
+- "In 2026 I've helped multiple companies grow by more than $200M." (Jerry's own claim)
+- "I do the work myself so I carry three sprint clients at a time."
+- OpenAI states that claiming a business profile does not guarantee increased visibility (VERIFIED, `research/openai-chatgpt-ads-verification.md`)
 
-Use these as written. Keep every hedge ("eligible", "may", "beta"). Each traces to an official source in section 12 of the verification doc.
-
-- OpenAI launched Businesses in ChatGPT in beta on November 10, 2026.
-- Through Business Hub, an eligible business can claim its profile, update key details, connect a product feed with pricing and availability, and see aggregated insights (mentions, website clicks, discovery topics).
-- Eligible ecommerce and online-service businesses can build, test and publish a Business Agent that answers customer questions using the business's own information.
-- Shopify merchants can connect their store from Business Hub or the Shopify admin to streamline verification and use their existing catalog. OpenAI's Shopify app is free.
-- Eligible advertisers can sponsor a Business Agent and use it as a ChatGPT Ads destination. Sponsored placements are clearly labeled and separate from ChatGPT's answers.
-- ChatGPT Ads has a $25 minimum daily budget per campaign in the US, with no upfront spend commitment. The daily budget is a weekly average, so a single day can spend up to twice the daily budget.
-- Ads appear to Free and Go plan users, below ChatGPT's response, clearly labeled.
-- OpenAI provides a pixel and a Conversions API for measurement, and the Shopify app connects an OpenAI Pixel for Shopify.
-- The client owns the ad account and the business profile. I work through official invitations and shared access with roles, and never need a password.
-- The client must complete identity verification themselves.
-- OpenAI states that claiming a business does not guarantee increased visibility and that advertising does not influence ChatGPT's independent answers.
-- "OpenAI is currently advertising a $500 ad credit for new advertisers who spend $500. Terms and deadline are set by OpenAI and shown when you claim." Headline only. Tell the reader to confirm on OpenAI's page. Re-check the live page before each use, because the banner said "Offer ends December 31".
-- OpenAI's ad policy currently focuses on consumer goods, lifestyle, travel, digital products and education, and disallows alcohol, tobacco, cannabis, adult products, gambling and political ads.
-- "We are independent and not affiliated with, endorsed by, or certified by OpenAI, Shopify or HubSpot."
-
-Approved claims about us (true today):
-
-- "One operator. Three founding clients."
-- "I'm an AI business consultant. I help businesses use AI to run leaner and make more money."
-- "OpenAI's business tools launched in November so the channel is new for everyone."
-- "Fixed setup price. Month-to-month after the pilot."
-- "You own every account. I never ask for a password."
-- "I guarantee the deliverables, launch readiness, honest reporting and a defined test plan."
-
-## 8. Prohibited claims
-
-Never write or say these, in any asset. Source: section 13 of the verification doc plus the master brief.
+## 10. Prohibited claims
 
 **About results and visibility**
 
-- "Get recommended by ChatGPT", "rank in ChatGPT", or any guarantee of organic recommendations, mentions, sales or ROAS
-- "Your product feed makes ChatGPT recommend your products"
-- "Ads improve your organic visibility in ChatGPT"
-- Newegg (3x, 7x) or Loop Earplugs (5.1x) ROAS presented as typical or expected. They are large advertisers' self-reported results published by OpenAI
-- Any CPM or CPC "market rate" presented as OpenAI data
-- "The pilot pays for itself"
+- Any guaranteed mention, recommendation, citation, ranking, position, traffic, sale or return
+- "Get recommended by ChatGPT", "rank in ChatGPT", "be the first answer"
+- That a specific fix caused a specific change
+- Schema markup or llms.txt presented as visibility levers
+- AI traffic presented as large today. It is 0.60% of visits (VERIFIED)
+- "The baseline pays for itself" or "the sprint pays for itself"
 
-**About the platform**
+**About method**
 
-- "Official", "certified" or "approved" OpenAI partner, or any use of OpenAI's logo implying endorsement
-- "Every business can run a Sponsored Agent". Access is limited to eligible ad accounts
-- "Business Agents are US only" (outdated) or "local businesses can publish agents" (not supported)
-- "You will see what customers ask your agent". Only aggregate patterns are shown
-- "Target keywords in ChatGPT". Context hints are not keywords and do not guarantee delivery
-- "$25 a day caps your daily spend at $25". A day can reach 2x
-- "Customers can check out inside ChatGPT" as a blanket claim
-- Any detailed credit terms (qualifying windows, expiry for this specific offer, eligibility), or "the $500 credit runs until March 31, 2027"
-- "Business Hub is free forever". OpenAI has not committed to that
-- Supplements with health claims, alcohol, vape, THC or adult products pitched as good ChatGPT Ads candidates
+- Fake reviews, undisclosed paid posts or self-ranking "best of" pages, offered or implied
+- Any statement about what an assistant "says about" a brand unless Jerry ran that question himself, logged it with the date and shows the run count
 
 **About us**
 
-- Any testimonial, client logo, result, revenue figure, ad-spend-managed figure, partnership or certification. None exist yet
-- "We've helped brands like yours"
-- Fake scarcity or deadlines ("only 1 spot left this week" unless literally true)
+- Any client logo, testimonial, result or case study. None exist yet
+- "We've helped brands like yours" in reference to this service
+- Official, certified or approved partner of any AI company
+- Fake scarcity or deadlines
 
-**Banned words and phrases (voice rule)**
+**About price**
 
-"guaranteed sales", "dominate ChatGPT", "get recommended by AI", "game-changer", "unlock", "revolutionize", "skyrocket".
+- Any price in outreach, on the landing page or on the one-pager
 
-## 9. Objection handling (quick reference)
+**Banned words (voice rule)**
+
+"guaranteed", "dominate", "game-changer", "unlock", "revolutionize", "skyrocket", "supercharge", GEO, AEO.
+
+## 11. Objection handling (quick reference)
 
 Short lines for calls. Longer written answers are in `faq-and-objections.md`.
 
 | Objection | Response |
 |---|---|
-| "This is too new." | "It is. That's the reason to test small. $25 a day minimum, 30 days, you own everything. If it does nothing you'll know for about the cost of one bad week on Meta." (Adjust the comparison to their real spend.) |
-| "You have no case studies." | "Nobody has them for this channel. OpenAI's business tools launched in November. I've been helping businesses use AI to run leaner and make more money and this is the newest part of that work. You've already seen the audit I wrote for your brand and half the setup is only due when you've approved the work." |
-| "Can you guarantee results?" | "No. Nobody can on this channel and OpenAI says there are no benchmarks. I guarantee the work, the launch and honest numbers." |
-| "$2,500 is a lot for setup." | "Bought separately, a profile setup, an agent build and a channel audit list at about $2,100 to $2,500, without tracking or a campaign. I can change when you pay, or take ads out and do setup-only for $1,500." |
-| "$1,000 a month to manage $750 of ads?" | "For one month, yes. You're paying for the test to be run properly. At day 30 we either scale spend so the fee makes sense, drop to a lighter plan, or stop." |
-| "We can do it ourselves." | "You can. The tools are free. The cost is your time and a few traps. If you have someone with two free weeks, do it. If not, that's what I'm for." |
-| "Our agency handles ads." | "Good. Ask them if they've built and tested a Business Agent and connected the OpenAI Pixel. If yes, you don't need me. If not, I can do setup and hand them a working account." |
-| "Will this make ChatGPT recommend us?" | "No promise there. OpenAI says claiming a profile doesn't guarantee visibility and ads don't affect answers. What you control is your profile, your feed, your agent and your labeled ads." |
-| "Send me some info." | "Sure. I'll send the one-pager and the audit I did on your brand. What's the one thing you'd need to see in it to take a 20-minute call?" |
-| "Not now, maybe Q2." | "Fair. Can I send you the audit anyway and check back in March? Nothing to decide today." |
-| "What if we're not eligible?" | "I screen your category before we start. If OpenAI still declines during setup, work stops and you don't pay the second half or the management fee." |
-| "Who are you?" | "Jerry Vixamar. I'm an AI business consultant and I help businesses use AI to run leaner and make more money. I do the work myself so I take three clients at a time with everything in writing." |
+| "Ahrefs and Semrush check this free." | "They do and you should run them. They give one scan and a score. I run your buying questions five times each on three assistants against three competitors you name and hand you a fix list. If the free scan answers your question you don't need me." |
+| "Can you guarantee we show up?" | "No. Nobody can and I'd be careful with anyone who says so. I guarantee the measurement, the fix list and an honest re-measure." |
+| "Does any of this work?" | "The measuring works. Whether a given fix moves the number is unproven and the research says so. That's why I mark each fix by its evidence and re-measure twice." |
+| "You have no case studies." | "Not for this service. You've seen your own line in the snapshot. The baseline is a fixed price and your day-90 result gets written up either way." |
+| "AI traffic is tiny." | "It is. About 0.6% of site visits on the Ahrefs benchmark. It's growing and the fixes are mostly corrections to facts about you that are wrong today." |
+| "Our SEO agency does this." | "Good. Ask them for your appearance rate on buying questions with the run count. If they have it you don't need me. If they don't I can measure and hand them the fix list." |
+| "What does it cost?" (on a call) | Give the ladder from `offer-and-pricing.md` section 2 |
+| "What does it cost?" (in writing) | "It depends on what the snapshot shows. Can we take 20 minutes on the phone? I'll go through the numbers and the options." |
+| "We want ads in ChatGPT." | "That's an add-on I run for existing clients who can fund a real test budget. Let's measure first so you know what you're paying to fix." |
+| "Send me some info." | "Sure. I'll send your category snapshot and a one-page summary. What would you need to see in it to take a 20-minute call?" |
+| "Not now." | "Fair. Can I send the snapshot anyway and check back in March?" |
+| "Who are you?" | "Jerry Vixamar. I'm an AI business consultant and in 2026 I've helped multiple companies grow by more than $200M. I do this work myself." |
 
-Rules for every objection: agree with what is true first, never argue with a no, never invent a result to fill a silence, and offer the audit as the next step when in doubt.
+Rules for every objection: agree with what is true first, never argue with a no, never invent a result to fill a silence and offer the snapshot as the next step when in doubt.
+
+On every call, record whether the prospect asks about ads, about organic visibility or about both. The ruling could not settle that question and each call is free evidence.
