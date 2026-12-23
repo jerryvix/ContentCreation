@@ -23,9 +23,9 @@ def paras(m, onepager):
         ("p", f"It's a pleasure to e-meet you. {m['opener']}"),
         ("p", CRED),
         ("p", f"1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into {b} and two things would help."),
-        ("b", f"One: {m['finding']} I rebuilt how those answers should read on one page and attached it."),
-        ("p", f"Two: I can measure how often AI assistants recommend {b} against three competitors and fix what they get wrong. A one-page overview is attached too."),
-        ("p", f"I'd like to walk you through a few low-risk ways to bring {b} more customers. Open to a 20-minute call? Reply here and I'll send over a few times."),
+        ("b", f"1. {m['finding']} I rebuilt how those answers should actually read (see attached)."),
+        ("p", f"2. I can measure how often AI assistants recommend {b} against three competitors and fix what they get wrong. A one-page overview is attached too."),
+        ("p", f"I'd like to walk you through a few low-risk ways to bring {b} more customers. Do you have 20 minutes before New Year's? I'd like you to see this before January planning takes over."),
     ]
 
 
@@ -45,6 +45,19 @@ def text_block(m, onepager):
     return "\n\n".join(out)
 
 
+def form_text(m):
+    hi = "Hi team," if m["name"] == "Team" else f"Hi {m['name']},"
+    b = m["brand"]
+    return "\n\n".join([
+        hi,
+        f"I'm Jerry Vixamar, an AI business consultant. In 2026 I've helped multiple companies grow by more than $200M.",
+        f"1.2 billion people use ChatGPT every week and shoppers ask it what to buy. I looked into {b} and found something worth fixing. {m['finding']}",
+        f"I rebuilt how those answers should actually read on one page and emailed it to {m['to']}. Who is the right person to look at it?",
+        f"Do you have 20 minutes before New Year's? I'd like you to see this before January planning takes over. You can reach me at {SENDER}.",
+        "Thanks,\nJerry Vixamar",
+    ])
+
+
 def main():
     onepager = sys.argv[1]
     data = json.loads((ROOT / "outreach/emails.json").read_text())
@@ -62,6 +75,11 @@ def main():
         md += ["", "---", "", f"## {i}. {m['brand']}", "", f"- **To:** {m['to']}", f"- **Subject:** {m['subject']}",
                f"- **Check before sending:** {m['check']}", "", md_block(m, onepager)]
     (ROOT / "outreach/personalized-top-10.md").write_text("\n".join(md) + "\n")
+
+    cf = ["# Contact form messages: top 10", "", "Plain text for each brand's contact form. One submission per brand. Skip any form that says no solicitations or shows a CAPTCHA challenge.", ""]
+    for i, m in enumerate(data, 1):
+        cf += [f"## {i}. {m['brand']}", "", "```", form_text(m), "```", ""]
+    (ROOT / "outreach/contact-form-top-10.md").write_text("\n".join(cf))
 
     kit = [
         "You are sending ten prepared outreach emails for me, Jerry Vixamar. I approve sending them once the checks below pass. Work through them one at a time.",

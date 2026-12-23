@@ -1,38 +1,40 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:850px;height:1100px;font-family:Arial,Helvetica,sans-serif;color:#313131;background:#fff;position:relative;overflow:hidden}
-.hero{background:#014386;color:#fff;padding:44px 52px 40px;position:relative;height:330px}
-.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:#FDB813}
-.by{font-size:12px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:#FDB813}
-h1{font-size:35px;line-height:1.14;margin-top:16px;width:440px;font-weight:bold}
-.hero p{font-size:14.5px;line-height:1.5;margin-top:16px;width:420px;color:#dbe6f3}
-.chat{position:absolute;right:44px;top:26px;width:290px;background:#fff;border-radius:16px;padding:16px;color:#313131;box-shadow:0 14px 34px rgba(0,0,0,.28)}
-.q{background:#EEF2F7;border-radius:14px 14px 4px 14px;padding:10px 12px;font-size:12.5px;margin-left:44px;line-height:1.35}
-.a{margin-top:10px;font-size:12px;color:#757575}
-.pick{display:flex;align-items:center;gap:9px;border:1px solid #D9D9D9;border-radius:9px;padding:7px 10px;margin-top:6px;font-size:12.5px;font-weight:bold}
-.pick i{width:20px;height:20px;border-radius:50%;background:#014386;color:#fff;font-style:normal;font-size:11px;display:flex;align-items:center;justify-content:center}
-.you{border:1.5px dashed #8C0B42;color:#8C0B42;background:#FBF3F6}
-.you i{background:#8C0B42}
+body{width:850px;height:1100px;font-family:'DM Sans',Arial,sans-serif;color:#C5CCD8;background:#0E1726;position:relative;overflow:hidden}
+.hero{padding:44px 52px 0;position:relative;height:322px;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-70px;top:-40px;width:470px;height:470px;background:#16264A;clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%);opacity:.75}
+.by{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A86A;position:relative}
+h1{font-family:'Playfair Display','Liberation Serif',serif;font-size:35px;line-height:1.16;margin-top:16px;width:450px;font-weight:700;color:#F3EFE8;position:relative}
+.hero p{font-size:14.5px;line-height:1.5;margin-top:16px;width:420px;color:#A9B3C3;position:relative}
+.chat{position:absolute;right:48px;top:34px;width:286px;background:#F3EFE8;border-radius:14px;padding:16px;color:#1B2433;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.q{background:#E2DED5;border-radius:14px 14px 4px 14px;padding:10px 12px;font-size:12.5px;margin-left:44px;line-height:1.35}
+.a{margin-top:10px;font-size:12px;color:#6B7280}
+.pick{display:flex;align-items:center;gap:9px;border:1px solid #D3CEC3;border-radius:9px;padding:7px 10px;margin-top:6px;font-size:12.5px;font-weight:700;background:#fff}
+.pick i{width:20px;height:20px;border-radius:50%;background:#0E1726;color:#fff;font-style:normal;font-size:11px;display:flex;align-items:center;justify-content:center}
+.you{border:1.5px dashed #A8843F;color:#8A6A2B;background:#FBF4E4}
+.you i{background:#C9A86A;color:#0E1726}
 .wrap{padding:30px 52px 0}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tile{background:#8C0B42;color:#fff;padding:18px 18px 16px;min-height:150px}
-.tile b{display:block;font-size:38px;line-height:1}
-.tile span{display:block;font-size:13px;line-height:1.4;margin-top:10px}
-.tile em{display:block;font-size:10px;font-style:italic;margin-top:10px;color:#EBB3C6}
-.bar{background:#014386;color:#fff;font-weight:bold;font-size:14px;padding:8px 14px;margin-top:26px}
-.shift{display:grid;grid-template-columns:1fr 34px 1fr;align-items:stretch;margin-top:12px}
-.box{border:1px solid #D9D9D9;padding:14px 16px;font-size:13.5px;line-height:1.45}
-.box b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#757575;margin-bottom:5px}
-.box.now{border:2px solid #FDB813;background:#FFF9E8}
-.arrow{display:flex;align-items:center;justify-content:center;color:#8C0B42;font-size:24px;font-weight:bold}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
-.step{border:1px solid #D9D9D9;border-top:4px solid #8C0B42;padding:14px 16px 16px}
-.step i{display:inline-flex;width:26px;height:26px;background:#014386;color:#fff;font-style:normal;font-weight:bold;font-size:13px;align-items:center;justify-content:center}
-.step h3{display:inline;font-size:16px;color:#014386;margin-left:8px;vertical-align:middle}
-.step p{font-size:12.5px;line-height:1.45;margin-top:10px}
-.note{background:#EEE7E9;border-radius:10px;padding:10px 14px;font-size:12px;color:#1A1A1A;margin-top:18px;line-height:1.4}
-.cta{position:absolute;left:0;right:0;bottom:0;background:#8C0B42;color:#fff;padding:20px 52px;display:flex;justify-content:space-between;align-items:center}
-.cta b{font-size:19px}.cta span{font-size:13px;text-align:right;line-height:1.45}
+.tile{background:#15213A;border:1px solid #24324F;border-top:3px solid #C9A86A;padding:18px 18px 16px;min-height:150px}
+.tile b{display:block;font-family:'Playfair Display','Liberation Serif',serif;font-size:38px;line-height:1;color:#C9A86A}
+.tile span{display:block;font-size:13px;line-height:1.4;margin-top:10px;color:#E6E2DA}
+.tile em{display:block;font-size:10px;font-style:italic;margin-top:10px;color:#7E8AA0}
+.bar{color:#C9A86A;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-top:36px;padding-bottom:8px;border-bottom:1px solid #24324F}
+.shift{display:grid;grid-template-columns:1fr 34px 1fr;align-items:stretch;margin-top:14px}
+.box{border:1px solid #24324F;padding:14px 16px;font-size:13.5px;line-height:1.45;color:#A9B3C3}
+.box b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7E8AA0;margin-bottom:5px}
+.box.now{border:1.5px solid #C9A86A;background:#15213A;color:#F3EFE8}
+.box.now b{color:#C9A86A}
+.arrow{display:flex;align-items:center;justify-content:center;color:#C9A86A;font-size:24px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.step{background:#15213A;border:1px solid #24324F;padding:14px 16px 16px}
+.step i{display:inline-flex;width:26px;height:26px;background:#C9A86A;color:#0E1726;font-style:normal;font-weight:700;font-size:13px;align-items:center;justify-content:center}
+.step h3{display:inline;font-family:'Playfair Display','Liberation Serif',serif;font-size:18px;color:#F3EFE8;margin-left:9px;vertical-align:middle}
+.step p{font-size:12.5px;line-height:1.45;margin-top:10px;color:#A9B3C3}
+.note{font-size:12px;font-style:italic;color:#7E8AA0;margin-top:22px;line-height:1.45}
+.cta{position:absolute;left:0;right:0;bottom:0;background:#C9A86A;color:#0E1726;padding:20px 52px;display:flex;justify-content:space-between;align-items:center}
+.cta b{font-family:'Playfair Display','Liberation Serif',serif;font-size:21px}.cta span{font-size:13px;text-align:right;line-height:1.45;font-weight:500}
 </style></head><body>
 <div class="hero">
  <div class="by">Jerry Vixamar &nbsp;|&nbsp; AI Business Consultant</div>

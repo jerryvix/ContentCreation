@@ -27,7 +27,7 @@
   "subject": "For Rumana: your 365-night trial vs what Sleep Foundation still says",
   "opener": "I saw Turmerry moved its mattress trial to 365 nights in November.",
   "finding": "Sleep Foundation's review still lists your trial at 120 nights so an assistant can quote the old number.",
-  "check": "Open https://www.turmerry.com/policies/refund-policy and confirm 365 nights and the Nov 21 date. Confirm the Sleep Foundation review still says 120. Skip this brand if either changed"
+  "check": "Open https://www.turmerry.com/policies/refund-policy and confirm 365 nights. Open https://www.sleepfoundation.org/mattress-reviews/turmerry-natural-and-organic-latex-mattress-review and confirm it still says 120. Skip this brand if either changed"
  },
  {
   "slug": "baloo-living",
@@ -62,9 +62,9 @@
  {
   "slug": "beddys",
   "brand": "Beddy's",
-  "name": "Team",
+  "name": "Betsy",
   "to": "hello@beddys.com",
-  "subject": "For your marketing lead: two things I found on Beddy's site",
+  "subject": "For Betsy: two things I found on Beddy's site",
   "opener": "I went through Beddy's four zipper-bedding tiers, from Simple at $139 to Dual Comfort at $419.",
   "finding": "\"Which one is right for me?\" is the question an assistant has to answer for a shopper choosing between them.",
   "check": "Confirm the four tiers and starting prices on https://beddys.com/"
@@ -72,9 +72,9 @@
  {
   "slug": "nestig",
   "brand": "Nestig",
-  "name": "Team",
-  "to": "support@nestig.com",
-  "subject": "For your founders: two things I found on Nestig's site",
+  "name": "Sara",
+  "to": "hello@nestig.com",
+  "subject": "For Sara: two things I found on Nestig's site",
   "opener": "I've been reading up on the Wave Crib and how it converts from a mini crib to a full-size one.",
   "finding": "Parents ask about crib safety certifications and delivery timing before they reach a product page and those are the answers an assistant has to get right.",
   "check": "Open https://nestig.com/products/the-wave-crib and confirm the prices, certification and delivery lines in the rebuild page. Skip if changed"
@@ -82,9 +82,9 @@
  {
   "slug": "breeo",
   "brand": "Breeo",
-  "name": "Team",
+  "name": "Amos",
   "to": "contact@breeo.com",
-  "subject": "For your ecommerce lead: two things I found on Breeo's site",
+  "subject": "For Amos: two things I found on Breeo's site",
   "opener": "I've been reading through Breeo's site, including the FAQ and how you build your fire pits in Lancaster.",
   "finding": "Your FAQ sorts buyers into X Series, Zentro, Y Series and Luxeve and says you can't promise zero smoke, which is what a shopper asking \"which smokeless fire pit should I buy?\" needs to hear.",
   "check": "Confirm both FAQ lines are still on https://breeo.com/pages/faq"
@@ -92,7 +92,7 @@
  {
   "slug": "quickzip",
   "brand": "QuickZip",
-  "name": "Team",
+  "name": "Elizabeth",
   "to": "info@quickzip.com",
   "subject": "\"Will this fit my bed?\" and one other thing on QuickZip's site",
   "opener": "I spent some time on QuickZip's site working out which zip sheet fits which mattress.",
