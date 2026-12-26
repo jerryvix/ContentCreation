@@ -1,0 +1,796 @@
+{
+ "total_reads": 1000,
+ "rounds": [
+  {
+   "round": 1,
+   "reads": 250,
+   "followup": {
+    "yes": 10,
+    "no": 18,
+    "ig": 222
+   },
+   "first_touch": {
+    "yes": 6,
+    "no": 22,
+    "ig": 222
+   },
+   "top_objections": [
+    {
+     "objection": "No idea who the sender is. No company, site, LinkedIn, past client or result is named, so there is nothing to check in ten seconds before deciding.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar\nAI Business Consultant",
+     "what_would_flip": "One checkable signal in the signature or body: a LinkedIn or site URL, a named past employer or client, or one real number from a prior measurement. A sender domain that matches a real site. About 4 of these 31 would move to yes; the rest move from 'spam' to 'maybe later'."
+    },
+    {
+     "objection": "No way to check who the sender is. No company, site, LinkedIn, client name or past result in either email, and the title is generic.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "One verifiable signal in the signature or body: a LinkedIn URL, a company name, or one named brand with one number. For about 4 of the 31 this alone moves them from ignore to a reply."
+    },
+    {
+     "objection": "Not my call and nothing here tells me to forward it. As the person triaging the shared inbox I cannot book the owner's time, and the email gives me no one-line reason to pass it up. Default for vendor pitches is archive.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "Do you have 20 minutes next week?",
+     "what_would_flip": "A forwardable ask instead of a calendar ask: 'If you're not the right person, could you forward this to whoever owns the website?' plus one concrete result in the body (e.g. 'ChatGPT recommended [Competitor] over [Brand] in 7 of 10 buying questions I tested') so the gatekeeper has something worth passing along. About 6 of these 31 would have forwarded; 2 would have replied."
+    },
+    {
+     "objection": "The $200M claim is not believable from a stranger with no named client, and it contradicts the need for free proof points. Read as the same inflated number their last agency used.",
+     "count": 31,
+     "which_email": "B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Cut the number. Replace with one checkable fact: a named employer or client, or a plain 'I have not done this for a brand your size yet, which is why it is free'. 6 of the 31 said honesty about being early would have made them read on."
+    },
+    {
+     "objection": "No way to check who this is. No company name, website, LinkedIn, past client or phone number; the title is generic. Non-technical CEOs judge by sender signal and there is none.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "A signature with a company name, a site or LinkedIn line and a phone number, plus one checkable credential in the body (school, former employer or one named brand worked with). About 4 of the 31 said this alone would move them from ignore to a reply."
+    },
+    {
+     "objection": "The $200M claim is not believable and contradicts the free offer. If he grew companies by $200M this year, why is he working free for a $2M bedding brand? Reads as invented or as borrowed credit from an employer.",
+     "count": 27,
+     "which_email": "Email B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Cut it or replace it with a claim that is small, specific and checkable (role, employer, one named outcome he personally owned). State plainly that the AI-recommendation work is new and that is why the first two are free. Honest framing would have flipped 2 of the reply_no to ignore and 1 ignore to yes."
+    },
+    {
+     "objection": "The $200M claim reads as inflated and unverifiable, and it contradicts the reason given for working free. If he grew companies by $200M this year, why does he need two free proof points?",
+     "count": 27,
+     "which_email": "B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Cut it or replace it with a small checkable claim tied to this exact service (for example one brand, one before/after recommendation rate). If the figure is from a prior employer's work, say whose and in what role. Several said the email is more believable with the line deleted."
+    },
+    {
+     "objection": "The $200M claim is not believable from a solo consultant with no company name, no link and no client named. It reads as a scam signal and taints everything after it. Several stopped reading at this line.",
+     "count": 27,
+     "which_email": "Email B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M.",
+     "what_would_flip": "Delete it, or replace with one verifiable, modest credential: a named employer or client, a LinkedIn URL in the signature, or one specific result with a number and a name. If the sender wants two free proof points because he has none yet, the $200M line contradicts the offer itself ('why do you need free case studies if you did $200M?'). Only keep any figure that can be substantiated on request."
+    }
+   ],
+   "flags": [
+    "ARROGANT (Email B): 'in 2026 I've helped multiple companies grow by more than $200M' - biggest single credibility loss; reads as inflated and makes the free offer look suspicious. Also a truthfulness risk if it cannot be backed up when a prospect asks.",
+    "ARROGANT (Email B): 'I rebuilt how that page should actually read' - 'should actually' tells a founder their own copy is wrong before any trust exists.",
+    "PUSHOVER (Email B): 'It's a pleasure to e-meet you.' - filler politeness, reads as eager and templated.",
+    "PUSHOVER (Email A): 'One more note on [Brand] with something concrete this time.' - concedes the first email was empty; mildly apologetic.",
+    "PUSHOVER risk (both): 'at no charge' with no stated reason in Email B and no stated exit or later price - free without a firm exchange reads as needing the work. Email A's 'I want two documented results before I take this to more brands' is the right, confident reason and should be in both.",
+    "MILDLY ARROGANT / FAKE SCARCITY (both): '[Brand] is on my short list' and 'I'm choosing the two by January 9' - selection posture from an unknown sender with no proof reads as a tactic. Keep the cap of two and the date, but give the real reason for the date."
+   ],
+   "quotes": [
+    "Two hundred million. Sure. And you want to work on my duvet covers for free.",
+    "Okay, what does ChatGPT actually say about us? You clearly ran it. Just tell me.",
+    "Free in January, invoice in March. I have done this dance with three agencies.",
+    "I am not giving a guy with a Gmail signature access to my Shopify.",
+    "'Short list.' Me and four hundred other brands, I assume.",
+    "If he had just sent the numbers I would have answered. I am not booking a call on January 5th to find out if there is a problem."
+   ],
+   "change_notes": [
+    "DECISION FOR JERRY, the $200M line: I kept it word for word because the brief marks it as his required credibility line, but it was the largest single objection (27 to 31 owners per cluster read it as inflated and as contradicting the free offer). I removed the contradiction by adding 'Measuring what ChatGPT tells shoppers about a brand is new work for me. That is why two brands get it at no charge.' That does not answer the believability objection. The simulated owners said the email reads as more credible with the line deleted or replaced by one checkable fact (named employer, role or client). Only Jerry can supply that fact, so I did not invent one. He should also be ready to substantiate the figure when a prospect asks.",
+    "DECISION FOR JERRY, the signature: 'No way to check who this is' was the other top objection (31 owners). I left the signature as the rules require and added no link, because the rules forbid links and I have no verified phone number, company name or profile for him. Adding a phone number and company name under the title and sending from a domain with a working site is the cheapest fix available. The 'AI Business Consultant' title itself drew a separate objection (24 owners heard a ChatGPT reseller), so the body now describes the job in plain words.",
+    "'Free means a catch' (24 owners): both emails now name the exchange and the exit. The first touch says 'There is no contract and paid work happens only if you ask.' The follow-up says 'After the second measurement you keep everything and we're done unless you ask for more.' The rebuilt page is given with no condition in the follow-up. No price is stated, per the brief.",
+    "'I already pay an SEO agency' (22 owners) and the store-access scam reflex from the research: edits are now 'drafts you or your SEO agency approve', the follow-up says 'This works beside your SEO agency' and 'I never need a password'.",
+    "'Not my call' and the calendar ask (31 owners), plus the research finding that 'quick chat' asks and ignored refusals get senders blocked: 'Do you have 20 minutes next week?' is replaced with 'Reply yes and I'll send times', the first touch adds 'If someone else owns the website, forward this' and the follow-up ends 'Reply no and I won't email again.' That opt-out has to be honoured across every sequence, including the removal request already in his inbox.",
+    "'No proof, did not see my own problem' (27 and 22 owners): the biggest flip was a real result run for that brand in the body. Jerry has measured nothing yet, so I could not write one. Instead the attached rebuild is the bold proof line, the opener slot now asks for one fact plus the gap on that same page, and the email states 'I haven't run your numbers and can't promise they move.' If Jerry runs one real buying question per brand before sending and puts the actual prompt and answer in the slot, that is the strongest available upgrade. It must be a real run, with a note that answers vary.",
+    "Tone flags: removed 'I rebuilt how that page should actually read' (arrogant) and 'One more note on [Brand] with something concrete this time' (pushover, admits the first email was vague). Dropped the ChatGPT user stat and the old subject 'two things I found on your site' because the research shows 'I found problems on your site' and ChatGPT-fear openers match a known scam genre. 'It's a pleasure to e-meet you' stays because the rules require it, though it was flagged as templated.",
+    "Limits and timing: first touch body is 168 words and follow-up body is 136, both counted with the bracketed slots as written, so a long fact in the slot can push them over. The research supports holding first-touch sends until the first full week of January. With a January 9 selection date that leaves a short window, so the follow-up should go out about three business days after the first touch and the sequence should stop there."
+   ],
+   "review": {
+    "rule_violations": [
+     "FIRST TOUCH, word limit: the body is 154 words plus the bracketed opener (13 words as written), so about 167. That is under 170 only if the real fact-and-gap sentence stays at 15 words or fewer, and the honesty fixes below add words, so I made cuts to compensate. The corrected body is 156 words plus the opener; keep the opener to 13 words or fewer.",
+     "FOLLOW-UP, word limit: the body is 122 words plus the bracketed opener (11 words as written), so about 133. The honesty fixes add words, so I made cuts to stay under 140. The corrected body is 124 words plus the opener; keep the opener to 15 words or fewer.",
+     "FIRST TOUCH, comma before 'and': \"I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.\" This breaks the no-comma-before-and rule, but it is the credibility line Jerry wants kept, so I left it unchanged. He should decide whether to drop the second comma.",
+     "No other mechanical violations in either email. There are no dashes, Oxford commas, filler words, banned phrases, links or slop words. Greeting, sign-off, \"1.\" and \"2.\" numbering, the bold attachment sentence and the e-meet line (first touch only) are all correct, and every paragraph is 1-3 sentences."
+    ],
+    "honesty_problems": [
+     "FOLLOW-UP: \"My ask is a 30-minute kickoff and a short quote if you're satisfied.\" This understates the exchange. The offer also asks permission to publish the before/after numbers as a case study, and the follow-up never says so. An owner who says yes on this email alone has not agreed to publication. Fixed by naming the publication ask.",
+     "FIRST TOUCH: \"In return I ask for a 30-minute kickoff and a case study if you're satisfied.\" \"A case study\" does not tell a non-technical owner that their before/after numbers get published with a quote from them. Fixed by saying so.",
+     "FIRST TOUCH: \"then measure again after 60 days.\" The offer says about 60 days. As written it reads as a fixed date Jerry has not set. Fixed to \"after about 60 days\".",
+     "FOLLOW-UP: \"1. This works beside your SEO agency.\" This states as fact that the reader has an SEO agency, which Jerry does not know. Fixed to \"an SEO agency\".",
+     "FIRST TOUCH: \"as drafts you or your SEO agency approve\". Same presumption, though milder. I removed \"or your SEO agency\", which also recovers words for the limit. The follow-up still covers the agency point.",
+     "FOLLOW-UP: \"After the second measurement you keep everything...\" The follow-up never mentions a first measurement or the 60-day gap, so \"the second measurement\" has no referent and no timeframe. Fixed to \"After I measure again at about 60 days\".",
+     "Both emails name only ChatGPT and Gemini, while the offer includes one more AI assistant. This understates the offer, so it is not a false claim and I left it.",
+     "FIRST TOUCH opener placeholder: \"[One plain fact from [Brand]'s site and the gap on that page.]\" The gap must be something visible on the page (for example, no size chart). It must not be a claim about how AI assistants treat the brand, because Jerry has measured nothing. I left the placeholder text unchanged; this is a caution for whoever fills it in.",
+     "Checked and clean: no guarantees, no invented clients or statistics, no price and no affiliation claim. \"I never need a password\" is consistent with invite-only access. \"Two brands\", \"January\" and \"January 9\" match the constraints. \"I haven't run your numbers\" and \"can't promise\" are accurate."
+    ],
+    "tone_problems": [
+     "FOLLOW-UP: \"It's free because this is new work for me and I want two documented results first.\" The first touch already says this is new work for Jerry. Repeating it in the second email shifts him from a peer choosing partners towards someone asking for a chance. I cut it to \"It's free because I want two documented results first\", which also frees words for the publication disclosure.",
+     "FIRST TOUCH: \"Measuring what ChatGPT tells shoppers about a brand is new work for me. That is why two brands get it at no charge in January.\" The content is honest and I kept it. I merged the two sentences into one to save words and remove the slightly stiff \"That is why\".",
+     "BOTH: the closing lines are identical (\"I choose the two by January 9. Reply yes and I'll send times.\"). On one thread this reads a little templated. I left it, because repeating the deadline is legitimate and the follow-up's third line differs.",
+     "FIRST TOUCH: \"If someone else owns the website, forward this.\" A bare imperative to a stranger is curt, but it suits the confident-peer tone, so I left it. Add \"please\" if Jerry finds it too blunt; that costs one word, and the opener would then have to be 12 words or fewer.",
+     "FOLLOW-UP, word-limit cut: I dropped \"you keep everything\" from the third sentence of the \"It's free\" paragraph to fit under 140. The bold line still tells them the rebuilt page is theirs. If Jerry wants the phrase back, something else has to be cut.",
+     "No pushover language in either email: no apology, no \"no worries\", no \"I'd love to\", no gushing. \"Reply no and I won't email again\" is firm and should stay. Nothing reads as arrogant."
+    ]
+   }
+  },
+  {
+   "round": 2,
+   "reads": 250,
+   "followup": {
+    "yes": 9,
+    "no": 26,
+    "ig": 215
+   },
+   "first_touch": {
+    "yes": 6,
+    "no": 10,
+    "ig": 234
+   },
+   "top_objections": [
+    {
+     "objection": "The $200M claim is not believable, cannot be checked, and contradicts the next sentence, which says this is new work. Several owners stopped reading here.",
+     "count": 31,
+     "which_email": "B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M.",
+     "what_would_flip": "Cut the figure. Replace it with one checkable fact: a named employer or client, the role held, and a link or name the owner can search in ten seconds. If the figure stays, it needs a named company and what Jerry did there."
+    },
+    {
+     "objection": "The $200M claim is vague and unverifiable, and it reads as inflated next to a free offer. Several stopped reading at this line.",
+     "count": 31,
+     "which_email": "B (first touch)",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Replace it with one checkable fact: a named client or employer, a role, and a specific result with a number the reader can look up (LinkedIn or a public case). If it cannot be named and verified, cut it. An unprovable big number is worse than no number."
+    },
+    {
+     "objection": "Not my call and not my job: a gatekeeper in a shared support inbox has no authority to accept a kickoff call, and the email gives them nothing short to pass upward. Of the 50, 7 silently forwarded Email B and 5 forwarded Email A to the owner (counted as ignore because no reply came from them); the rest archived.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "Reply yes and I'll send times.",
+     "what_would_flip": "Give the gatekeeper a job they can do in ten seconds: one top line such as 'If you triage this inbox, the one thing to pass to [owner first name] is the attached page.' Email A has no forward line at all; add one. Addressing the owner by name in the first line would have moved about 6 more from archive to forward."
+    },
+    {
+     "objection": "The $200M claim is unbelievable and unverifiable, and it contradicts the next line saying this is new work offered free. Burned owners read it as the same inflated number their last agency used.",
+     "count": 31,
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M.",
+     "which_email": "B",
+     "what_would_flip": "Replace it with one checkable fact: a named employer or client, a role, and a result the reader can look up in 30 seconds (LinkedIn or a named reference). If it cannot be verified by a stranger, cut it. 4 of the 31 said a named reference they could call would move them from ignore to a reply."
+    },
+    {
+     "objection": "The $200M claim is big, vague and unverifiable: no client names, no explanation of what 'helped grow' means. It reads as inflated and lowered trust in everything after it.",
+     "count": 31,
+     "which_email": "B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M.",
+     "what_would_flip": "Replace it with one checkable fact: a named employer or client, the role held, and one specific result with its source. If no name can be used, drop the number and state the actual background in one plain sentence. Only keep a figure that is true and that Jerry can substantiate on a call."
+    },
+    {
+     "objection": "No way to verify the sender. There is no company name, website, LinkedIn or named past client, so he reads as one of many anonymous AI consultants.",
+     "count": 27,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "A signature with a LinkedIn URL or one-line credential (school, former employer), and a sender domain that matches. For five of these owners a single named reference would have been enough to reply."
+    },
+    {
+     "objection": "No sender signal. There is no company, no website, no LinkedIn, no named past client, and the title is generic. They cannot vet him in 10 seconds, so they do not reply.",
+     "count": 27,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "A signature with a LinkedIn URL and one line of real background (school, prior employer or a named client). Sending from a domain that has a site behind it. Two of the ignores would have replied yes if a person they recognised were named."
+    },
+    {
+     "objection": "Unknown sender with no verifiable identity: no company name, no website domain, no phone, no named client. The title 'AI Business Consultant' alone reads like a freelancer on a free mail account or a scraper.",
+     "count": 27,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar\nAI Business Consultant",
+     "what_would_flip": "A signature that can be checked without clicking anything risky: business name, city, phone number, and one named past client or employer. Three of the curious minority said one named brand in the same category would have been enough to forward."
+    }
+   ],
+   "flags": [
+    "ARROGANT (B): \"in 2026 I've helped multiple companies grow by more than $200M.\" Unverifiable, and it is the biggest reply-killer in the batch. It must be accurate and attributable or be removed.",
+    "ARROGANT (both): \"I choose the two by January 9.\" A selection posture from an unknown sender with no proof. Reads as fake scarcity.",
+    "PUSHOVER (B): \"Measuring what ChatGPT tells shoppers about a brand is new work for me so two brands get it at no charge\". Frames free as inexperience instead of a trade for a case study.",
+    "PUSHOVER (both): \"I can't promise the numbers move.\" / \"I haven't run your numbers and can't promise they move.\" Honest, but placed next to the ask with nothing guaranteed beside it, so it reads as low confidence.",
+    "PUSHOVER (B): \"It's a pleasure to e-meet you.\" Eager and templated.",
+    "PUSHOVER (B): \"There is no contract and paid work happens only if you ask.\" Stacked reassurances sound like pre-emptive apology. One is enough."
+   ],
+   "quotes": [
+    "Two hundred million. And this is new work for you. Pick one.",
+    "Who is this guy? No company, no link, nothing I can look up.",
+    "If you'd actually asked ChatGPT about us and shown me the answer, I'd be reading the second paragraph.",
+    "Free pilot, thirty-minute call, deadline in nine days. I've had this exact email from four SEO shops.",
+    "He rebuilt my page? Fine, but I'm not opening a PDF from a stranger on December 30.",
+    "At least he says reply no and he'll stop. No. Done."
+   ],
+   "change_notes": [
+    "Length: first touch body is 153 words plus a slot capped at 16 (limit 170). Follow-up body is 123 words plus a slot capped at 16 (limit 140). Both slots must stay within their caps or the emails go over.",
+    "NOT FIXED, needs Jerry's decision: the $200M line is kept word for word because the brief requires it, but it was the top objection (31 owners, several stopped reading there). I could not swap in a named employer or client without inventing one. What I did change is the sentence after it: 'new work for me so it's free' is gone, which removes the contradiction owners pointed at. If Jerry can name one checkable employer or client, that should replace or follow the figure.",
+    "NOT FIXED, same reason: the signature still reads 'AI Business Consultant' with no company, phone, city or LinkedIn (27 owners could not vet the sender, and the title alone triggered deletes). The brief fixes the signature and bans links. Adding a phone number and city under the name would be the cheapest fix if Jerry approves it.",
+    "'No evidence the problem exists for my brand' (22): the follow-up slot is now one real ChatGPT answer about the brand, followed by 'That's one answer on one day' so it does not pose as a measurement. Jerry has to run that query himself for each brand before sending. If he does not, use a new site fact in the slot and delete the two sentences after it.",
+    "'Attachment from a stranger' (22): the first-touch slot now carries the old line and the rebuilt line in plain text, so the proof lands without opening the file. Name the attachment after the brand and page (for example '[Brand] returns page rebuild.pdf').",
+    "'Free means a catch' (24) and the pushover flags: free is now stated as a trade ('It's free because I want two published case studies'), the kickoff is 'no pitch', and the follow-up says 'nothing is owed after day 60'. The stacked reassurances are cut. No price is given because the brief forbids one, although stating the later price was what flipped 3 owners. 'I can't promise' now sits beside something certain (the measurement and the rebuilt page are theirs regardless).",
+    "Gatekeeper objection (31) and the deadline flag (22): both emails end with a one-line job for whoever triages the inbox, which the follow-up lacked. 'I choose the two by January 9' became 'I work alone and pick the two by January 9', so the date reads as a capacity limit. Send the first touch January 4 to 6 and the follow-up about three days later, not December 30. Where the owner's first name is known and differs from the addressee, replace 'the owner' with it."
+   ],
+   "review": {
+    "rule_violations": [
+     "FOLLOW-UP, paragraph length: the closing paragraph has four sentences against the 1-3 limit: \"I work alone and pick the two by January 9. Reply yes and I'll send times. Reply no and I won't email again. If you triage this inbox, pass this to the owner.\" Fixed by moving the triage sentence to its own paragraph, with no wording change.",
+     "FIRST TOUCH, comma before 'and': \"I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.\" This breaks the no-comma-before-and rule, but it is the credibility line Jerry asked to keep verbatim, so I left it unchanged. Jerry decides whether to drop the comma.",
+     "FOLLOW-UP, opener rule ('plain specific fact about the brand, then credibility'): the opener is a fact about the brand, but no credibility line follows. I read the credibility line as a first-touch requirement and did not repeat the $200M sentence in the thread. Not changed.",
+     "WORD COUNTS (body only, greeting and signature excluded, bracketed slot counted at its 16-word maximum, hand-counted): FOLLOW-UP is 137 words, or 139 if the '1.' and '2.' markers count, against a limit of under 140. FIRST TOUCH is 167 words, or 169 with the markers, against a limit of under 170. Both pass with one to three words of headroom, so a slot over 16 words or a multi-word brand name in place of [Brand] can push either over.",
+     "No other violations found in either email: no em or en dashes, no Oxford commas, no filler words, no banned phrases, no links, no slop vocabulary, no 'X, not Y' lines. Greeting, 'It's a pleasure to e-meet you.' (first touch only), numbering, bold key sentence and sign-off are all correct."
+    ],
+    "honesty_problems": [
+     "FOLLOW-UP: \"nothing is owed after day 60\" states a fixed end date. The offer says the second measurement comes after \"about 60 days\", and Jerry has set no day-60 cutoff. Fixed to \"nothing is owed after the pilot\" (same word count).",
+     "FIRST TOUCH: \"Fixes arrive as drafts you approve\" overstates the approval. Only fixes on the brand's own pages come as drafts the brand approves; fixes on outside pages do not pass through the brand. Fixed to \"Edits arrive as drafts you approve\" (same word count, matches the follow-up).",
+     "FOLLOW-UP, opening slot: this is only honest if Jerry ran that exact ChatGPT question himself and reports the named brands accurately. It must not be filled with an invented or paraphrased answer. It sits close to the constraint that he has measured no brand's AI visibility, but \"That's one answer on one day.\" keeps it from implying he has numbers, so I kept it.",
+     "FOLLOW-UP, subject \"Re: A rebuilt [Brand] page, attached\": honest only if it is sent as a real reply in the original thread. A new message with a typed \"Re:\" would be a false implication of prior correspondence. No text change.",
+     "BOTH: \"with no pitch\" is a promise that the offer text does not state. It is consistent with \"paid work comes later only if they want to continue\" and with no price in the email, so I kept it. Jerry has to keep the kickoff pitch-free.",
+     "FOLLOW-UP: \"Reply no and I won't email again.\" is a binding commitment. Kept, but anyone who replies no has to come off the list.",
+     "FIRST TOUCH: the $200M credibility line is Jerry's own claim, unverified here and left as written. \"Helped multiple companies grow by more than $200M\" does not say whether that is combined or each, or revenue or valuation. A sceptical owner may ask, so Jerry should be ready to back it.",
+     "Checked and clean in both emails: no guarantee of mentions, rankings, traffic, sales or ROI; no invented clients, results, testimonials or statistics; no claimed affiliation with OpenAI, Google or Shopify; no password request; no price. The urgency matches the constraints: one person, two brands, January start, chosen by January 9."
+    ],
+    "tone_problems": [
+     "FOLLOW-UP reads as a template next to the first touch. Five sentences repeat almost word for word: \"yours either way\", \"It's free because I want two published...\", \"If you're satisfied I publish the before and after numbers and a short quote.\", \"I work alone and pick the two by January 9.\", \"Reply yes and I'll send times.\" Not rewritten, because the brief was to change nothing beyond fixes and the count leaves no room. Worth varying in the next pass.",
+     "FOLLOW-UP stacks six reassurances (never need a password, yours either way, no pitch, nothing owed, can't promise, yours regardless) against one line of selectivity (\"pick the two by January 9\"). Each answers a real objection and none begs or apologises, so it is not pushover wording. The balance still leans towards defending the offer over choosing partners. Left unchanged.",
+     "FOLLOW-UP sentence shapes: six sentences use the same 'A and B' compound (\"Edits arrive... and I never need\", \"The kickoff is... and nothing is owed\", \"I work alone and pick\", \"Reply yes and\", \"Reply no and\", plus \"the before and after numbers and a short quote\"). This is a mild breach of the vary-sentence-shapes rule. Left unchanged.",
+     "BOTH: \"If you triage this inbox, pass this to the owner.\" is direct and fine. In the follow-up, \"this inbox, pass this\" repeats \"this\" and the follow-up has no attachment to pass on. Re-attach the rebuilt page to the follow-up so a forwarded copy carries it. No text change.",
+     "No needy, apologetic, gushing or arrogant lines found in either email. There is no \"no worries\", \"I'd love to\", apology for emailing or compliment tacked onto the opener."
+    ]
+   }
+  },
+  {
+   "round": 3,
+   "reads": 250,
+   "followup": {
+    "yes": 10,
+    "no": 27,
+    "ig": 213
+   },
+   "first_touch": {
+    "yes": 6,
+    "no": 12,
+    "ig": 232
+   },
+   "top_objections": [
+    {
+     "objection": "The $200M claim is unverifiable and contradicts the rest of the email. Someone who grew multiple companies by $200M this year would not work alone, work for free, or need two case studies. Readers concluded the number is inflated and discounted everything after it. It also has to be literally true and provable if anyone asks.",
+     "count": 31,
+     "which_email": "B",
+     "offending_line": "I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.",
+     "what_would_flip": "Cut it, or replace it with one checkable fact: a named employer or client, a role, and one specific result. Then say plainly that this AI-visibility offer is new, which is why it is free. Email A has no such claim and did better."
+    },
+    {
+     "objection": "Not my call and no reason to bother the owner. A gatekeeper's real decision is forward or delete, not reply. 9 of the 50 forwarded Email A and 7 forwarded Email B, but only 1 forward per email turned into a yes. The rest deleted or archived as vendor solicitation.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "If you triage this inbox, pass this to the owner.",
+     "what_would_flip": "Give the gatekeeper a one-line reason they can paste when forwarding, e.g. 'Worth 20 seconds: ChatGPT named [Competitor] and not us for [question]'. Put the ChatGPT finding in the subject line so the forward sells itself. Address the owner by first name so it does not read as a blast to info@."
+    },
+    {
+     "objection": "The $200M claim is not believable from a solo consultant who is working for free to get his first two case studies. It contradicts the reason given for the free offer and reads like the inflated numbers their last agency used. If the figure cannot be documented it should not be sent at all.",
+     "count": 31,
+     "which_email": "B (first touch)",
+     "offending_line": "I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.",
+     "what_would_flip": "Delete the number. Replace with one checkable sentence: a named past employer or client, what he did there, and a LinkedIn or site link in the signature. Six of the 31 said a verifiable background line would have earned at least a look at the attachment; one would have replied yes."
+    },
+    {
+     "objection": "Who is this person. No company, no site, no LinkedIn, no past client, no phone. 'I work alone' with nothing to check reads as a guy with a laptop.",
+     "count": 29,
+     "which_email": "Both",
+     "offending_line": "I work alone and pick the two by January 9.",
+     "what_would_flip": "One line of verifiable identity (LinkedIn URL, school or employer, city) in the signature. This was the single most common flip condition: 9 people said they would have looked him up, and 2 of those said a credible profile would get a yes on A."
+    },
+    {
+     "objection": "No way to verify the sender in ten seconds. There is no company, no site and no named past client, and the title is generic. Several checked the signature, found nothing and archived.",
+     "count": 27,
+     "which_email": "both",
+     "offending_line": "AI Business Consultant",
+     "what_would_flip": "A signature that survives a search: a specific title, where he worked or studied, and a phone number. One clause of real background in the body ('I spent X years doing Y at Z')."
+    },
+    {
+     "objection": "The word AI in the title and intro triggers the same reflex as 'SEO expert' did: a vague label with no trade behind it.",
+     "count": 27,
+     "which_email": "Both",
+     "offending_line": "AI Business Consultant",
+     "what_would_flip": "Drop the title or change it to something descriptive of the task ('I measure what ChatGPT says about brands'). Lead with the specific answer about their brand, not the label. Would move about 4 from delete-on-sight to reading the body; no direct yes flips on its own."
+    },
+    {
+     "objection": "No way to verify who the sender is. There is no website, LinkedIn, company name or phone, and 'AI Business Consultant' is a title anyone can type.",
+     "count": 26,
+     "which_email": "Both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "A signature with a LinkedIn URL, a domain email, a city and one line on background. Most owners will spend ten seconds checking a stranger and found nothing to check. Would move 2 ignores to yes across both emails."
+    },
+    {
+     "objection": "No way to check who this is. The signature has no website, LinkedIn, phone, company name or city, and 'AI Business Consultant' is a title anyone can type.",
+     "count": 26,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "Add a LinkedIn URL and a phone number to the signature, plus one line of real background (school, former employer or a named reference). Two owners said they would have replied if they could look him up in 20 seconds."
+    }
+   ],
+   "flags": [
+    "ARROGANT / not credible: 'in 2026 I've helped multiple companies grow by more than $200M.' Unverifiable, oddly worded ('multiple companies', 'more than'), and contradicts the free solo offer. Biggest single trust-killer in Email B. If it is not strictly and provably true as written it should not be sent at all; if it is true, it needs a name attached.",
+    "PUSHOVER: 'It's a pleasure to e-meet you.' Eager, template-sounding filler ahead of the one line that matters.",
+    "PUSHOVER (mild): 'The rebuilt page ... is yours either way' appearing bolded in both emails plus 'You keep the measurement regardless' plus 'nothing is owed after the pilot.' Three separate reassurances that it is free tips from generous into anxious. Say it once.",
+    "PUSHOVER (mild, B only): 'I haven't measured [Brand] yet and can't promise movement.' Two admissions in one sentence right after a $200M boast. In A the equivalent line ('I can't promise they move but the measurement is yours regardless') reads as honest because real evidence precedes it.",
+    "ARROGANT (mild): 'I work alone and pick the two by January 9.' 'I pick' positions an unknown sender as the selector, and several owners bristled. 'I'm starting two in January' keeps the scarcity without the posture.",
+    "ARROGANT (mild): 'If you triage this inbox, pass this to the owner.' An instruction to someone's staff from a stranger. The intent is right, the imperative is not."
+   ],
+   "quotes": [
+    "Two hundred million and you're working for free out of a Gmail. Pick one.",
+    "Okay, that ChatGPT answer stings. Why is [competitor] in there and we're not?",
+    "'No pitch.' Sure. That's what the last three agencies said before the 40-slide deck.",
+    "I'm not opening a PDF from a guy I can't find on LinkedIn on December 30th.",
+    "January 9? Buddy, I'm not picking anything by January 9 except which returns to refund.",
+    "At least he says he can't promise it moves. First honest sentence I've read from one of these all month."
+   ],
+   "change_notes": [
+    "$200M claim (top objection, about 100 mentions): I kept Jerry's line word for word because his rules require it, and added one sentence after it: 'This AI measurement work is new, which is why two brands get it free.' That removes the contradiction between the number and free solo work, and answers the 'if you were good you would not email me' reflex. It does not make the number checkable. Jerry should send the line only if he can document it when asked, and the simulation says a named employer or client would do more than the figure. I did not invent one.",
+    "'Free means I am the product' (24): removed 'no pitch' and 'nothing is owed', which matched the last agency's free-audit wording. Both emails now state the exchange as a trade (numbers and fixes for a published before/after and quote) and say no proposal is sent unless the owner asks. No price is stated.",
+    "Gatekeeper forwards (31): replaced 'If you triage this inbox, pass this to the owner' with a pasteable one-line reason in quotes. The new subject line names the brand and the rewritten line so a forward explains itself. The follow-up stays a 'Re:' of the first subject to keep the thread, so the ChatGPT finding sits in its first sentence instead of the subject.",
+    "'My agency already covers this' (22): the follow-up's point 1 now tells the owner to ask their agency for the number and says Jerry hands the agency the measurement and fix list if they lack it. The first touch now says 'you or your agency approve', which it was missing. The follow-up also drops the redundant 'the measurement is yours regardless' to stay at 139 words; the first touch is 169.",
+    "Unsolicited attachment (22) and vague-audit pattern: the old and rebuilt line stay in the body as the opener so the proof is seen without opening the PDF, and the attachment is described as the full page the reader may keep. No 'audit', 'errors' or 'issues' wording, no competitor-fear opener, no acronyms, and the first touch still says Jerry has not measured the brand.",
+    "Unresolved, for Jerry to decide. (a) 'Who is this person' (about 108 mentions) was the most common flip condition. The signature format is fixed and I will not invent a phone number, city or employer, so the only change is that the kickoff is now a video call. A phone number and one real background clause would move more replies than any wording here; a LinkedIn URL conflicts with the no-links rule. (b) 'It's a pleasure to e-meet you' is kept per his rule, though 21 readers flagged it and 5 stopped reading there. (c) 'I work alone' is cut from the first touch, where it read as 'a guy with a laptop', and kept in the follow-up. (d) The research supports holding first-touch sends until the first full week of January, which leaves only days before the January 9 decision date. (e) 'Reply no and I won't email again' has to be honoured on every sequence and sending address."
+   ],
+   "review": {
+    "rule_violations": [
+     "No hard violation of the mechanical writing rules in either email. Checked line by line: no em or en dashes, no Oxford commas, no comma before and/but/or/so/yet, no filler words, no banned phrases, no 'X, not Y' lines, no rhetorical triads, every paragraph 1-3 sentences, correct greeting and sign-off, the e-meet line only in the first touch, the credibility line intact, numbering as '1.' and '2.', the rebuild sentence bold in both, and no links.",
+     "Word count, follow-up body: 137 words with the bracketed opener at its 16-word maximum (limit: under 140). Only 2 words of headroom, so a multi-word brand name or a 17-word opener breaks the limit. Corrected version: 139.",
+     "Word count, first-touch body: 168 words with the bracketed opener at its 16-word maximum (limit: under 170). Only 1 word of headroom. Corrected version: still 168.",
+     "Risk in the unfilled first-touch placeholder '[16 words at most: one plain fact from [Brand]'s page, then the old line and the rebuilt line.]': a fact, an old line and a new line in 16 words is very tight. Whoever fills it must keep it a plain fact and must not add a verdict on the brand (the banned 'fact plus the writer's opinion' pattern).",
+     "Outside the stated rules, for Jerry to decide: the first touch has no opt-out line (the follow-up has 'Reply no and I won't email again.'). Cold commercial email generally needs an opt-out and a postal address. I did not add one because the first touch has almost no word budget left."
+    ],
+    "honesty_problems": [
+     "Follow-up, '1. Ask your agency for this number.' There is no number in the email, only one ChatGPT answer, and Jerry has not measured any brand. 'This number' implies he holds a figure for them. Fixed to 'Ask your agency how often ChatGPT recommends [Brand].'",
+     "Follow-up, 'If not I hand them the measurement and fix list.' This reads as an unconditional promise to every recipient, but only the two chosen brands get the measurement. Fixed to 'If not the pilot supplies the measurement and fix list.'",
+     "Follow-up, 'you approve every edit and keep the measurement.' The offer has the brand approving drafts on its own pages only; Jerry also makes fixes on outside pages, which the brand does not approve. 'Every edit' overstates. Fixed to 'you approve edits to your pages'.",
+     "First touch, 'Fixes arrive as drafts you or your agency approve'. Same overstatement: only fixes to the brand's own pages arrive as drafts. Fixed to 'Page fixes arrive as drafts you or your agency approve'.",
+     "First touch, '2. In January I measure how often ChatGPT, Gemini and one more AI assistant recommend [Brand]'. Stated as something that will happen for this reader, when it happens only for the two brands chosen. Fixed to 'The January pilot measures how often...' (same word count).",
+     "Both emails, 'Reply yes for a 30-minute video call.' The offer specifies a 30-minute kickoff call; 'video' is an added requirement not in the constraints. Fixed to '30-minute call' in both.",
+     "Nit, left unchanged: the forward lines say 'free pilot decided January 9' and 'two brands picked January 9', while the commitment is to choose BY January 9. The body of each email says 'by January 9' correctly, and adding 'by' would push the follow-up to 140 words.",
+     "Left unchanged because the rules forbid altering it: 'in 2026 I've helped multiple companies grow by more than $200M.' I cannot verify this and it is ambiguous (each company or combined, revenue or valuation). Jerry owns that claim. The next sentence, 'This AI measurement work is new', correctly stops the reader assuming the $200M came from this service; keep those two sentences together.",
+     "Sending conditions, not text problems: the follow-up opener must be an answer Jerry ran himself, reported accurately even when [Brand] was named. The January 9 deadline becomes false if either email goes out after January 9. 'Reply no and I won't email again' is a promise he must keep. The first touch says the rebuilt page 'is attached', so the file must be attached, and the follow-up should re-attach it instead of linking.",
+     "Confirmed clean: no guarantee of mentions, ranking, traffic, sales or ROI; no invented clients, results, testimonials or statistics; no claimed affiliation with OpenAI, Google or Shopify; no password request; no price stated. 'I haven't measured [Brand] and can't promise movement' and 'That's one answer on one day' are accurate and should stay."
+    ],
+    "tone_problems": [
+     "No pushover language in either email: no apology for emailing, no 'no worries if not', no 'I'd love to', no gushing, no begging. 'I choose two brands by January 9' and 'Reply yes for...' put Jerry in the choosing seat, and the free work is framed as an exchange ('The trade:').",
+     "Follow-up, 'If they have it, ignore me.' Borderline: it could read as self-effacing, but in context it is a confident challenge to the agency. Kept, shortened to 'If they know, ignore me.' to match the reworded question.",
+     "Follow-up, 'Reply no and I won't email again.' Not a pushover line; it is a clean opt-out that reads as self-assured. Kept.",
+     "First touch, 'I haven't measured [Brand] and can't promise movement.' As a stand-alone paragraph just before the ask it is the weakest beat in the email. Kept as is because the honesty constraints need it and it is stated flatly, without apology.",
+     "Template feel across the pair, left unchanged: both emails reuse 'The trade:', 'yours either way', 'Not your call? Forward it with:' and the identical sentence 'If you're satisfied I publish the before and after with a short quote.' Someone who gets both will notice. I left it because restating the terms identically is defensible and rewording would break the follow-up word limit. If Jerry wants variation, the publish sentence in the follow-up is the one to reword.",
+     "'If you're satisfied I publish the before and after' asserts publication instead of asking permission, as the offer puts it. It reads as confident, and the condition (their satisfaction) is stated, so I left it.",
+     "Nothing arrogant found. The agency point could have read as a dig; the corrected wording ('If they know, ignore me') keeps it a fair test."
+    ]
+   }
+  },
+  {
+   "round": 4,
+   "reads": 250,
+   "followup": {
+    "yes": 9,
+    "no": 30,
+    "ig": 211
+   },
+   "first_touch": {
+    "yes": 5,
+    "no": 12,
+    "ig": 233
+   },
+   "top_objections": [
+    {
+     "objection": "No way to check who the sender is: no company, no website, no LinkedIn, no phone, and a generic title. Family-brand CEOs judge the sender before the offer.",
+     "count": 34,
+     "which_email": "both",
+     "offending_line": "Jerry Vixamar / AI Business Consultant",
+     "what_would_flip": "Signature with a LinkedIn link, a city, a phone number and one line of background (school or prior firm). A mutual connection or 'I buy your product' would flip 3 or 4 of them outright."
+    },
+    {
+     "objection": "Not my decision, and my job is to keep vendor pitches away from the owner. Silent forwards are counted as ignore: 5 of the 44 ignores on Email A and 6 of the 47 on Email B forwarded without replying. The forward script was used by most who forwarded, so it works, but only for readers who already half-believed the email.",
+     "count": 31,
+     "which_email": "both",
+     "offending_line": "Not your call? Forward it with: \"Free pilot for a case study, two brands picked January 9.\"",
+     "what_would_flip": "Move the forward line to the top two lines, since a gatekeeper decides in about five seconds. Make the forward text say what the owner gets rather than the deadline, e.g. \"He ran ChatGPT on our category, we weren't named, he's offering to measure it free.\" Addressing the owner by name in the body would also let the gatekeeper see it is not a blast."
+    },
+    {
+     "objection": "The $200M claim is not believed. A solo consultant with no named client, no link and no number they can check sounds exactly like the agency that burned them. It also clashes with 'this work is new' and 'free' two lines later.",
+     "count": 31,
+     "which_email": "B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Replace it with one checkable fact: a named employer or client, a role and one specific result ('I ran X at Y; revenue went from A to B'). If nothing can be named, cut the line and let the rebuilt page carry the credibility. Four people said they would have opened the PDF if this sentence were not there."
+    },
+    {
+     "objection": "Unverifiable big-number claim with no named client; reads as inflated, and it clashes with 'I work alone' and 'this work is new'. Most stopped trusting the email at this line.",
+     "count": 31,
+     "which_email": "B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Replace it with one checkable fact: a named employer or client, the role held, and one number tied to it. If nothing can be named, cut the line and let the rebuilt page carry the credibility. A LinkedIn URL in the signature would let them verify in 20 seconds."
+    },
+    {
+     "objection": "The title alone gets it deleted. 'AI Business Consultant' appears twice in B's body and signature and once in A. This segment filters on the word AI before reading the offer.",
+     "count": 27,
+     "which_email": "both",
+     "offending_line": "I'm Jerry Vixamar, an AI business consultant / signature: AI Business Consultant",
+     "what_would_flip": "Drop the title from the signature and describe the job in plain terms ('I measure what ChatGPT says about brands and fix the wrong facts'). Let ChatGPT be the only AI word, since it is a thing their customers use rather than a label on the sender."
+    },
+    {
+     "objection": "Free means a sales funnel. They were given a 'free audit' before and it ended in a retainer pitch. 'No proposal unless you ask' helps a little but they have heard that too.",
+     "count": 24,
+     "which_email": "both",
+     "offending_line": "This AI measurement work is new, which is why two brands get it free. / No proposal unless you ask.",
+     "what_would_flip": "State the later price or range up front and say the pilot ends at day 60 with nothing owed ('After 60 days it ends. If you want to continue it is $X a month. Most won't need to.'). A stated price makes free read as a deliberate trade instead of bait."
+    },
+    {
+     "objection": "The $200M claim is unverifiable and reads like a scam signal. A solo consultant with no company name who claims $200M in growth and then gives work away free does not add up; several marked it as phishing or spam on this line alone.",
+     "count": 22,
+     "which_email": "Email B",
+     "offending_line": "in 2026 I've helped multiple companies grow by more than $200M",
+     "what_would_flip": "Replace it with one checkable fact: a named employer or client, or a LinkedIn URL in the signature. If the number stays, say whose revenue it was and in what role. If it cannot be named, cut it; the email is more believable without it."
+    },
+    {
+     "objection": "Timing: December 30, year-end close, out of office or clearing the inbox by deletion. A January 9 deadline falls in their first week back.",
+     "count": 22,
+     "which_email": "both",
+     "offending_line": "I choose two brands by January 9.",
+     "what_would_flip": "Send January 5 to 7 with a decision date about two weeks later, or keep the send date and move the deadline to January 16 or 23."
+    }
+   ],
+   "flags": [
+    "ARROGANT (Email B): \"in 2026 I've helped multiple companies grow by more than $200M\" - the single most damaging line; reads as a boast that cannot be checked and makes the free offer look suspicious.",
+    "ARROGANT, mild (Email A): \"Ask your agency how often ChatGPT recommends [Brand]. If they know, ignore me.\" - the confidence works for about a third of readers, but it presumes an agency and gives an instruction to a stranger. Rephrase as a question to the owner.",
+    "ARROGANT, mild (both): \"I choose two brands by January 9.\" - the selectivity is good and keeps it from sounding needy, but with no stated reason for the date it reads as manufactured scarcity.",
+    "PUSHOVER (Email B): \"It's a pleasure to e-meet you.\" - eager filler; delete.",
+    "PUSHOVER (Email B): \"I haven't measured [Brand] and can't promise movement.\" - honest, but standing alone as its own paragraph it reads as backing away from the offer. Pair it with what they get regardless.",
+    "PUSHOVER, mild (Email B): \"This AI measurement work is new, which is why two brands get it free.\" - frames free as a consequence of inexperience. Frame it as a trade instead: the case study is the payment."
+   ],
+   "quotes": [
+    "Two hundred million. Sure. And you're working for free on the 30th of December.",
+    "Okay, that ChatGPT answer naming the other guys and not us, that one stung. Fine, I'll read the rest.",
+    "I don't have an agency, pal. I have me and a part-time guy who does the emails.",
+    "Who is this? No company, no site. 'AI Business Consultant' is every third email I get.",
+    "'Reply no and I won't email again.' Great. No.",
+    "Free for sixty days and then what? Nobody says what it costs after. That's the part I want to know."
+   ]
+  }
+ ],
+ "research": [
+  {
+   "themes": [
+    {
+     "theme": "Coverage limits of this research (read first)",
+     "what_owners_say": "Web search worked, but Reddit, X/Twitter and Quora could not be read directly: reddit.com fetches were blocked, a Reddit mirror returned 503, Indie Hackers and MetaFilter returned 403, and no Quora or X results surfaced. The first-hand owner voices I actually read came from Shopify Community threads (store owners), one Hacker News thread (founders and engineers as recipients), one marketer's 756-email recipient study, and a roofing company marketing manager's reply quoted in a blog. Everything else is agency or vendor commentary. One r/smallbusiness thread (April 2024, asking people to stop cold-emailing SEO and web dev offers) was seen only as a search snippet, not read in full.",
+     "implication_for_email": "Treat the findings below as directional, not as a Reddit/X sentiment sample. The reluctant-owner simulation should not cite Reddit or X quotes as real, because none were read.",
+     "source_types": "Method note"
+    },
+    {
+     "theme": "Volume: owners are drowning, and the default action is block and spam-flag",
+     "what_owners_say": "Shopify store owners report being contacted by 'tens of people' daily claiming they can help with SEO and traffic, often within 24 hours of launch. Words used: 'super annoying', 'driving me insane', 'sick of it', 'hounding'. Typical action is block, mark as spam, move on. Some removed their public email entirely or posted a no-solicitation notice on the contact page. One owner replied with insults until the volume dropped.",
+     "implication_for_email": "The email is judged in about a second against a pile of identical SEO pitches. Anything that pattern-matches to 'I can help with SEO and traffic' gets spam-flagged, which also hurts sender deliverability. The opening line must not be a category pitch.",
+     "source_types": "Shopify Community threads (first-hand)"
+    },
+    {
+     "theme": "Unsolicited contact itself is read as a negative signal",
+     "what_owners_say": "Several Shopify owners and repliers state that a genuine expert 'won't reach out to you' and that legitimate developers don't spam merchants. A Hacker News commenter said being cold-contacted makes him less likely to buy and makes him doubt the after-sale service. An agency blog made the pointed version: an SEO firm that is good at its job should be getting clients through its own search visibility.",
+     "implication_for_email": "Expect the silent objection 'if you were good you would not need to email me.' The free-pilot framing has to answer it directly: say plainly that the firm is new to this vertical and choosing its first reference clients on purpose, rather than pretending to be established.",
+     "source_types": "Shopify Community, Hacker News, agency blog"
+    },
+    {
+     "theme": "Vague 'I found problems on your site' claims are the top mocked pattern",
+     "what_owners_say": "Flagged repeatedly: claims of 'errors' or 'technical issues' with no specifics, flattery about the blog followed by a warning, the pasted full URL with https://, a pasted full page title, a 'free audit' offer, and a list of points that would apply to any business. One replier noted that anyone can see a store's platform by inspecting the page, so recognising the store proves nothing. The agency blog said nearly any site has issues an SEO could point to, so 'I did an analysis' carries no weight.",
+     "implication_for_email": "State one concrete, checkable finding in the email body, something the owner can verify in under a minute and that could not be said of another company. Do not gate the finding behind a call. Avoid the words 'audit', 'errors' and 'issues' as teasers.",
+     "source_types": "Shopify Community, agency blogs"
+    },
+    {
+     "theme": "Guarantees and income claims read as scam",
+     "what_owners_say": "A pitch promising $8,000 to $10,000 in sales in 30 days was cited as an obvious scam; a replier said a legitimate expert 'will stay away from income claims.' The 756-email study's author treated ROI guarantees, gift cards and free trials as attempts to buy attention. The 'first page of Google' promise was dismissed as a meaningless metric (search snippet only).",
+     "implication_for_email": "No guarantees, no revenue numbers, no rank promises. State what will be done and what will be measured, and admit what cannot be promised. Restraint reads as competence.",
+     "source_types": "Shopify Community, recipient study, agency blogs"
+    },
+    {
+     "theme": "AI search / 'you are not in ChatGPT' pitches are already a recognised scam genre",
+     "what_owners_say": "A roofing company marketing manager who got an unsolicited 'you are not showing up in ChatGPT' email with a guarantee replied that the AI SEO ChatGPT stuff is a scam and told the sender to start an agency that helps people. The write-up then checked the sender: throwaway .info domain, broken site, 4 LinkedIn followers, no reviews, mismatched locations. A separate article lists the tells: 'your competitors show up in ChatGPT and you don't', acronym stacks (GEO, AEO, AIO, LLMO), 'proprietary AI placement', urgency, guarantees. Its suggested test: ask an AI assistant who the agency is.",
+     "implication_for_email": "Do not open with competitor-fear about ChatGPT, do not use GEO/AEO acronyms, do not guarantee placement. If AI search is mentioned, show the actual prompt and the actual answer returned, and say outputs vary. Expect recipients to look the sender up: send from the real domain, with a working site, a real LinkedIn and consistent details.",
+     "source_types": "Blog quoting a recipient (BlitzMetrics, itself a vendor), Stork.ai article"
+    },
+    {
+     "theme": "Fake personalisation is worse than none",
+     "what_owners_say": "In the 756-email study 84% used the recipient's name, many with wrong names or irrelevant details; one congratulated the author on a certification earned six years earlier. Senders also pitched services the author's own agency sells, which read as 'tone deaf'. Hacker News recipients delete anything that looks like a mail-merge, has a wrong company name or grammar errors.",
+     "implication_for_email": "A compliment about the company followed by a pivot is the template signature. Lead with an observation about their business that is useful to them, not praise. Check that the prospect does not already sell or run the thing being offered.",
+     "source_types": "Recipient study, Hacker News"
+    },
+    {
+     "theme": "Phrases and follow-up habits that annoy",
+     "what_owners_say": "Named in the recipient study: 'a quick chat' (the most common ask, 145 of 756), clickbait subject lines such as 'Want To Put This On Ice?', guilt follow-ups referencing 'my last email' or the message getting buried, attempts to reach colleagues, and personalised video. Average thread was nearly three emails; one sender sent 15. The author's summary was that senders do not accept no or silence. Only 19% offered a way to opt out.",
+     "implication_for_email": "Avoid 'quick chat/quick call', 'bumping this', 'circling back', 'did you see my last email'. Each follow-up must add a new fact or finding. Cap the sequence at two or three and include a plain one-line opt-out that is honoured immediately.",
+     "source_types": "Recipient study (published by GetResponse, a permission-email vendor)"
+    },
+    {
+     "theme": "Not stopping after a no is what gets a sender permanently blacklisted",
+     "what_owners_say": "Hacker News commenters said persistence after a refusal is the main irritant, and that a respectful retreat is what keeps a vendor from being blacklisted for good. One said a vendor stopped once told directly why the product did not fit. Shopify owners noted senders who kept emailing after being declined.",
+     "implication_for_email": "Removal requests must be honoured across every sequence and every sender address, with no 'just one more' reply. This bears directly on the removal request mentioned in the coordinator's background.",
+     "source_types": "Hacker News, Shopify Community"
+    },
+    {
+     "theme": "How owners verify a stranger",
+     "what_owners_say": "Checks named by Shopify owners: a real website, a business domain rather than Gmail, a listing in a recognised directory, forum or public activity, samples of past work, and willingness to get on a video call (one sender who dodged a call was judged a scam). Asking for store access or payment by PayPal early was a red flag. Trust-building items named: transparent methodology and past work samples.",
+     "implication_for_email": "A firm with no case studies yet cannot pass the 'past work' test, so substitute: the actual work product for this prospect attached to the email, a named person with a verifiable profile, and no request for access or money up front. Offer a call as available, not as the gate.",
+     "source_types": "Shopify Community"
+    },
+    {
+     "theme": "Holiday-period sending",
+     "what_owners_say": "I found no first-hand owner posts about being pitched over the holidays. What exists is vendor data seen in search snippets only: Christmas-week out-of-office rates around 6% versus a 2.7% median (ZoomInfo), meetings at about 22% of a normal week (Gong via a vendor), December the lowest cold-email reply month in one study (Belkins), and a rebound in the first half of January. One guide said holiday-deal framing reads as out of touch in a B2B inbox.",
+     "implication_for_email": "Today is 26 December. Evidence supports holding new first-touch sends until the first or second full week of January rather than sending into Christmas week; there is no evidence either way on annoyance. Skip holiday greetings and year-end urgency hooks. For ecommerce contacts, late December is also returns and post-peak cleanup, which is inference, not something I read.",
+     "source_types": "Vendor data via search snippets (not read in full)"
+    }
+   ],
+   "what_gets_replies": [
+    "Short and specific: Hacker News recipients said they prefer brief emails that show the sender did homework, because those save time rather than add work.",
+    "The offer has to be explainable in the email itself: one HN commenter will only engage if the product 'can be explained by e-mail' and otherwise wants off the list.",
+    "A concrete, actionable insight about the recipient's own site: the one exception an otherwise 'never reply' agency blog allowed was a message that is personal and contains a specific, usable finding.",
+    "One small ask instead of a meeting, deck or several links (Entrepreneur piece by an SEO agency founder, sender-side advice, not owner testimony).",
+    "One or two spaced follow-ups that add something new; more than that was described as harassment (same sender-side source). The recipient study confirms long chains are resented.",
+    "Accepting a no cleanly: HN commenters said a graceful retreat is what keeps the door open later.",
+    "Verifiable identity: real domain, working website, findable people, samples of work, and willingness to take a video call (Shopify owners' own checklist).",
+    "Caveat: the 756-email recipient reported that no cold email had ever worked on them, so there is a segment that will not reply regardless of wording.",
+    "Search snippets only, not read in full: an Indie Hackers post reporting that naming a specific finding beat describing services, and that a 'we do everything' pitch got zero replies."
+   ],
+   "free_work_reactions": [
+    "I found no first-hand business owner reactions to an agency offering free work in exchange for a testimonial or case study. Searches returned sender-side templates and agency advice only. Treat everything below as adjacent evidence.",
+    "'Free' already has a bad association in this inbox: the 'free audit' is listed as a standard tell of a template SEO pitch, and the 756-email recipient lumped 'free trial' offers with gift cards and ROI guarantees as attempts to buy attention.",
+    "Shopify owners treat early requests for store access (collaborator codes) as a scam sign, so a free engagement that opens with 'give us access' will trigger that reflex.",
+    "Owners in the Shopify threads described feeling embarrassed after initially believing unsolicited offers were genuine help, which suggests a free offer from a stranger raises the 'what is the catch' guard rather than lowering it. This is my inference from their accounts, not a quoted reaction to a free pilot.",
+    "Agency-side commentary seen in search snippets only: free work can signal the work is not worth paying for; it should be 'strategically free, never secretly free'; and the exchange (case study permission and the client's participation) should be explicit up front. One consultant reportedly landed his first case study this way.",
+    "One real-world example of the exact offer (a media buyer offering two free client slots for a case study on Blind) drew no replies at all, and a year later he was still posting that one spot was left. A single data point, but it shows the offer alone does not pull.",
+    "Working conclusion for the copy: state the trade plainly (free scope, fixed duration, what the firm gets in return, a small number of slots, why this company was picked) so the catch is named by the sender before the owner has to guess it. That framing is my recommendation, not something owners were observed saying."
+   ],
+   "sources": [
+    "https://community.shopify.com/t/need-advice-on-all-of-the-shopify-experts-who-are-flooding-my-email/632218 (read)",
+    "https://community.shopify.com/t/seo-strategist-or-scam/408148 (read)",
+    "https://community.shopify.com/t/why-am-i-getting-so-many-unsolicited-messages-after-starting-my-shopify-store/190913 (read)",
+    "https://community.shopify.com/t/how-do-i-stop-seo-offers-from-flooding-my-new-websites-inbox/303712 (read)",
+    "https://community.shopify.com/t/seo-why-am-i-getting-dozens-of-emails-daily-from-seo-specialists/404230 (read)",
+    "https://news.ycombinator.com/item?id=7110588 (read; 2014 thread)",
+    "https://www.getresponse.com/blog/cold-email-research (read; vendor-published recipient study)",
+    "https://altitudemarketing.com/blog/should-you-respond-cold-seo-emails/ (read; agency blog)",
+    "https://blitzmetrics.com/ai-seo-scam-chatgpt-rankings/ (read; vendor blog quoting a recipient)",
+    "https://www.stork.ai/blog/ai-seo-into-chatgpt-scam (read)",
+    "https://www.entrepreneur.com/building-a-business/ive-read-thousands-of-cold-pitches-here-are-the-3-habits-that-separate-a-reply-from-the-trash-folder (read; sender-side)",
+    "https://www.teamblind.com/post/offering-free-ppc-services-tbhtpzrt (read)",
+    "Search snippet only, page not read: https://lr.us.psf.lt/r/smallbusiness/comments/1bwkzv2/can_we_stop_with_the_cold_emailing_offering_seo (503)",
+    "Search snippet only, page not read: https://www.indiehackers.com/post/i-cold-emailed-172-small-businesses-offering-seo-fixes-week-1-results-5b40eb4c92 (403)",
+    "Search snippet only, page not read: https://pipeline.zoominfo.com/sales/out-of-office-reply-rates",
+    "Search snippet only, page not read: https://belkins.io/blog/cold-email-response-rates",
+    "Search snippet only, page not read: https://prospeo.io/s/scheduling-sales-meetings-during-holidays",
+    "Search snippet only, page not read: https://sakasandcompany.com/?p=10908",
+    "Search snippet only, page not read: https://getflywheel.com/layout/make-sure-working-for-free-actually-pays-off/",
+    "Blocked, not read: old.reddit.com (fetch refused), ask.metafilter.com/383088 (403), searchengineland.com/how-to-spot-crappy-seo-pitches-you-can-ignore-166865 (403), martech.zone/seo-spam (403). No Quora or X/Twitter pages were reached.",
+    "Memory: no stored notes were used for these findings."
+   ]
+  },
+  {
+   "themes": [
+    {
+     "theme": "Access limits on this research (read first)",
+     "what_owners_say": "Search worked, but Reddit could not be searched or fetched at all (domain blocked to the crawler), X/Twitter returned nothing, Indie Hackers pages returned 403 so I only have search-result summaries of them, and Quora came through as search-result summaries only. Most of what I could read in full is practitioner blogs and Substack posts, plus one field study of pitches in small business Facebook groups. Genuine owner-side voices are thin: the Facebook group reactions, owners' stories retold by an agency owner at BNI meetings, and one owner's question title on JustAnswer (page itself 403). None of the sources has conversion data; it is all anecdote and opinion.",
+     "implication_for_email": "Treat the findings below as directional, not measured. If the simulation needs real Reddit owner language, someone has to paste threads in manually.",
+     "source_types": "Meta"
+    },
+    {
+     "theme": "Free reads as a lure, because owners have been burned by 'free website' offers",
+     "what_owners_say": "In the Facebook group study, 17 of 35 pitches led with something free and members were openly skeptical: one noted nobody had taken the free offer, another said the sites looked AI-generated with no SEO structure or call to action. Two UK agency posts describe the 'free website for my portfolio' post as a known lead magnet where the money comes later through compulsory hosting, paid extras, and fees to leave. An agency owner retold owners' stories from BNI meetings: one paid about 500 pounds for a site he was too embarrassed to launch, another got a site that never went live. One owner's JustAnswer question describes a free site for a positive review, after which the builder asked for $150 for a theme licence.",
+     "implication_for_email": "Say in one line why it is free and what the sender gets out of it (proof and a reference client). An unexplained free offer is assumed to hide a bill. State the total cost as zero including hosting and extras, or name any cost up front.",
+     "source_types": "Field study of Facebook group pitches; agency blogs retelling owner experiences; JustAnswer question title"
+    },
+    {
+     "theme": "Hidden costs owners fear: lock-in, access, upsell, quality",
+     "what_owners_say": "The named fears are concrete: the domain being registered in the builder's name, no admin access or backup, a platform that cannot be exported, a 'release' fee to move, monthly hosting that turns out to be mandatory, and a template site with only the logo swapped. One study did the maths that a 'free' $99/month site overtakes a $1,500 build by month 16. A provider that sells the free-upfront model itself concedes owners expect a fee, a long contract, an upsell, or a site that does nothing for the business. The JustAnswer owner had already shared control of their existing site before the payment request came.",
+     "implication_for_email": "Pre-empt ownership in plain words: they keep the domain, the files, and all logins, and can walk away with everything. Ask for no access in the first email. Name the scope so 'free' is not read as bait for paid extras.",
+     "source_types": "Agency blogs; provider FAQ-style post; field study"
+    },
+    {
+     "theme": "A testimonial condition is itself a red flag when it sounds like a positive review in trade",
+     "what_owners_say": "The field study's author flagged free-site-for-positive-review as the most serious pattern he saw, pointing to the FTC consumer reviews rule on incentives tied to a particular sentiment and Google's Maps policy against offering free goods or services for a review. He was clear he saw pitch wording only and did not claim any seller broke a rule. His point was that the business receiving the freebie carries the risk to its own Google profile. I am not offering a legal view.",
+     "implication_for_email": "Do not ask for a Google review or a 'positive' testimonial as the price. Ask for permission to publish the results as a case study, and an honest quote only if they think it was earned. Worth a quick check by the user before any wording promises or requires a review.",
+     "source_types": "Field study citing FTC and Google policy"
+    },
+    {
+     "theme": "Free signals low value and low commitment, on both sides",
+     "what_owners_say": "A service business owner argues a free estimate is fine but a free build 'smells fishy', that free makes later pricing hard to justify, and that people pay most attention to what they pay for. A pilot guide from a VC firm says unpaid pilots stall because the customer has no urgency, no internal owner, and treats it as optional. An Indie Hackers search summary quotes an agency founder calling '3 months free' a trap: free clients skip meetings, deprioritise the work, and convert under 10 percent (snippet only, not read in full). A Hacker News comment in search results says working free makes you sound less serious. A free-work agency on Starter Story also concedes people undervalue what they get free.",
+     "implication_for_email": "Put a real price on the work and say it is waived for a small number of launch partners, so the offer has a visible value. Ask the owner for a specific commitment in return (one decision-maker, a set number of short check-ins, feedback by a date). A stated obligation makes the offer look like a deal, not a giveaway.",
+     "source_types": "Owner blog; VC pilot guide; Indie Hackers and Hacker News search snippets; Starter Story interview"
+    },
+    {
+     "theme": "Weak versus selective",
+     "what_owners_say": "A copywriter's Substack says the generic 'willing to work for free as a case study, would you be interested?' message with a canned compliment reads as low effort and desperate, and that nobody wants to be a lab rat. The owner blog says new businesses give work away out of imposter syndrome. On the other side, an agency coach who used free work to enter a market with 35 clients says the provider must initiate, pick from a researched list of a dozen or more candidates, tell the prospect the spot is not guaranteed, write down the give and the get, and hold it to paid-work standards. The Facebook study credits two sellers who were honest that their track record was limited and defined exactly what their guarantee covered.",
+     "implication_for_email": "Avoid 'willing to', 'would love the chance', 'no strings attached', and 'limited slots' (15 of 35 pitches used urgency and it was mocked). Say how many partners are being taken, why this business was picked, and what is expected of them. Admit the track record is new once, plainly, then move on.",
+     "source_types": "Freelancer Substack; agency coach Substack; field study; owner blog"
+    },
+    {
+     "theme": "Scope creep and follow-through",
+     "what_owners_say": "Freelancer-side guides repeatedly say free work fails when scope is open-ended or the return never arrives: one account in search results describes two delivered sites and silence when the promised testimonial was requested. Guides recommend a fixed scope (for example a few pages and one round of changes), a cap of one to three free projects, and terms in writing. The agency coach lost a free client to another firm when his own deadlines slipped.",
+     "implication_for_email": "Offer a bounded, named deliverable with a date, not open-ended help. A short written one-pager of what each side does protects both and reads as professional.",
+     "source_types": "Freelancer guides and Substacks; search snippets"
+    }
+   ],
+   "what_gets_replies": [
+    "Showing work already done for that specific business before asking for anything. One Substack author planned free work for testimonials, but what actually got founders responding (several asked him to just handle it, one accepted $500/month on the spot) was a custom playbook built for each product and shared as a demonstration. Another calls this 'permissionless apprenticeship'.",
+    "A specific observation about their business instead of a stock compliment. The copywriter's post singles out the generic compliment opener as the tell of a template. This matches a note in the user's memory index about disliking compliment-style openers (memory index line only, note body not opened).",
+    "A stated give and get. The agency coach's version: what you deliver, what you expect back (introductions, a case study, feedback), in writing, with numbers.",
+    "Explaining the economics of why it is free. The one provider page that addressed skepticism head-on did it by stating its business model and listing the warning signs owners should check.",
+    "Answering the ownership questions before they are asked: domain in their name, full admin access, exportable, hosting optional, written scope and timeline. These are the five checks one agency tells owners to demand.",
+    "Evidence over claims: named people doing the work, a live example, results measured in booked jobs or revenue. In the Facebook study only 1 of 35 pitches had any number and only 7 showed a price.",
+    "Selectivity that is real, not theatrical: a small stated number of partners and a reason this business qualifies. Generic 'slots are limited' urgency was treated as a red flag.",
+    "Asking for a referral or introduction as part of the return. One consultant's post claims 6 free projects led to 11 paid referrals at about $2,100 each (self-reported, unverified).",
+    "A first step that costs the owner minutes, not access. Nothing I read showed owners objecting to a short conversation; the objections were to handing over logins, signing up to hosting, or being asked for a review."
+   ],
+   "free_work_reactions": [
+    "Suspicion of a later bill: owners assume free means compulsory hosting, paid extras, or a contract.",
+    "Fear of lock-in: losing the domain or being unable to move the site.",
+    "Doubt about quality: template or AI-generated sites; owners who were too embarrassed to launch what they got.",
+    "Wariness about handing over access to an existing site, then being asked for money.",
+    "Indifference: group members observing that nobody took the free offer.",
+    "Reading the sender as inexperienced or desperate when the message is generic and leads with free.",
+    "Low commitment once accepted: skipped meetings, slow feedback, work treated as optional (freelancer and investor accounts, not owner admissions).",
+    "Ghosting on the promised testimonial after delivery (freelancer account in search results).",
+    "Anchoring: a client brought in free or discounted balks at the real rate later (search-result summary of freelancer posts).",
+    "Positive reactions when the work was already visible and specific: founders asking the sender to take it over, and one agreeing to pay immediately.",
+    "Goodwill and word of mouth where the provider wanted nothing back: an agency traced most of its referrals to earlier pro bono work for nonprofits.",
+    "Respect for honesty about a short track record with clearly defined guarantees (two sellers in the Facebook study)."
+   ],
+   "sources": [
+    "https://blaksheepcreative.com/seo/artificial-intelligence/ai-agency-red-flags/ (read in full)",
+    "https://www.five12.co.uk/the-free-website-for-my-portfolio-facebook-scam-explained/ (read in full)",
+    "https://engagingmarketeer.com/who-wants-a-free-website-the-scam-going-round-facebook/ (read in full)",
+    "https://yaalconsulting.com/a-free-website-sounds-too-good-to-be-true-heres-when-it-actually-isnt/ (read in full)",
+    "https://northmacservices.com/free-no-commitment-the-1-reason-why-you-shouldnt-offer-any-free-services (read in full)",
+    "https://copywitholli.substack.com/p/nobody-wants-to-be-your-lab-rat (read in full)",
+    "https://www.brentweaver.co/p/the-case-for-free-work (read in full)",
+    "https://zerobudget.substack.com/p/i-closed-a-500-client-and-immediately (read in full)",
+    "https://finereli.substack.com/p/how-to-get-your-first-clients-for (read in full)",
+    "https://learningresourcesonline.substack.com/p/how-to-build-proof-without-working (read in full)",
+    "https://www.starterstory.com/stories/digital-butter (read in full)",
+    "https://pear.vc/how-to-run-pilots (read in full)",
+    "https://b2bleadfinder.io/blog/how-to-get-first-10-web-design-clients (read in full)",
+    "https://www.skool.com/ai-first-client-formula-8589/why-i-give-away-my-automation-for-free-then-make-4200 (post read, truncated; comments not visible)",
+    "https://www.justanswer.com/software/p86xi-guy-facebook-offered-build-free-website.html (title and search summary only; page 403)",
+    "https://www.indiehackers.com/post/how-would-you-start-a-saas-marketing-agency-with-no-clients-yet-c4b310780a (search summary only; page 403)",
+    "https://www.indiehackers.com/post/should-freelancers-offer-free-trials-5338eff6dd (search summary only; page 403)",
+    "https://www.indiehackers.com/post/why-we-re-offering-free-mvp-development-for-our-first-customers-ec61febbb8 (not readable; page 403)",
+    "https://www.quora.com/Should-freelancers-work-for-free-in-the-beginning-to-gain-clients (search summary only)",
+    "https://www.quora.com/As-a-freelancer-has-it-ever-been-worth-it-for-you-to-work-for-free-but-have-your-work-gain-more-exposure (search summary only)",
+    "https://www.quora.com/How-many-free-projects-should-I-do-as-a-freelancer-before-I-can-start-getting-paid-gigs (search summary only)",
+    "https://news.ycombinator.com/item?id=21728436 (search summary only; one of several Hacker News results, not opened)",
+    "Not accessible: reddit.com (blocked for search and fetch), X/Twitter (no results), productive.io article (404)"
+   ]
+  }
+ ],
+ "final": {
+  "followup": "Subject: Re: One line on [Brand]'s site, rewritten\n\nHi [Name],\n\n[Brand line from the list, 17 words at most.]\n\n[Only if Jerry ran it himself, 14 words at most: the buying question, the brands ChatGPT named and whether [Brand] was one.] That was one answer on one day.\n\nNot your call? Forward to [Owner] with: \"He rebuilt our page and offers a free ChatGPT measurement.\"\n\n1. Ask your agency how often ChatGPT recommends [Brand]. If they know, ignore me.\n\n**2. The rebuilt page I sent is yours either way.**\n\nThe trade: I measure [Brand] against three competitors you name, draft fixes you approve and measure again after about 60 days. If you're satisfied I publish the before and after with a short quote. Nothing is owed after.\n\nI choose two brands by January 9. Reply yes for a 30-minute call or no and I won't email again.\n\nThanks,\nJerry Vixamar\nAI Business Consultant\n\nNOTES FOR JERRY (not part of the email):\n- Body is 135 words at most with both bracketed lines at full length.\n- If you have not run a real ChatGPT answer for a brand, delete that whole paragraph including \"That was one answer on one day.\" Nothing is invented for it.\n- Changes from the tested version: the forward line moved up to the third paragraph and now names the owner and says what the owner gets; \"Nothing is owed after\" answers the free-means-funnel objection without stating a price; the trade paragraph now says what is measured.\n- \"I never need a password\" and \"I work alone\" were cut for length. Drafts-you-approve covers the access worry.",
+  "first_touch": "Subject: One line on [Brand]'s site, rewritten\n\nHi [Name],\n\nIt's a pleasure to e-meet you. [16 words at most: one plain fact from [Brand]'s page, then the old line and the rebuilt line.]\n\nI'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M. 1.2 billion people use ChatGPT every week. I measure what it says about brands.\n\nNot your call? Forward to [Owner] with: \"He rebuilt our page and offers a free ChatGPT measurement.\"\n\n**1. The rebuilt page is attached and yours either way.**\n\n2. In January I measure how often ChatGPT, Gemini and one more AI assistant recommend [Brand] against three competitors you name. Fixes arrive as drafts you approve and I measure again after about 60 days.\n\nIf you're satisfied I publish the before and after with a short quote, which is why it's free. Nothing is owed after.\n\nI haven't measured [Brand] and can't promise movement. The baseline and list of wrong facts are yours regardless.\n\nI choose two brands by January 9. Reply yes for a 30-minute call.\n\nThanks,\nJerry Vixamar\nAI Business Consultant\n\nNOTES FOR JERRY (not part of the email):\n- Body is 168 words with the bracketed opener at its full 16.\n- The $200M sentence is kept word for word because you asked for it. It was the single most-cited reason this email lost trust in the final round. I could not replace it with a named client or employer without inventing one. If you can name one, swap it in. If you can't, testing says the email does better with the sentence cut.\n- \"This AI measurement work is new\" was removed because readers said it clashed with the $200M line. The reason for free is now the case study.\n- The one allowed ChatGPT stat and a plain description of the job were added to answer \"why does this matter to my sales\" and to soften the \"AI consultant\" label.\n- The honesty line now pairs with what they keep whatever happens.\n- The forward line moved up and names the owner. It sits third because your rules put the brand fact and credibility first.",
+  "brand_lines": [
+   {
+    "brand": "Oliver Gal (Ana)",
+    "line": "Oliver Gal's FAQ carries two free-shipping rules: all contiguous US orders and orders of $400 or more."
+   },
+   {
+    "brand": "Loftie (Matthew)",
+    "line": "Anyone looking for a sunrise alarm on the Loftie Clock page is pointed to the Lamp."
+   },
+   {
+    "brand": "Baloo Living (Elizabeth)",
+    "line": "One buyer left a 1-star review after expecting the queen weighted blanket to drape over the bed."
+   },
+   {
+    "brand": "ChappyWrap (Christina)",
+    "line": "Rush shipping does not shorten ChappyWrap embroidery, which takes up to 7 business days."
+   },
+   {
+    "brand": "CordaRoy's (Byron)",
+    "line": "Before ordering, CordaRoy's buyers are asked to check floor space and weight because they pay return shipping."
+   },
+   {
+    "brand": "Beddy's (Betsy)",
+    "line": "On the Beddy's comparison page ZipBase is $344.95 while the menu lists it from $349."
+   },
+   {
+    "brand": "Breeo (Amos)",
+    "line": "Does a Breeo ever smoke? Your FAQ says you can't guarantee it never will."
+   },
+   {
+    "brand": "QuickZip (Elizabeth)",
+    "line": "A QuickZip Queen fits mattresses 7.5 to 16 inches deep according to your size chart."
+   }
+  ],
+  "why_owners_say_no": [
+   "The $200M claim is not believed (first touch only). It was raised in four separate objection clusters with counts of 31, 31, 22 and 21. A solo consultant with no named client who then gives work away free reads as inflated or as spam, and several readers stopped trusting the email at that sentence.",
+   "No way to check the sender (34 and 19). There is no company name, website, LinkedIn, phone or city, and the title is generic. Family-brand CEOs and office managers judge the signature before the offer.",
+   "Gatekeepers screen it out (31). The reader is not the decision maker and their job is to keep vendor pitches away from the owner. The forward script worked only for readers who already half believed the email, and it sat too low to be seen in a five-second scan.",
+   "The word AI in the title gets it deleted (27). 'AI Business Consultant' appears in the body and the signature, and this segment filters on the label before reading the offer.",
+   "Free reads as a sales funnel (24). They have had a 'free audit' that ended in a retainer pitch, and 'no proposal unless you ask' is a line they have heard before.",
+   "Timing (22). A late-December send lands in year-end close or an inbox cleared by deletion, and the January 9 decision date falls in their first week back.",
+   "No proof it works, and the sender says so (19). A few respected the honesty. For most it removed the reason to give 30 minutes.",
+   "They don't see how ChatGPT recommendations connect to their sales (19), especially brands whose shoppers are retail, wholesale or older.",
+   "Overall the final round was mostly silence: the follow-up got 9 yes, 30 no and 211 ignored, and the first touch got 5 yes, 12 no and 233 ignored. These are simulated readers, so treat the counts as direction only."
+  ],
+  "what_flips_them": [
+   "One checkable fact in place of the $200M line: a named employer or client, your role and one number tied to it. Four simulated readers said they would have opened the attachment without that sentence. I kept it verbatim because you asked for it and I can't supply a real name. This is your decision and it is the highest-impact one left.",
+   "A signature they can verify in 20 seconds: LinkedIn, city, phone and one line of background. Your rules fix the signature and ban links, so I left it alone. A phone number and city would not break the no-links rule if you want to add them. A mutual connection or 'I buy your product' would flip three or four readers outright, where true.",
+   "A forward line near the top that names the owner and says what the owner gets. Done in both emails.",
+   "Describing the job in plain terms with ChatGPT as the only AI word. Partly done: the first touch now says 'I measure what it says about brands'. The title stays because your rules require it. Dropping it from the signature is the tested fix.",
+   "A stated end and a stated later price. I added 'Nothing is owed after' to both emails. The brief says no price in the email, so none is given. Testers said a price or range would make free read as a deliberate trade.",
+   "Pairing the honesty with what is theirs whatever happens. Done: 'The baseline and list of wrong facts are yours regardless.'",
+   "One real ChatGPT answer naming a competitor, which is the stakes sentence in their own terms. Only you can run it. The follow-up has a slot for it and the paragraph should be deleted if you have not run one.",
+   "Send timing: January 5 to 7 with a decision date about two weeks later, or a deadline of January 16 or 23. I kept January 9 because it is the date you set. If you move it, change it in both emails and both forward lines stay as they are since they no longer carry the date.",
+   "The rebuilt page itself. Across rounds it was the thing readers were most willing to open, so the bold sentence about it stays as point 1 in the first touch.",
+   "Limits on this pass: I made text edits only and did not re-run the simulation on these final versions. The brand lines use only the verified facts supplied. From memory I applied two stored preferences: attachments instead of links and no compliment tacked onto an opener."
+  ]
+ },
+ "finalReview": {
+  "problems_found": [
+   "WORD COUNTS (body only, no greeting or signature, bracketed lines at full length, '1.' and '2.' not counted): follow-up = 135, first touch as submitted = 168. Both notes are arithmetically right. Counted by hand, not by script.",
+   "FIRST TOUCH, length: the 168 leaves no margin. A two-word brand name ('Oliver Gal', 'Baloo Living') appears twice in the body and brings it to 170, which is not 'under 170'. A two-word [Owner] name or counting the list numerals pushes it higher. The corrected version is 161.",
+   "FIRST TOUCH, honesty: \"I measure what it says about brands.\" The present tense implies an existing measurement practice, but Jerry has not measured any brand yet. It also sits right after the $200M line, so a reader will link the two. I deleted the sentence, which fixes this and the length problem together. Point 2 already says in plain words what gets measured. If Jerry wants a job description back, an honest one is \"This pilot measures what it says about brands.\" (8 words, body becomes 169, so something else would need trimming).",
+   "FIRST TOUCH, rule conflict, left unchanged: \"I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.\" has a comma before \"and\". It closes the appositive and the sentence is Jerry's mandated wording, so I kept it word for word. Jerry should decide whether his no-comma-before-and rule applies here. I cannot verify the $200M claim. It stays as his own claim.",
+   "BRAND LINE, Breeo: \"Does a Breeo ever smoke? Your FAQ says you can't guarantee it never will.\" This opens with a rhetorical question instead of a plain specific fact, and \"it never will\" drifts from the verified wording (\"can't guarantee a fire pit never produces smoke\"). Fixed to a plain statement, 12 words.",
+   "BRAND LINE, ChappyWrap: \"Rush shipping does not shorten ChappyWrap embroidery, which takes up to 7 business days.\" The verified fact is that personalized items take up to 7 business days. The line attaches the 7 days to embroidery itself. Fixed to match the fact, 17 words.",
+   "NOT FIXABLE IN TEXT, both emails: \"The rebuilt page is attached and yours either way.\", \"The rebuilt page I sent is yours either way.\" and the forward line \"He rebuilt our page...\" all assert a rebuilt page exists for the brand. The supplied facts confirm a rebuild only for Beddy's. Sending these sentences to the other seven brands without a real attached rebuild would be a false claim. Jerry must build one per brand or change those lines before sending.",
+   "FLAG, first touch opener placeholder: \"[16 words at most: one plain fact from [Brand]'s page, then the old line and the rebuilt line.]\" A fact plus an old line plus a rebuilt line will not fit in 16 words. The eight supplied brand lines are 12 to 17 words on their own and several exceed 16. Either use the fact alone or cap first-touch openers at 16 separately. Left unchanged because it is a placeholder.",
+   "FLAG, wording mismatch: the subject says \"One line on [Brand]'s site, rewritten\" while the body says \"rebuilt page\". Pick one description of the attachment per brand so the subject and body agree. Left unchanged.",
+   "FLAG, follow-up length margin: 135 becomes 137 with a two-word brand name (used twice in the body beyond the brand line) and 138 with a two-word [Owner]. Still under 140 unless the list numerals are counted (140). No change made.",
+   "FLAG, follow-up notes: the note says the trade paragraph \"now says what is measured\", but the paragraph only says \"I measure [Brand] against three competitors you name\". The what (how often ChatGPT, Gemini and one more assistant recommend the brand) appears only in the first touch. No rule is broken, so left unchanged.",
+   "CHECKED AND CLEAN in both emails: no em or en dashes, no Oxford commas, no banned phrases, no filler words, no links, no price, no guarantee, no affiliation claim, no password request. Paragraphs are 1 to 3 sentences. Greeting and close are correct. The e-meet line is in the first touch only. Numbering uses \"1.\" and \"2.\" with the rebuild sentence bold. The January 9 and two-brands urgency matches the constraint. The three-step list in the follow-up trade paragraph is a factual process list, not a rhetorical triad.",
+   "BRAND LINES checked and unchanged: Oliver Gal (17 words), Loftie (16), Baloo Living (17), CordaRoy's (17), Beddy's (15), QuickZip (15). All match the supplied facts and are within 17 words. Tone note only: the Baloo line opens on a 1-star review without naming the brand. It is accurate but blunt."
+  ],
+  "followup_fixed": "Subject: Re: One line on [Brand]'s site, rewritten\n\nHi [Name],\n\n[Brand line from the list, 17 words at most.]\n\n[Only if Jerry ran it himself, 14 words at most: the buying question, the brands ChatGPT named and whether [Brand] was one.] That was one answer on one day.\n\nNot your call? Forward to [Owner] with: \"He rebuilt our page and offers a free ChatGPT measurement.\"\n\n1. Ask your agency how often ChatGPT recommends [Brand]. If they know, ignore me.\n\n**2. The rebuilt page I sent is yours either way.**\n\nThe trade: I measure [Brand] against three competitors you name, draft fixes you approve and measure again after about 60 days. If you're satisfied I publish the before and after with a short quote. Nothing is owed after.\n\nI choose two brands by January 9. Reply yes for a 30-minute call or no and I won't email again.\n\nThanks,\nJerry Vixamar\nAI Business Consultant\n\nNOTES FOR JERRY (not part of the email):\n- Body is 135 words at most with both bracketed lines at full length. No text changes were needed in this email.\n- If you have not run a real ChatGPT answer for a brand, delete that whole paragraph including \"That was one answer on one day.\" Nothing is invented for it.\n- Only send the \"rebuilt page\" lines to a brand you have built and sent a rebuild for. The supplied facts confirm one for Beddy's only.\n- Changes from the tested version: the forward line moved up to the third paragraph and now names the owner and says what the owner gets; \"Nothing is owed after\" answers the free-means-funnel objection without stating a price.\n- \"I never need a password\" and \"I work alone\" were cut for length. Drafts-you-approve covers the access worry.",
+  "first_touch_fixed": "Subject: One line on [Brand]'s site, rewritten\n\nHi [Name],\n\nIt's a pleasure to e-meet you. [16 words at most: one plain fact from [Brand]'s page, then the old line and the rebuilt line.]\n\nI'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M. 1.2 billion people use ChatGPT every week.\n\nNot your call? Forward to [Owner] with: \"He rebuilt our page and offers a free ChatGPT measurement.\"\n\n**1. The rebuilt page is attached and yours either way.**\n\n2. In January I measure how often ChatGPT, Gemini and one more AI assistant recommend [Brand] against three competitors you name. Fixes arrive as drafts you approve and I measure again after about 60 days.\n\nIf you're satisfied I publish the before and after with a short quote, which is why it's free. Nothing is owed after.\n\nI haven't measured [Brand] and can't promise movement. The baseline and list of wrong facts are yours regardless.\n\nI choose two brands by January 9. Reply yes for a 30-minute call.\n\nThanks,\nJerry Vixamar\nAI Business Consultant\n\nNOTES FOR JERRY (not part of the email):\n- Body is 161 words with the bracketed opener at its full 16. That leaves room for two-word brand and owner names under the 170 limit.\n- \"I measure what it says about brands.\" was removed. You have not measured any brand yet and the present tense implied you had. Point 2 says what gets measured.\n- The $200M sentence is kept word for word because you asked for it. It contains a comma before \"and\", which your own rules ban. It was the single most-cited reason this email lost trust in the final round. I could not replace it with a named client or employer without inventing one. If you can name one, swap it in. If you can't, testing says the email does better with the sentence cut.\n- \"This AI measurement work is new\" was removed because readers said it clashed with the $200M line. The reason for free is now the case study.\n- The one allowed ChatGPT stat answers \"why does this matter to my sales\".\n- The honesty line pairs with what they keep whatever happens.\n- The forward line names the owner. It sits third because your rules put the brand fact and credibility first.\n- Only send \"The rebuilt page is attached\" to a brand you have built a rebuild for. The supplied facts confirm one for Beddy's only.",
+  "brand_lines_fixed": [
+   {
+    "brand": "Oliver Gal (Ana)",
+    "line": "Oliver Gal's FAQ carries two free-shipping rules: all contiguous US orders and orders of $400 or more."
+   },
+   {
+    "brand": "Loftie (Matthew)",
+    "line": "Anyone looking for a sunrise alarm on the Loftie Clock page is pointed to the Lamp."
+   },
+   {
+    "brand": "Baloo Living (Elizabeth)",
+    "line": "One buyer left a 1-star review after expecting the queen weighted blanket to drape over the bed."
+   },
+   {
+    "brand": "ChappyWrap (Christina)",
+    "line": "Rush shipping does not shorten embroidery on ChappyWrap personalized items, which take up to 7 business days."
+   },
+   {
+    "brand": "CordaRoy's (Byron)",
+    "line": "Before ordering, CordaRoy's buyers are asked to check floor space and weight because they pay return shipping."
+   },
+   {
+    "brand": "Beddy's (Betsy)",
+    "line": "On the Beddy's comparison page ZipBase is $344.95 while the menu lists it from $349."
+   },
+   {
+    "brand": "Breeo (Amos)",
+    "line": "Breeo's FAQ says you can't guarantee a fire pit never produces smoke."
+   },
+   {
+    "brand": "QuickZip (Elizabeth)",
+    "line": "A QuickZip Queen fits mattresses 7.5 to 16 inches deep according to your size chart."
+   }
+  ]
+ },
+ "v1": {
+  "followup": "Subject: Re: (same thread as first email)\n\nHi [Name],\n\nOne more note on [Brand] with something concrete this time.\n\n[Brand-specific line naming one fact from their site.]\n\nI'm taking on two brands in January at no charge. I want two documented results before I take this to more brands and [Brand] is on my short list.\n\n**1. I measure how often ChatGPT and Gemini recommend [Brand] against three competitors you name.**\n\n2. I fix what they get wrong on your pages and the outside pages they read, then measure again in 60 days.\n\nIn return I ask for a 30-minute kickoff and a quote if the work earns it. I'm choosing the two by January 9.\n\nDo you have 20 minutes next week?\n\nThanks,\nJerry Vixamar\nAI Business Consultant",
+  "first_touch": "Subject: For [Name]: two things I found on [Brand]'s site\n\nHi [Name],\n\nIt's a pleasure to e-meet you. [Plain specific fact about the brand.]\n\nI'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.\n\n1.2 billion people use ChatGPT every week and shoppers ask it what to buy. I looked into [Brand] and two things would help.\n\n**1. [Finding from their site]. I rebuilt how that page should actually read (see attached).**\n\n2. I'm picking two brands to work with at no charge in January. I measure how often AI assistants recommend you against three competitors and fix what they get wrong. In return I ask for a case study if the numbers move.\n\nI'm choosing the two by January 9. Do you have 20 minutes next week?\n\nThanks,\nJerry Vixamar\nAI Business Consultant"
+ }
+}
