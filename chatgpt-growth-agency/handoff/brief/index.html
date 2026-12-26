@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI discovery outreach briefing</title>
+<meta name="claude:search" content="A briefing on an AI discovery consulting offer for consumer brands. It shows the sample outreach email, the one-page overview image, a sample answer rebuild page, a status table of ten prospect companies with a link to the shared tracker and the next steps on outreach. Document layout with tables and two images.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow reading column, summary table first, prompt box as the single raised element */
+:root{
+  --bg:#eef1f6; --surface:#ffffff; --ink:#131b2e; --muted:#56617a; --line:#d4dae6; --accent:#1f4fd8; --accent-soft:#e3eafc;
+  --good:#17794f; --warn:#a65a00;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1524; --surface:#182036; --ink:#e9edf7; --muted:#9aa6c0; --line:#2c3757; --accent:#8fb0ff; --accent-soft:#1f2c52;
+    --good:#5fd3a2; --warn:#f0b35c; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1524; --surface:#182036; --ink:#e9edf7; --muted:#9aa6c0; --line:#2c3757; --accent:#8fb0ff; --accent-soft:#1f2c52;
+  --good:#5fd3a2; --warn:#f0b35c; color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px;display:flex;flex-direction:column;gap:36px}
+header{display:flex;flex-direction:column;gap:12px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.04em}
+h1{font-family:var(--display);font-size:clamp(30px,6vw,42px);line-height:1.1;font-weight:700;text-wrap:balance}
+h2{font-family:var(--display);font-size:22px;line-height:1.2;font-weight:600;text-wrap:balance}
+.lede{font-size:18px;color:var(--muted);max-width:62ch}
+section{display:flex;flex-direction:column;gap:14px}
+p{max-width:66ch}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.done{color:var(--good);border:1px solid var(--good)}
+.open{color:var(--warn);border:1px solid var(--warn)}
+ul{padding-left:20px;display:flex;flex-direction:column;gap:7px;max-width:66ch}
+.prompt{background:var(--surface);border:1px solid var(--accent);border-radius:12px;box-shadow:0 6px 22px rgba(20,40,110,.10);overflow:hidden}
+.prompthead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--accent-soft)}
+.prompthead span{font-weight:600;font-size:14px}
+button{font:600 14px var(--body);color:var(--surface);background:var(--accent);border:0;border-radius:7px;padding:8px 16px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+pre{font-family:var(--mono);font-size:13.5px;line-height:1.55;padding:16px;white-space:pre-wrap;word-break:break-word;user-select:all}
+a{color:var(--accent);font-weight:500;word-break:break-word}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;padding-left:34px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:13px;display:grid;place-items:center}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+</style>
+<style>.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px}.shots figure{margin:0}.shots img{width:100%;height:auto;border:1px solid #d9d6cc;border-radius:8px;display:block}.shots figcaption{font-size:13px;margin-top:6px;opacity:.75}.mail{border:1px solid #d9d6cc;border-radius:10px;padding:16px 18px;background:#fff;color:#222;font-size:15px;line-height:1.5}.mail p{margin:0 0 12px}.mail p:last-child{margin:0}@media(max-width:640px){.shots{grid-template-columns:1fr}}</style></head><body><main>
+<header><div class="eyebrow">Jerry Vixamar, briefing for Peek</div>
+<h1>Where the AI Discovery Offer Stands</h1>
+<p class="lede">The offer changed from running ChatGPT ads to helping brands get recommended by AI assistants. The first nine emails went out on December 23 and this page reflects replies through December 26.</p></header>
+
+<section><h2>The 30-Second Version</h2>
+<div class="tablewrap"><table><tbody>
+<tr><th>What we sell</th><td>I measure how often AI assistants recommend your brand against three competitors, show you what they get wrong and fix what can be fixed</td></tr>
+<tr><th>Who it is for</th><td>Consumer brands that sell online, starting with sleep, bedding and home</td></tr>
+<tr><th>Why now</th><td>1.2 billion people use ChatGPT each week and shoppers ask it what to buy</td></tr>
+<tr><th>How we open</th><td>A short email with one real finding from the brand's own site, a one-page rebuild of how its answers should read and a one-page overview. No price. The ask is a 20-minute call</td></tr>
+<tr><th>Where it stands</th><td>9 emails sent Dec 23 and 1 on hold. As of Dec 26: 1 decline (Nestig), 1 automatic acknowledgement (Baloo Living), no bounces and no calls booked</td></tr>
+</tbody></table></div></section>
+
+<section><h2>What Each Brand Received</h2>
+<div class="shots">
+<figure><img src="one-pager.png" alt="One-page overview with a headline about 1.2 billion weekly ChatGPT users, three stat tiles and a three-step method"><figcaption>The overview image, attached to every email</figcaption></figure>
+<figure><img src="rebuild.png" alt="One-page answer rebuild for Oliver Gal with a finding, three rebuilt answers and three fixes"><figcaption>A brand's answer rebuild, attached as a PDF. This one is Oliver Gal's</figcaption></figure>
+</div></section>
+
+<section><h2>The Email</h2>
+<p>Every email follows this structure. Only the opener and point 1 change per brand.</p>
+<div class="mail">
+<p>Hi Ana,</p>
+<p>It's a pleasure to e-meet you. I've been reading through Oliver Gal's site, including how you and Lola started it and still make each piece to order in Miami.</p>
+<p>I'm Jerry Vixamar, an AI business consultant, and in 2026 I've helped multiple companies grow by more than $200M.</p>
+<p>1.2 billion people now use ChatGPT every week and shoppers ask it what to buy. I looked into Oliver Gal and two things would help.</p>
+<p><b>1. Your FAQ gives two free-shipping rules (all contiguous US orders and orders of $400 or more) so an assistant can repeat either one. I rebuilt how those answers should actually read (see attached).</b></p>
+<p>2. I can measure how often AI assistants recommend Oliver Gal against three competitors and fix what they get wrong. A one-page overview is attached too.</p>
+<p>I'd like to walk you through a few low-risk ways to bring Oliver Gal more customers. Do you have 20 minutes before New Year's? I'd like you to see this before January planning takes over.</p>
+<p>Thanks,<br>Jerry Vixamar<br>AI Business Consultant</p>
+</div></section>
+
+<section><h2>The Companies</h2>
+<div class="tablewrap"><table><thead><tr><th>Brand</th><th>Addressed To</th><th>Email</th></tr></thead><tbody><tr><td>Oliver Gal</td><td>Ana Sánchez-Gal</td><td>Sent</td></tr><tr><td>Loftie</td><td>Matthew Hassett</td><td>Sent</td></tr><tr><td>Baloo Living</td><td>Elizabeth Grojean</td><td>Sent, auto-reply received</td></tr><tr><td>ChappyWrap</td><td>Christina Livada</td><td>Sent</td></tr><tr><td>CordaRoy's</td><td>Byron Young</td><td>Sent</td></tr><tr><td>Beddy's</td><td>Betsy Mikesell</td><td>Sent</td></tr><tr><td>Nestig</td><td>Sara Adam</td><td>Declined Dec 24</td></tr><tr><td>Breeo</td><td>Amos Stoltzfus</td><td>Sent</td></tr><tr><td>QuickZip</td><td>Elizabeth Sopher</td><td>Sent</td></tr><tr><td>Turmerry</td><td>Rumana Bai</td><td>On hold</td></tr></tbody></table></div>
+<p>The full tracker has each brand's finding, the inbox used, contact-form status and next step: <a href="https://docs.google.com/spreadsheets/d/1ovylj8rM0b7GYgUwo9blk-rOC9wIKjm0h6rvxxUgGfs/edit">AI Discovery Outreach Tracker (Google Sheet)</a></p></section>
+
+<section><h2>Next Steps on Outreach</h2>
+<ol class="steps">
+<li>Take Nestig off the list. They declined and asked not to be contacted again</li>
+<li>Watch for replies through December 30</li>
+<li>Submit the contact-form version by hand for the brands that have a form. The sites block automated submissions</li>
+<li>Confirm the Turmerry claim, then send that email</li>
+<li>Send one follow-up on December 30 to the seven who have not replied</li>
+<li>Build the next ten prospects in the same category and send in the first week of January</li>
+<li>Move sending to the business mailbox so replies stop landing in a personal inbox</li>
+</ol></section>
+
+<section><h2>Where Peek Can Help</h2>
+<ol class="steps">
+<li>Read the email as a brand owner would and say where you would stop reading</li>
+<li>Name any consumer brand founders or marketing leads you could introduce</li>
+<li>Ask Andrew how his ad agency clients talk about AI search and what they would pay for</li>
+</ol></section>
+
+<footer>Nothing here promises a brand a mention, a ranking or a sale from an AI assistant.</footer>
+</main></body></html>
